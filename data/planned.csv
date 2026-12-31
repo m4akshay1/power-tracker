@@ -1,0 +1,2397 @@
+plant,owner,state,fuel,mw,year,started
+Sunnyside Solar Energy Center,Madison Gas & Electric Co,WI,Battery,40.0,2026,Yes
+Sunnyside Solar Energy Center,Madison Gas & Electric Co,WI,Solar,20.0,2026,Yes
+Bjorn,"OneEnergy, Inc.",WI,Solar,5.0,2026,Yes
+Castle Rock Lake Solar,"OneEnergy, Inc.",WI,Solar,4.5,2026,Yes
+Mondovi,"OneEnergy, Inc.",WI,Solar,3.0,2026,Yes
+Spooner,"OneEnergy, Inc.",WI,Solar,2.3,2026,Yes
+"VS HW Napa A, LLC",Valta Energy,CA,Solar,3.0,2026,Yes
+VS BI 4th St. RCMU LLC,Valta Energy,CA,Solar,3.2,2026,Yes
+Pine Hill Solar,Madison Gas & Electric Co,WI,Solar,6.0,2026,Yes
+Riverton,Empire District Electric Co,KS,Natural gas,13.5,2026,Yes
+Riverton,Empire District Electric Co,KS,Natural gas,13.5,2026,Yes
+Iola,City of Iola - (KS),KS,Other,2.0,2026,Yes
+Iola,City of Iola - (KS),KS,Other,2.0,2026,Yes
+Iola,City of Iola - (KS),KS,Other,2.0,2026,Yes
+Iola,City of Iola - (KS),KS,Other,2.0,2026,Yes
+Wisner,City of Wisner (NE),NE,Other,1.5,2026,Yes
+Aberdeen CT,NorthWestern Energy - (SD),SD,Natural gas,16.0,2026,Yes
+Aberdeen CT,NorthWestern Energy - (SD),SD,Natural gas,16.0,2026,Yes
+Co Rd 33,City of Marshall - (MN),MN,Other,3.1,2026,Yes
+Co Rd 33,City of Marshall - (MN),MN,Other,3.1,2026,Yes
+Co Rd 33,City of Marshall - (MN),MN,Other,3.1,2026,Yes
+Co Rd 33,City of Marshall - (MN),MN,Other,3.1,2026,Yes
+Papillion Creek Wastewater,City of Omaha - (NE),NE,Natural gas,2.5,2026,Yes
+Papillion Creek Wastewater,City of Omaha - (NE),NE,Natural gas,2.5,2026,Yes
+Papillion Creek Wastewater,City of Omaha - (NE),NE,Natural gas,2.5,2026,Yes
+"Windhub Solar B, LLC","Windhub Solar B, LLC",CA,Solar,26.4,2026,Yes
+Whispering Willow North,Interstate Power and Light Co,IA,Battery,75.0,2026,Yes
+Whispering Willow North,Interstate Power and Light Co,IA,Battery,25.0,2026,Yes
+B & K Solar,B & K Solar,SC,Solar,74.9,2026,Yes
+Heidelberg Hydroelectric Project,"Lock 14 Hydro Partners, LLC",KY,Hydro,0.6,2026,Yes
+Heidelberg Hydroelectric Project,"Lock 14 Hydro Partners, LLC",KY,Hydro,0.6,2026,Yes
+Heidelberg Hydroelectric Project,"Lock 14 Hydro Partners, LLC",KY,Hydro,0.2,2026,Yes
+Heidelberg Hydroelectric Project,"Lock 14 Hydro Partners, LLC",KY,Hydro,0.2,2026,Yes
+Heidelberg Hydroelectric Project,"Lock 14 Hydro Partners, LLC",KY,Hydro,0.6,2026,Yes
+Heidelberg Hydroelectric Project,"Lock 14 Hydro Partners, LLC",KY,Hydro,0.6,2026,Yes
+EDPR CA Solar Park VI LLC (CA) Hybrid,EDPR CA Solar Park VI LLC,CA,Battery,40.0,2026,Yes
+EDPR CA Solar Park VI LLC (CA) Hybrid,EDPR CA Solar Park VI LLC,CA,Solar,201.0,2026,Yes
+Alle-Catt Wind Energy LLC,Invenergy Services LLC,NY,Wind,340.0,2026,Yes
+Tip Top Solar Energy Center LLC,Invenergy Services LLC,NM,Solar,220.0,2026,Yes
+McCrae Wind Energy II,"McCrae Wind Energy II, LLC",TX,Wind,162.1,2026,Yes
+"Three Rivers Solar Power, LLC","Three Rivers Solar Power, LLC",ME,Solar,100.0,2026,Yes
+"Panther Grove Wind, LLC","Panther Grove Wind, LLC",IL,Wind,423.0,2026,Yes
+Tesla Reno GigaFactory,Tesla Inc.,NV,Solar,1.0,2026,Yes
+Hecate Energy Cider Solar LLC,Greenbacker Renewable Energy Corporation,NY,Solar,557.0,2026,Yes
+Bellefield 2 Solar & Energy Storage Farm,26SB 8me LLC,CA,Solar,500.0,2026,Yes
+Bellefield 2 Solar & Energy Storage Farm,26SB 8me LLC,CA,Battery,500.0,2026,Yes
+Aratina Solar Center 2,45MG 8me LLC,CA,Solar,150.0,2026,Yes
+Aratina Solar Center 2,45MG 8me LLC,CA,Battery,113.0,2026,Yes
+Lincoln Medical and Mental Health Center,Lincoln Medical and Mental Health Center,NY,Other,1.0,2026,Yes
+Noosa Energy Storage LLC,Engie North America,CA,Battery,99.0,2026,Yes
+"Blue Jay Solar I, LLC","Blue Jay Solar I, LLC",TX,Solar,210.0,2026,Yes
+"Roseland Solar Project, LLC","Enel Green Power Roseland Solar, LLC",TX,Solar,500.0,2026,Yes
+Dulles Solar and Storage,Dominion Energy Inc.,VA,Solar,100.0,2026,Yes
+Dulles Solar and Storage,Dominion Energy Inc.,VA,Battery,50.0,2026,Yes
+Austin TX GigaFactory,Tesla Inc.,TX,Solar,2.3,2026,Yes
+Fremont CA AutoFactory,Tesla Inc.,CA,Solar,1.5,2026,Yes
+Fremont CA AutoFactory,Tesla Inc.,CA,Solar,0.5,2026,Yes
+Fremont CA AutoFactory,Tesla Inc.,CA,Solar,1.4,2026,Yes
+Fremont CA AutoFactory,Tesla Inc.,CA,Solar,0.4,2026,Yes
+City of Bowie,Tesla Inc.,MD,Solar,2.0,2026,Yes
+Saddleback BESS2,"HEN Infrastructure, L.L.C.",TX,Other,9.9,2026,Yes
+Castor,Engie North America,TX,Battery,200.0,2026,Yes
+Zeya,Engie North America,TX,Battery,250.0,2026,Yes
+Industrial Parkway Storage,"RPCA Storage 1, LLC",CA,Battery,9.8,2026,Yes
+AES Mountain View Solar,AES Distributed Energy,HI,Battery,7.0,2026,Yes
+AES Mountain View Solar,AES Distributed Energy,HI,Solar,7.0,2026,Yes
+AES Waiawa Phase 2 Solar,AES Distributed Energy,HI,Battery,30.0,2026,Yes
+AES Waiawa Phase 2 Solar,AES Distributed Energy,HI,Solar,30.0,2026,Yes
+Moon Corner Solar,Dominion Energy Inc.,VA,Solar,60.0,2026,Yes
+TX Dallas 7750 Dynasty Drive,"Catalyze Dallas 7750 Dynasty Drive Microgrid, LLC",TX,Solar,2.3,2026,Yes
+EnerSmart Mesa Heights Sub Station,EnerSmart Storage,CA,Battery,3.0,2026,Yes
+Hogs Bay,Greenbacker Renewable Energy Corporation,ME,Solar,2.0,2026,Yes
+Elevate Arthur Kill,"Lighthouse Arthur Kill, LLC",NY,Battery,15.1,2026,Yes
+"GulfStar Power, LLC","GulfStar Power, LLC",TX,Solar,451.6,2026,Yes
+Ables Springs Solar & Storage,"Ables Springs Solar, LLC",TX,Solar,151.0,2026,Yes
+"Danish Fields Solar, LLC","Danish Fields Solar, LLC",TX,Solar,600.0,2026,Yes
+Cottonwood Bayou Solar,"Cottonwood Bayou Solar, LLC",TX,Solar,350.0,2026,Yes
+Blackford Wind,"Leeward Asset Management, LLC",IN,Wind,200.0,2026,Yes
+Sun Ridge Solar,"Sun Ridge Solar, LLC",VA,Solar,50.0,2026,Yes
+Throckmorton Wind,"Throckmorton Wind, LLC",TX,Wind,225.6,2026,Yes
+Tiger Solar,"Vaca Del Sol, LLC",TX,Solar,250.0,2026,Yes
+Funston Solar,"Funston Solar, LLC",TX,Solar,350.0,2026,Yes
+Creston Solar (50 MW),Interstate Power and Light Co,IA,Battery,25.0,2026,Yes
+Arlington Battery Energy Storage System,PUD No 1 of Snohomish County - (WA),WA,Battery,25.0,2026,Yes
+Pistachio Road 1726-WD,Russell Pacific LLC,CA,Solar,4.8,2026,Yes
+Pittsburg RV Solar,"Pittsburg RV & Boat Storage, LLC",CA,Solar,2.8,2026,Yes
+Ray Ranch Solar,Ray Ranch Solar LLC,TX,Solar,255.2,2026,Yes
+Clermont Solar,"Clermont Solar, LLC",PA,Solar,120.0,2026,Yes
+Sierra Solar Hybrid,Sierra Pacific Power Co,NV,Solar,400.0,2026,Yes
+Karn Solar Energy Center,Consumers Energy Co - (MI),MI,Solar,80.0,2026,Yes
+Spring Creek Agri-Energy Center,Consumers Energy Co - (MI),MI,Solar,140.0,2026,Yes
+Chillingham Solar,Chillingham Solar LLC,TX,Solar,350.0,2026,Yes
+Alberta Solar,Dominion Renewable Energy,VA,Solar,3.0,2026,Yes
+Cerulean Solar,Dominion Renewable Energy,VA,Solar,62.0,2026,Yes
+Bensenville 13-SLCHI513,Prologis Logistics Services Incorporated,IL,Solar,1.4,2026,Yes
+Bensenville 2-SLCHI526,Prologis Logistics Services Incorporated,IL,Solar,1.9,2026,Yes
+Rifle Range Road Solar,"Rifle Range Road Solar, LLC",DE,Solar,4.0,2026,Yes
+SR Bacon,"SR Bacon, LLC",GA,Solar,85.0,2026,Yes
+SR Denmark,"SR Denmark, LLC",TN,Solar,42.0,2026,Yes
+Solar Star 3,"Solar Star 3, LLC",CA,Battery,23.0,2026,Yes
+Solar Star 4,"Solar Star 4, LLC",CA,Battery,23.0,2026,Yes
+SR Quincy Valley,"SR Quincy Valley, LLC",WA,Solar,130.0,2026,Yes
+SR Rochelle,"SR Rochelle, LLC",GA,Solar,90.0,2026,Yes
+SR South Bastrop,"SR South Bastrop, LLC",LA,Solar,4.8,2026,Yes
+SR Winnsboro,"SR Winnsboro, LLC",LA,Solar,4.8,2026,Yes
+Show Me State Solar,"Show Me State Solar, LLC",MO,Solar,250.0,2026,Yes
+Ironwood Solar,Arizona Public Service Co,AZ,Solar,168.0,2026,Yes
+Brazoria Solar I,"Brazoria Solar i, LLC",TX,Solar,125.0,2026,Yes
+Brazoria Solar I,"Brazoria Solar i, LLC",TX,Solar,125.0,2026,Yes
+Tidwell Prairie II,Tidwell Prairie IIA LLC,TX,Battery,200.0,2026,Yes
+NorCal FPV 1,Madison Energy Investments LLC,CA,Solar,10.0,2026,Yes
+Kitt Solar,301AK 8me LLC,AZ,Battery,100.0,2026,Yes
+Kitt Solar,301AK 8me LLC,AZ,Solar,100.0,2026,Yes
+Hill Solar II,"Hill Solar II, LLC",TX,Solar,200.0,2026,Yes
+Bird Dog Energy Storage,VESI 37 LLC,TX,Battery,60.0,2026,Yes
+Mammoth Central II Solar Facility,Mammoth Central II LLC,IN,Solar,300.0,2026,Yes
+Greer Solar Plant,"Greer Solar, LLC",MS,Solar,200.0,2026,Yes
+Madena 3,ZGlobal Inc,CA,Battery,3.9,2026,Yes
+Chalan,"Origis Energy USA, Inc",CA,Battery,25.0,2026,Yes
+Chalan,"Origis Energy USA, Inc",CA,Solar,64.9,2026,Yes
+Sunfish Solar 2,Consumers Energy Co - (MI),MI,Solar,360.0,2026,Yes
+Quantum BESS,"Intersect USA, LLC",TX,Battery,422.4,2026,Yes
+Quantum Solar,"Intersect USA, LLC",TX,Solar,362.8,2026,Yes
+Quantum II BESS,"Intersect USA, LLC",TX,Battery,422.4,2026,Yes
+Quantum II Solar,"Intersect USA, LLC",TX,Solar,362.8,2026,Yes
+Dolet Hills Solar,Dolet Hills Solar,LA,Solar,240.0,2026,Yes
+Big Sampson Wind,"Big Sampson Wind Project, LLC",TX,Wind,265.0,2026,Yes
+Badger State Solar LLC,Badger State Solar LLC,WI,Solar,149.0,2026,Yes
+Vidal Energy Center,CDH Vidal LLC,CA,Battery,160.0,2026,Yes
+Vidal Energy Center,CDH Vidal LLC,CA,Solar,160.0,2026,Yes
+SV CSG Corbell,"SV CSG Corbell, LLC",IL,Solar,2.0,2026,Yes
+SV CSG Naplate,"SV CSG Naplate, LLC",IL,Solar,3.9,2026,Yes
+Kifer BESS 1,"Kifer Energy Storage, LLC",CA,Battery,50.0,2026,Yes
+Border Basin Solar,"Border Basin, LLC",OH,Solar,120.0,2026,Yes
+Washington Street Solar 1 LLC,Washington Street Solar 1 LLC,IL,Solar,5.0,2026,Yes
+Millers Branch Solar,Southern Power Co,TX,Solar,132.0,2026,Yes
+Althea Avenue Solar,"RPCA Solar 8, LLC",CA,Solar,3.9,2026,Yes
+Anson 2 Solar,"Anson Solar Center 2, LLC",TX,Solar,218.5,2026,Yes
+Sypert Branch Solar,Sypert Branch Solar LLC,TX,Solar,293.9,2026,Yes
+Arroyo Storage,"BT Cantwell Solar, LLC",TX,Battery,180.0,2026,Yes
+Apache Hill Energy Center,Apache Hill Energy Center,TX,Battery,200.0,2026,Yes
+Duff Solar Park,Duff Solar Park LLC,IN,Solar,100.0,2026,Yes
+SV CSG Diel 1,"SV CSG Diel 1, LLC",IL,Solar,5.0,2026,Yes
+Arlington 1,Generate Capital,IL,Solar,4.5,2026,Yes
+Arlington 2,Generate Capital,IL,Solar,4.5,2026,Yes
+Cherry Solar 1,Generate Capital,IL,Solar,5.0,2026,Yes
+Cold Springs,Generate Capital,NY,Solar,5.0,2026,Yes
+Longtown Energy Storage,"Duke Energy Carolinas, LLC",SC,Battery,4.5,2026,Yes
+Nebo Energy Storage,"Duke Energy Carolinas, LLC",NC,Battery,2.7,2026,Yes
+Little Creek,Generate Capital,IL,Solar,4.0,2026,Yes
+Lodi I,Generate Capital,NY,Solar,5.0,2026,Yes
+Lodi II,Generate Capital,NY,Solar,5.0,2026,Yes
+Vienna,Generate Capital,NY,Solar,5.0,2026,Yes
+West Genesee,Generate Capital,NY,Solar,2.9,2026,Yes
+Knapp BESS,GoldenMax Energy Inc,TX,Battery,10.0,2026,Yes
+Nightfall Solar,Sol Systems,TX,Solar,180.0,2026,Yes
+Harlingen #1 BESS 1,Harlingen ESS Assets LLC,TX,Battery,10.0,2026,Yes
+North Edinburg BESS 1,Edinburg ESS Assets LLC,TX,Battery,10.0,2026,Yes
+Enbridge Solar (Sequoia II),"Enbridge Solar (Sequoia II), LLC",TX,Solar,415.0,2026,Yes
+Gunnar Reliability Project,Gunnar Reliability Project LLC,TX,Battery,150.0,2026,Yes
+Apple BESS,"Apple Infra, LLC",TX,Battery,9.9,2026,Yes
+New Freedom Solar Partners,New Freedom Solar Partners LLC,PA,Solar,2.5,2026,Yes
+Mallory South PV II,Mallory South PV II LLC,NY,Solar,5.0,2026,Yes
+Keene Branch Solar,Tampa Electric Co,FL,Solar,74.5,2026,Yes
+City of Detroit Castle Solar,DTE Electric Company,MI,Solar,10.0,2026,Yes
+SL Brockport,"SL Brockport, LLC",NY,Solar,4.3,2026,Yes
+Pleasant Prairie Solar Energy LLC,Invenergy Services LLC,OH,Solar,200.0,2026,Yes
+Koshkonong Solar Energy Center LLC,Invenergy Services LLC,WI,Solar,300.0,2026,Yes
+Piedra Solar,"Piedra Solar, LLC",TX,Solar,280.0,2026,Yes
+Star Light Energy Center,Star Light Energy Center,NM,Battery,100.0,2026,Yes
+Star Light Energy Center,Star Light Energy Center,NM,Solar,100.0,2026,Yes
+Buena Vista Energy Center III,"Buena Vista Energy Center III, LLC",NM,Battery,100.0,2026,Yes
+Buena Vista Energy Center III,"Buena Vista Energy Center III, LLC",NM,Solar,100.0,2026,Yes
+Brewster Solar,Tampa Electric Co,FL,Solar,40.0,2026,Yes
+Mattaniah Solar,Tampa Electric Co,FL,Solar,52.0,2026,Yes
+Windy Lane Energy Center,"Windy Lane Energy Center, LLC",NM,Battery,68.0,2026,Yes
+Windy Lane Energy Center,"Windy Lane Energy Center, LLC",NM,Solar,90.0,2026,Yes
+CA National City Terminal Ave,"Catalyze National City Terminal Avenue Microgrid, LLC",CA,Solar,1.1,2026,Yes
+Torrecillas Energy Storage,"Torrecillas Energy Storage, LLC",TX,Battery,9.9,2026,Yes
+Nutes Solar,Walden Renewables Development LLC,NH,Solar,20.0,2026,Yes
+FRP Forest Trail Solar,FRP Forest Trail Solar LLC,FL,Solar,50.0,2026,Yes
+Dry Lake East Energy Center,Dry Lake East Energy Center,NV,Solar,200.0,2026,Yes
+Holyoke MA BESS 1,Holyoke MA BESS 1 LLC,MA,Battery,5.0,2026,Yes
+Minneola Solar,Minneola Solar,CA,Solar,3.0,2026,Yes
+"Great Plains Solar, LLC","Great Plains Solar, LLC",IL,Solar,100.0,2026,Yes
+"Yellow Cat Wind, LLC","RWE Americas, LLC",TX,Wind,270.0,2026,Yes
+"Switchgrass Plains Solar, LLC","Switchgrass Plains Solar, LLC",IL,Solar,100.0,2026,Yes
+Waterton Solar II,Public Service Co of Colorado,CO,Solar,4.0,2026,Yes
+GBG SOLAR,"Greater Bryant G Solar, LLC",TX,Solar,22.2,2026,Yes
+Maricopa Solar,Maricopa Solar,AZ,Battery,550.0,2026,Yes
+SL Dunkirk,"SL Dunkirk, LLC",NY,Solar,5.0,2026,Yes
+NCBP Seven,Pivot Energy,MD,Solar,2.4,2026,Yes
+Cartwright Solar II,Cartwright Solar II LLC,OR,Solar,17.6,2026,Yes
+Elizabeth Metropolitan Logistics Center,Standard Solar,NJ,Solar,1.2,2026,Yes
+BPL NJ - Union Distribution Center,Standard Solar,NJ,Solar,1.5,2026,Yes
+Windsor Locks,ENGIE Distributed Renewables Development LLC,CT,Solar,1.8,2026,Yes
+Northern Divide Energy Storage,"Northern Divide Energy Storage, LLC",ND,Battery,100.0,2026,Yes
+SV CSG Angelly 1,"SV CSG Angelly 1, LLC",IL,Solar,3.6,2026,Yes
+Argenta Solar,"Argenta Solar, LLC",IL,Solar,1.5,2026,Yes
+SV CSG Kingston Solar 1,"SV CSG Kingston Solar 1, LLC",IL,Solar,5.0,2026,Yes
+"Falconhead Solar, LLC",Dimension Energy LLC,IL,Solar,5.0,2026,Yes
+"Pomfret PV, LLC",Dimension Energy LLC,NY,Solar,3.0,2026,Yes
+Parkwood BESS,North Carolina El Member Corp,NC,Battery,11.6,2026,Yes
+"Bee Hollow Solar, LLC",Geronimo Power,IL,Solar,150.0,2026,Yes
+Charger Solar,AP Solar 4 LLC,TX,Solar,394.4,2026,Yes
+USS Hermanas Solar,USS Hermanas Solar LLC,NM,Solar,3.3,2026,Yes
+USS Middle Solar,USS Middle Solar LLC,IL,Solar,5.0,2026,Yes
+USS Jornada Solar,USS Jornada Solar LLC,NM,Solar,5.0,2026,Yes
+USS Meadow Lake Solar,USS Meadow Lake Solar LLC,NM,Solar,3.0,2026,Yes
+USS Mourning,USS Mourning Lane,IL,Solar,2.0,2026,Yes
+USS Swank Solar,USS Swank Solar LLC,IL,Solar,1.0,2026,Yes
+USS Fletcher Solar,USS Fletcher Solar LLC,NM,Solar,1.7,2026,Yes
+USS Gold Solar,USS Gold Solar LLC,NM,Solar,4.3,2026,Yes
+Marshall Energy Center,Missouri Jnt Muni.Pwr Elec. Ut. Comm.,MO,Natural gas,23.1,2026,Yes
+Marshall Energy Center,Missouri Jnt Muni.Pwr Elec. Ut. Comm.,MO,Natural gas,23.1,2026,Yes
+Pledger,Pledger LLC,TX,Battery,9.5,2026,Yes
+Stellar Wright BESS,Stellar Renewable Power,CA,Battery,84.8,2026,Yes
+Spindle BESS,Spindle Battery LLC,CO,Battery,199.0,2026,Yes
+Sanborn Hybrid 3,Terra-Gen Operating Co-Hybrid,CA,Battery,210.0,2026,Yes
+Sanborn Hybrid 3,Terra-Gen Operating Co-Hybrid,CA,Solar,103.0,2026,Yes
+Panhandle Solar,"Panhandle Solar, LLC",OK,Solar,102.0,2026,Yes
+Penn Hemlock Solar LLC,Dimension Energy LLC,PA,Solar,3.0,2026,Yes
+Fast Ave Solar LLC,Dimension Energy LLC,IL,Solar,5.0,2026,Yes
+"Willis Solar 1, LLC - (IL)",Dimension Energy LLC,IL,Solar,5.0,2026,Yes
+Pescara 1,Pescara 1 Solar LLC,NY,Solar,4.9,2026,Yes
+Pescara 2,Pescara 2 Solar LLC,NY,Solar,4.9,2026,Yes
+City of Milwaukee- Airport Expansion,WEC: City of Milwaukee - Airport Expansion,WI,Solar,4.6,2026,Yes
+Alligator Creek Solar,"Alligator Creek Solar, LLC",GA,Solar,80.0,2026,Yes
+"Snapdragon Solar, LLC","Snapdragon Solar, LLC",IL,Solar,28.0,2026,Yes
+Pivot Energy IL 7 LLC,Pivot Energy,IL,Solar,1.4,2026,Yes
+Pivot Energy PPA 29 LLC,Pivot Energy,CA,Battery,0.1,2026,Yes
+Pivot Energy PPA 29 LLC,Pivot Energy,CA,Solar,2.2,2026,Yes
+Pivot Solar 43 LLC,Pivot Energy,CO,Solar,3.5,2026,Yes
+Mills Solar Project,MidAmerican Energy Co,IA,Solar,50.0,2026,Yes
+PIKE Solar,"Pike Solar, LLC",IL,Solar,18.0,2026,Yes
+Weld Energy Storage,"Weld Energy Storage, LLC",CO,Battery,100.0,2026,Yes
+Bureau Solar 2 LLC,Pivot Energy,IL,Solar,2.5,2026,Yes
+Pivot Solar 57 LLC,Pivot Energy,CO,Solar,2.0,2026,Yes
+Pivot Solar 60 LLC,Pivot Energy,CO,Solar,1.1,2026,Yes
+"Bethlehem Energy Center, LLC - (VA)","East Point Energy, LLC",VA,Battery,20.0,2026,Yes
+"Railroad Energy Center, LLC","East Point Energy, LLC",VA,Battery,20.0,2026,Yes
+"Reid Energy Center, LLC","East Point Energy, LLC",VA,Battery,20.0,2026,Yes
+Mulqueeney Wind Energy,Mulqueeney Wind Energy LLC,CA,Wind,80.0,2026,Yes
+Riverhead - CVE,CVE US NY Riverhead 215 LLC,NY,Solar,4.9,2026,Yes
+Riverhead - CVE,CVE US NY Riverhead 215 LLC,NY,Battery,4.0,2026,Yes
+NL IL 2700 East,Standard Solar,IL,Solar,5.0,2026,Yes
+NL IL Lake,Standard Solar,IL,Solar,5.0,2026,Yes
+"Midfield Solar, LLC","Headwater Energy, LLC",NC,Solar,25.0,2026,Yes
+"Tanglewood Solar, LLC","Headwater Energy, LLC",NC,Solar,8.0,2026,Yes
+"Westfield Solar, LLC","Headwater Energy, LLC",NC,Solar,40.0,2026,Yes
+Keenesburg,ENGIE Distributed Renewables Development LLC,CO,Solar,7.2,2026,Yes
+Pivot Energy IL 55b LLC,Pivot Energy,IL,Solar,2.8,2026,Yes
+Pivot Solar 42 LLC,Pivot Energy,CO,Solar,1.9,2026,Yes
+"NCBP TEN, LLC",Pivot Energy,MD,Solar,1.4,2026,Yes
+Pivot Energy IL 55 LLC,Pivot Energy,IL,Solar,3.1,2026,Yes
+Steele Flats Energy Storage,"Steele Flats Energy Storage, LLC",NE,Battery,50.0,2026,Yes
+IL - Forefront Ameren- Route 40,"IL Solar Route 40 Project2, LLC",IL,Solar,2.0,2026,Yes
+IL-Forefront Ameren-Truitt 1,"IL Solar Truitt Project1, LLC",IL,Solar,2.0,2026,Yes
+IL-Forefront Ameren-Truitt 2,"IL Solar Truitt Project2, LLC",IL,Solar,2.0,2026,Yes
+Pivot Solar 58 LLC,Pivot Energy,CO,Solar,4.5,2026,Yes
+Ranch 4701,"Wonderful Renewable Energy, LLC.",CA,Solar,2.3,2026,Yes
+Chaberton Solar Crestone,Pivot Energy,DE,Solar,4.0,2026,Yes
+Willow Creek Energy Storage,"Willow Creek Energy Storage, LLC",OK,Battery,200.0,2026,Yes
+KN216,Generate Capital,IL,Solar,4.9,2026,Yes
+Tutuilla Solar,"Tutuilla Solar, LLC",OR,Solar,1.6,2026,Yes
+Sapphire Solar NY,AES Clean Energy,NY,Solar,2.4,2026,Yes
+"Westminster Reliability Project, LLC","RWE Americas, LLC",CA,Battery,110.0,2026,Yes
+"Big Rapids Solar WI, LLC","OneEnergy, Inc.",WI,Solar,6.0,2026,Yes
+"Campbellsport Solar WI, LLC","OneEnergy, Inc.",WI,Solar,6.0,2026,Yes
+"Honey Creek Solar WI, LLC",Wisconsin Electric Power Co,WI,Solar,6.0,2026,Yes
+"Germantown - Rockfield Rd Solar WI, LLC","OneEnergy, Inc.",WI,Solar,6.0,2026,Yes
+"Lime Kiln Solar, LLC","OneEnergy, Inc.",WI,Solar,6.0,2026,Yes
+"Little Rose Solar WI, LLC","OneEnergy, Inc.",WI,Solar,6.0,2026,Yes
+"Lyndon Solar WI, LLC","OneEnergy, Inc.",WI,Solar,5.0,2026,Yes
+"Maple Creek Solar WI, LLC","OneEnergy, Inc.",WI,Solar,5.0,2026,Yes
+"Root River Solar WI, LLC","OneEnergy, Inc.",WI,Solar,6.0,2026,Yes
+"Tichigan Solar WI, LLC","OneEnergy, Inc.",WI,Solar,6.0,2026,Yes
+IL - Renewable Properties - Bobcat - Whi,"RPIL Solar 9, LLC",IL,Solar,3.0,2026,Yes
+NJ - CS Energy - Tabernacle Sands Solar,"Tabernacle Sand Solar, LLC",NJ,Solar,3.0,2026,Yes
+IL - Renewable Properties - Bobcat - Wes,"RPIL Solar 14, LLC",IL,Solar,4.5,2026,Yes
+Bakers Falls Solar,"Bakers Falls Solar, LLC",NY,Solar,2.5,2026,Yes
+Grassy Grove Solar East,"Grassy Grove Solar East, LLC",NY,Solar,4.9,2026,Yes
+Four Mile Creek,"Four Mile Creek Solar, LLC",IL,Solar,5.0,2026,Yes
+Four Mile Creek Solar Two,"Four Mile Creek Solar Two, LLC",IL,Solar,3.0,2026,Yes
+Welcome Solar II,Welcome Solar II LLC,PA,Solar,21.0,2026,Yes
+Greenfield Solar 1 (IL),"Greenfield Solar 1, LLC",IL,Solar,3.6,2026,Yes
+Ladd Solar 3,"Ladd Solar 3, LLC",IL,Solar,4.5,2026,Yes
+North Pana,"North Pana Solar, LLC",IL,Solar,5.0,2026,Yes
+Pawpaw (IL),"Pawpaw Solar, LLC",IL,Solar,5.0,2026,Yes
+South Cherry Solar 1,"South Cherry Solar 1, LLC",IL,Solar,5.0,2026,Yes
+Sunset Road Solar 2,"Sunset Road Solar 2, LLC",IL,Solar,2.5,2026,Yes
+EESolar22,EESolar22 LLC,MN,Solar,2.6,2026,Yes
+"VS GP HI Solar I, LLC",Valta Energy,HI,Solar,2.0,2026,Yes
+McDonough Solar 4 LLC,Pivot Energy,IL,Solar,4.0,2026,Yes
+Delta Bobcat Solar,"Delta Bobcat Solar, LLC",MO,Solar,200.0,2026,Yes
+NL IL 1400 East,Standard Solar,IL,Solar,5.0,2026,Yes
+Downsville II,AES Clean Energy,MD,Solar,2.0,2026,Yes
+Belchertown Solar PV + Battery Project,"Agilitas Energy, Inc.",MA,Solar,2.8,2026,Yes
+Belchertown Solar PV + Battery Project,"Agilitas Energy, Inc.",MA,Battery,2.8,2026,Yes
+"Hibiscus Solar, LLC",Dimension Energy LLC,IL,Solar,5.0,2026,Yes
+NL IL Old Stage,Standard Solar,IL,Solar,5.0,2026,Yes
+Abes Run Solar,Oriden LLC,PA,Solar,20.0,2026,Yes
+Bexar Martinez BESS,Bexar Martinez LLC,TX,Battery,9.9,2026,Yes
+Dixon Lane CC,Standard Solar,MD,Solar,2.0,2026,Yes
+USS Coin Solar,USS Coin Solar LLC,MN,Solar,1.0,2026,No
+USS Finnegan Solar,USS Finnegan Solar LLC,MN,Solar,5.0,2026,No
+USS Montevideo Solar,USS Montevideo Solar LLC,MN,Solar,3.0,2026,No
+NV - Apple - Reno,"EDPRNA DG NV APL Reno, LLC",NV,Solar,20.0,2026,Yes
+OH - Marcy - Krugh,"CF OH Solar SR 309 Kenton, LLC",OH,Solar,3.1,2026,Yes
+OH - Marcy - Lincoln Bucyrus 1,"CF OH Solar Lincoln Hwy Bucyrus1, LLC",OH,Solar,5.0,2026,Yes
+Panama Energy Center,"Panama Energy Center, LLC",NE,Battery,80.0,2026,Yes
+Panama Energy Center,"Panama Energy Center, LLC",NE,Solar,202.0,2026,Yes
+Lawrenceburg Solar,"LUSS1, LLC",TN,Solar,6.1,2026,Yes
+Argyle Lake Solar LLC,Aligned Solar Partners 6 LP,IL,Solar,5.0,2026,Yes
+"Madison Street Solar, LLC",Aligned Solar Partners 6 LP,IL,Solar,5.0,2026,Yes
+"Revere Road Solar, LLC",Aligned Solar Partners 6 LP,IL,Solar,4.0,2026,Yes
+Lunenburg BESS,Aligned Solar Partners 6 LP,MA,Battery,5.0,2026,Yes
+SPG IL Camber Solar LLC,Aligned Solar Partners 6 LP,IL,Solar,3.8,2026,Yes
+OH - Eaton (Ulrich) DG Solar 1,"EDPRNA DG Eaton Solar, LLC",OH,Solar,5.0,2026,Yes
+RI- MooCow,"RI Moo Cow Solar, LLC",RI,Solar,3.5,2026,Yes
+PA - LOWES - Quakertown,"EDPRNA DG Energy Development, LLC",PA,Solar,1.1,2026,Yes
+OH - Marcy | Upper Sandusky 3 DG Solar,"CF OH Solar County Hwy 58 Upper Sandusky, LLC",OH,Solar,5.0,2026,Yes
+"Camp Creek Wind, LLC","RWE Americas, LLC",IL,Wind,200.0,2026,Yes
+"Buffalo Solar Farm, LLC","RWE Americas, LLC",IL,Solar,116.0,2026,Yes
+"Scioto Ridge Solar, LLC","RWE Americas, LLC",OH,Solar,110.0,2026,Yes
+Thomas Fitzhugh,Arkansas Electric Coop Corp,AR,Natural gas,69.3,2027,Yes
+Chanute 1,City of Chanute (KS),KS,Other,2.2,2027,Yes
+Chanute 1,City of Chanute (KS),KS,Other,2.2,2027,Yes
+Chanute 1,City of Chanute (KS),KS,Other,2.2,2027,Yes
+James River Power Station,City Utilities of Springfield - (MO),MO,Battery,31.0,2027,Yes
+McCartney,City Utilities of Springfield - (MO),MO,Natural gas,48.9,2027,Yes
+McCartney,City Utilities of Springfield - (MO),MO,Natural gas,48.9,2027,Yes
+McCartney,City Utilities of Springfield - (MO),MO,Natural gas,48.9,2027,Yes
+MU Combined Heat and Power Plant,Curators of the University of Missouri,MO,Natural gas,9.0,2027,Yes
+ITT Cogen Facility,"ITT Energy Tech Partners, LLC",IL,Natural gas,4.1,2027,Yes
+ITT Cogen Facility,"ITT Energy Tech Partners, LLC",IL,Natural gas,4.1,2027,Yes
+Temple SEGF,Temple University,PA,Natural gas,5.8,2027,Yes
+Shady Hills Combined Cycle Facility,"Shady Hills Energy Center, LLC",FL,Natural gas,612.0,2027,Yes
+"SE Athos II, LLC","SE Athos II, LLC",CA,Battery,100.0,2027,Yes
+"SE Athos II, LLC","SE Athos II, LLC",CA,Battery,102.3,2027,Yes
+"SE Athos II, LLC","SE Athos II, LLC",CA,Battery,200.0,2027,Yes
+Coastal Virginia Offshore Wind (CVOW) Commercial Project,Dominion Energy Inc.,VA,Wind,2640.0,2027,Yes
+Bensonhurst Energy Storage 1 LLC,Convergent Energy and Power LP,NY,Battery,5.0,2027,Yes
+Harrah's Atlantic City - POI 1 (Meeting,"Distributed Solar Development, LLC",NJ,Solar,2.3,2027,Yes
+Hill Solar 1,"Hill Solar 1, LLC",TX,Solar,405.0,2027,Yes
+CHP Plant,Howard University,DC,Natural gas,5.7,2027,Yes
+Borrego - Highland Ave,"Highland Ave Solar 1, LLC",MA,Solar,5.0,2027,Yes
+Borrego - Highland Ave,"Highland Ave Solar 1, LLC",MA,Battery,5.0,2027,Yes
+Gillard,38DN Asset Management LLC ,IL,Solar,5.0,2027,Yes
+Solitude,38DN Asset Management LLC ,IL,Solar,5.0,2027,Yes
+Agave,Arizona Public Service Co,AZ,Battery,150.0,2027,Yes
+Cape Generating Station,Cape HoldCo LLC,UT,Other,43.0,2027,Yes
+Cape Generating Station,Cape HoldCo LLC,UT,Other,43.0,2027,Yes
+Bensenville Ind Park 10-SLCHI410,Prologis Logistics Services Incorporated,IL,Solar,1.2,2027,Yes
+Franklin Park 2-SLCHI802,Prologis Logistics Services Incorporated,IL,Solar,1.2,2027,Yes
+McCook 2-SLCHI102,Prologis Logistics Services Incorporated,IL,Solar,2.0,2027,Yes
+Atlas VIII,Atlas VIII LLC,AZ,Battery,172.4,2027,Yes
+Callisto II Energy Center,Callisto II Energy Center LLC,TX,Battery,400.0,2027,Yes
+Palmdale Water District HQ,"East Avenue Q Solar Project 2022, LLC",CA,Solar,1.7,2027,Yes
+Palmdale Water District 6MG Tank,"East Avenue South Solar Project 2022, LLC",CA,Battery,0.3,2027,Yes
+Palmdale Water District 6MG Tank,"East Avenue South Solar Project 2022, LLC",CA,Solar,1.0,2027,Yes
+Town of Sharon Portfolio -Mt St Landfill,"Mountain Street Solar Project 2019, LLC",MA,Battery,5.7,2027,Yes
+Town of Sharon Portfolio -Mt St Landfill,"Mountain Street Solar Project 2019, LLC",MA,Solar,5.0,2027,Yes
+"Lowe's - 1440 - Rockford, IL RDC (POI 1)","South Springfield Avenue Solar Project 2022, LLC",IL,Solar,2.3,2027,Yes
+"Lowe's - 1440 - Rockford, IL RDC (POI 2)","South Springfield Avenue II Solar Project 2022, LLC",IL,Solar,2.3,2027,Yes
+Las Virgenes MWD - Composting Plant,"Las Virgenes Road Solar Project 2022, LLC",CA,Battery,0.5,2027,Yes
+Las Virgenes MWD - Composting Plant,"Las Virgenes Road Solar Project 2022, LLC",CA,Solar,0.9,2027,Yes
+Chalk Bluff Solar,Chalk Bluff Solar Energy LLC,AR,Solar,450.0,2027,Yes
+NorCal FPV 1 (Pond 2),"NorCal FPV 1, LLC",CA,Solar,1.8,2027,Yes
+Middle Lake,Florida Power & Light Co,FL,Solar,74.5,2027,Yes
+Saddle,Florida Power & Light Co,FL,Solar,74.5,2027,Yes
+Spanish Moss,Florida Power & Light Co,FL,Solar,74.5,2027,Yes
+Tangelo,Florida Power & Light Co,FL,Solar,74.5,2027,Yes
+County Line,Florida Power & Light Co,FL,Solar,74.5,2027,Yes
+Hendry,Florida Power & Light Co,FL,Solar,74.5,2027,Yes
+"Blue Jay Road Solar, LLC",Birch Creek Development,MO,Solar,66.0,2027,Yes
+MC Solar,"MC Solar, LLC",PA,Solar,50.0,2027,Yes
+Overnight Solar,Overnight Solar LLC,CA,Battery,150.0,2027,Yes
+Overnight Solar,Overnight Solar LLC,CA,Solar,150.0,2027,Yes
+SV CSG Roxana 1,SV CSG Roxana 1 LLC,IL,Solar,2.5,2027,Yes
+"Juliet Energy Project, LLC","Lightsource Renewable Energy Asset Management, LLC",OH,Solar,50.0,2027,Yes
+Country Acres Clean Power LLC,Clenera DevCo LLC,CA,Battery,172.0,2027,Yes
+Country Acres Clean Power LLC,Clenera DevCo LLC,CA,Solar,344.0,2027,Yes
+Backbone Creek BESS,Backbone BESS LLC,TX,Battery,121.0,2027,Yes
+BESS TX Camarine - BSHOU001,Prologis Logistics Services Incorporated BESS,TX,Battery,9.9,2027,Yes
+Hillsboro Solar Project,Ellomay USA Inc,TX,Solar,5.0,2027,Yes
+Hillsboro Solar Project,Ellomay USA Inc,TX,Solar,5.0,2027,Yes
+Duffy BESS,Duffy Energy Storage LLC,TX,Battery,235.9,2027,Yes
+SL Pembroke,"SL Pembroke, LLC",NY,Solar,4.0,2027,Yes
+SL Pembroke 2,"SL Pembroke 2, LLC",NY,Solar,5.0,2027,Yes
+Asheville Solar,Duke Energy Progress - (NC),NC,Solar,9.5,2027,Yes
+Waxwing Solar CSG,Waxwing Solar,CO,Solar,3.0,2027,Yes
+Ipswich MA BESS 1,Ipswich MA BESS 1 LLC,MA,Battery,5.0,2027,Yes
+L3 Harris San Diego,"Balboa Avenue I Solar Project 2023, LLC",CA,Solar,1.6,2027,Yes
+Sanger USD - Sanger West HS,"South Fowler Avenue Solar Project 2023, LLC",CA,Battery,0.5,2027,Yes
+Sanger USD - Sanger West HS,"South Fowler Avenue Solar Project 2023, LLC",CA,Solar,0.9,2027,Yes
+50 Meister Ave,"Meister Avenue Branchburg Solar Project 2024, LLC",NJ,Solar,1.5,2027,Yes
+Hashknife Energy Center LLC,Invenergy Services LLC,AZ,Solar,275.0,2027,Yes
+Hashknife Energy Center LLC,Invenergy Services LLC,AZ,Battery,275.0,2027,Yes
+Colorado Clean Energy Center (BESS),On Energy Storage,TX,Battery,10.1,2027,Yes
+Columbus Clean Energy Center (BESS),On Energy Storage,TX,Battery,10.1,2027,Yes
+Matagorda Clean Energy Center (BESS),On Energy Storage,TX,Battery,10.1,2027,Yes
+Emmons-Logan Energy Storage,"Emmons-Logan Energy Storage, LLC",ND,Battery,140.0,2027,Yes
+East Bernard,East Bernard LLC,TX,Battery,9.5,2027,Yes
+EDPR Scarlet III,EDPR Scarlet III LLC,CA,Battery,70.0,2027,Yes
+Sierra Solar,Sierra Solar LLC,AZ,Solar,25.0,2027,Yes
+"Murch Solar, LLC","Murch Solar, LLC",MI,Solar,85.0,2027,Yes
+"Two Blues Solar, LLC","Two Blues Solar, LLC",IL,Solar,40.0,2027,Yes
+Dry Land Prairie Energy Storage,"Dry Land Prairie Energy Storage, LLC",CO,Battery,250.0,2027,Yes
+Allen CSG,AES Clean Energy,IL,Solar,5.0,2027,Yes
+"DEL022-30423B Thorogoods Rd, LLC",Pivot Energy,DE,Solar,2.0,2027,Yes
+"CF IL Solar Marigold Lane, Flora2 LLC",Pivot Energy,IL,Solar,2.0,2027,Yes
+"Heron Clean Energy, LLC","NineDot Holdings, LLC",NY,Battery,4.9,2027,Yes
+"NCBP ONE, LLC",Pivot Energy,MD,Solar,2.5,2027,Yes
+GPI WACO Power,Graphic Packaging International - WACO,TX,Natural gas,43.4,2027,Yes
+100a Swiss Dale Farm,Pivot Energy,MD,Solar,2.0,2027,Yes
+Pivot Energy IL 52,Pivot Energy,IL,Solar,5.0,2027,Yes
+Chicopee BESS,Uriel Renovables S.A,MA,Battery,5.0,2027,Yes
+Framingham BESS,Uriel Renovables S.A,MA,Battery,5.0,2027,Yes
+DeVillez,AES Clean Energy,IL,Solar,3.3,2027,Yes
+"Stone Elephant Solar WI, LLC","OneEnergy, Inc.",WI,Solar,3.0,2027,Yes
+"4786A George Washington, LLC",Pivot Energy,MD,Solar,2.0,2027,Yes
+"4786B George Washington, LLC",Pivot Energy,MD,Solar,2.0,2027,Yes
+CF BESS NINE,"CF BESS Nine, LLC",TX,Battery,9.9,2027,No
+"Bungalow Solar, LLC",Dimension Energy LLC,IL,Solar,5.0,2027,Yes
+Trenton CSG 1 LLC,Dimension Energy LLC,IL,Solar,5.0,2027,Yes
+Trigo Sol Solar CSG,Trigo Sol Solar,NM,Solar,4.6,2027,Yes
+Raven Sol Solar CSG,Raven Sol Solar,NM,Solar,5.0,2027,Yes
+Gonzo Sol Solar CSG,Gonzo Sol Solar,NM,Solar,5.0,2027,Yes
+Indrio,Florida Power & Light Co,FL,Solar,74.5,2027,Yes
+Wood Stork,Florida Power & Light Co,FL,Solar,74.5,2027,Yes
+Westport Solar and Storage,Westport Route 88 Solar 1 LLC,MA,Battery,1.3,2027,Yes
+Westport Solar and Storage,Westport Route 88 Solar 1 LLC,MA,Solar,4.0,2027,Yes
+Circle City Energy Storage,Circle City Energy Storage LLC,CA,Battery,85.0,2027,Yes
+"Welcome Solar I, LLC",Welcome Solar LLC,PA,Solar,21.0,2027,Yes
+CA - Victor Valley College Campus,Victor Valley College - FFP,CA,Solar,2.0,2027,Yes
+MOC-1 High Performance Compute Center,"Valara Holdings, LLC",SC,Natural gas,2.0,2027,No
+MOC-1 High Performance Compute Center,"Valara Holdings, LLC",SC,Natural gas,2.0,2027,No
+MOC-1 High Performance Compute Center,"Valara Holdings, LLC",SC,Natural gas,2.0,2027,No
+MOC-1 High Performance Compute Center,"Valara Holdings, LLC",SC,Natural gas,2.0,2027,No
+MOC-1 High Performance Compute Center,"Valara Holdings, LLC",SC,Natural gas,2.0,2027,No
+MOC-1 High Performance Compute Center,"Valara Holdings, LLC",SC,Natural gas,2.0,2027,No
+MOC-1 High Performance Compute Center,"Valara Holdings, LLC",SC,Natural gas,2.0,2027,No
+MOC-1 High Performance Compute Center,"Valara Holdings, LLC",SC,Natural gas,2.0,2027,No
+MOC-1 High Performance Compute Center,"Valara Holdings, LLC",SC,Natural gas,2.0,2027,No
+MOC-1 High Performance Compute Center,"Valara Holdings, LLC",SC,Natural gas,2.0,2027,No
+MOC-1 High Performance Compute Center,"Valara Holdings, LLC",SC,Natural gas,2.0,2027,No
+MOC-1 High Performance Compute Center,"Valara Holdings, LLC",SC,Natural gas,2.0,2027,No
+MOC-1 High Performance Compute Center,"Valara Holdings, LLC",SC,Natural gas,2.0,2027,No
+MOC-1 High Performance Compute Center,"Valara Holdings, LLC",SC,Natural gas,2.0,2027,No
+MOC-1 High Performance Compute Center,"Valara Holdings, LLC",SC,Natural gas,2.0,2027,No
+MOC-1 High Performance Compute Center,"Valara Holdings, LLC",SC,Natural gas,2.0,2027,No
+MOC-1 High Performance Compute Center,"Valara Holdings, LLC",SC,Natural gas,2.0,2027,No
+MOC-1 High Performance Compute Center,"Valara Holdings, LLC",SC,Natural gas,2.0,2027,No
+MOC-1 High Performance Compute Center,"Valara Holdings, LLC",SC,Natural gas,2.0,2027,No
+MOC-1 High Performance Compute Center,"Valara Holdings, LLC",SC,Natural gas,2.0,2027,No
+MOC-1 High Performance Compute Center,"Valara Holdings, LLC",SC,Natural gas,2.0,2027,No
+MOC-1 High Performance Compute Center,"Valara Holdings, LLC",SC,Natural gas,2.0,2027,No
+MOC-1 High Performance Compute Center,"Valara Holdings, LLC",SC,Natural gas,2.0,2027,No
+MOC-1 High Performance Compute Center,"Valara Holdings, LLC",SC,Natural gas,2.0,2027,No
+Yates,Georgia Power Co,GA,Natural gas,482.8,2027,Yes
+Detroit Lakes,City of Detroit Lakes - (MN),MN,Other,13.0,2027,Yes
+West Point (PA),Merck & Co Inc-West Point,PA,Natural gas,2.5,2027,Yes
+Lange Generating Station,"Black Hills Power, Inc.",SD,Natural gas,16.6,2027,Yes
+Lange Generating Station,"Black Hills Power, Inc.",SD,Natural gas,16.6,2027,Yes
+Lange Generating Station,"Black Hills Power, Inc.",SD,Natural gas,16.6,2027,Yes
+Lange Generating Station,"Black Hills Power, Inc.",SD,Natural gas,16.6,2027,Yes
+Lange Generating Station,"Black Hills Power, Inc.",SD,Natural gas,16.6,2027,Yes
+Lange Generating Station,"Black Hills Power, Inc.",SD,Natural gas,16.6,2027,Yes
+SunEast Dog Corners Solar Project,"Altus Power America Management, LLC",NY,Solar,20.0,2027,Yes
+Armadillo Solar Center,AES Clean Energy,TX,Solar,175.0,2027,Yes
+Turkey Creek Solar Project,174 Power Global Corp.,CO,Solar,200.0,2027,Yes
+Novel Blilie Solar LLC,"Novel Blilie Solar, LLC",MN,Solar,1.0,2027,Yes
+Eagle Springs Hybrid,Sunraycer Assets I LLC,TX,Battery,55.1,2027,Yes
+Eagle Springs Hybrid,Sunraycer Assets I LLC,TX,Solar,110.1,2027,Yes
+Leatherleaf,Dimension Energy LLC,NY,Solar,5.0,2027,Yes
+Trenton Channel Energy Center,DTE Electric Company,MI,Battery,220.0,2027,Yes
+Piney Woods Solar,"Piney Woods Solar, LLC",TX,Solar,150.0,2027,Yes
+Bensenville Ind Park 11,Prologis Logistics Services Incorporated,IL,Solar,1.2,2027,Yes
+Bensenville Ind Park 2-SLCHI402,Prologis Logistics Services Incorporated,IL,Solar,1.1,2027,Yes
+Melrose Park 2-SLCHI547,Prologis Logistics Services Incorporated,IL,Solar,3.0,2027,Yes
+Northlake 2-SLCHI302,Prologis Logistics Services Incorporated,IL,Solar,1.6,2027,Yes
+Rio Lago Solar,Modal Power LLC,TX,Solar,123.0,2027,Yes
+Isaac Solar,"Industrial Bravo Project, LLC",TX,Solar,51.4,2027,Yes
+Key Energy Storage,Key Energy Storage LLC,CA,Battery,75.0,2027,Yes
+Key Energy Storage,Key Energy Storage LLC,CA,Battery,190.0,2027,Yes
+Key Energy Storage,Key Energy Storage LLC,CA,Battery,35.0,2027,Yes
+South Bay Dis Ctr 12 - SLLAX104,Prologis Logistics Services Incorporated,CA,Solar,1.2,2027,Yes
+Limewood Bell Renewables Solar,Modal Power LLC,TX,Solar,204.0,2027,Yes
+Tracy Renewable Power Plant,"Tracy Renewable Energy, LLC",CA,Other,5.0,2027,Yes
+"Stoneridge Solar, LLC","RWE Americas, LLC",TX,Battery,100.0,2027,Yes
+Bonacci 1,Generate Capital,IL,Solar,2.5,2027,Yes
+Bonacci 2,Generate Capital,IL,Solar,2.5,2027,Yes
+Hillview,Generate Capital,NY,Solar,5.0,2027,Yes
+SL Ashville,"SL Ashville, LLC",NY,Solar,3.8,2027,Yes
+SL Ashville 2,"SL Ashville 2, LLC",NY,Solar,4.3,2027,Yes
+Oregon Trail Solar,Avangrid Power LLC,OR,Solar,41.0,2027,Yes
+Little Falls PV,Little Falls PV LLC,NY,Solar,2.5,2027,Yes
+Mallory South PV I,Mallory South PV I LLC,NY,Solar,5.0,2027,Yes
+Pamela Heights I Energy Center,Pamela Heights I Energy Center LLC,TX,Battery,100.0,2027,Yes
+New Hickory Solar,New Hickory Solar LLC,TX,Solar,206.0,2027,Yes
+Beekman Solar,"Beekman PV I, LLC",LA,Solar,206.8,2027,Yes
+20525 Nordhoff PV (North),"Amiscope Nordhoff, LP",CA,Solar,1.9,2027,Yes
+"Monarch Creek Wind, LLC","Monarch Creek Wind, LLC",TX,Wind,287.6,2027,Yes
+Mallard Energy Storage,"Mallard Energy Storage, LLC",TX,Battery,250.0,2027,Yes
+Scholl Canyon,City of Glendale - (CA),CA,Other,3.0,2027,Yes
+Scholl Canyon,City of Glendale - (CA),CA,Other,3.0,2027,Yes
+Scholl Canyon,City of Glendale - (CA),CA,Other,3.0,2027,Yes
+Scholl Canyon,City of Glendale - (CA),CA,Other,3.0,2027,Yes
+Ryan Storage,Ryan Storage LLC,TX,Battery,50.0,2027,Yes
+Tanglewood BESS,North Carolina El Member Corp,NC,Battery,3.9,2027,Yes
+Windsor BESS,North Carolina El Member Corp,NC,Battery,3.9,2027,Yes
+Baldy Mesa Storage,AES Clean Energy,CA,Battery,50.0,2027,Yes
+Roccasecca BESS LLC,Roccasecca BESS LLC,NV,Battery,126.5,2027,Yes
+Blue Branch Solar,Birch Creek Development,IL,Solar,35.9,2027,Yes
+West Perry Planing Mill Road Solar LLC,Dimension Energy LLC,PA,Solar,3.0,2027,Yes
+Redlands DC 9 - sline609,Prologis Logistics Services Incorporated,CA,Battery,2.4,2027,Yes
+Redlands DC 9 - sline609,Prologis Logistics Services Incorporated,CA,Solar,2.6,2027,Yes
+Pivot Energy IL 70 LLC,Pivot Energy,IL,Solar,5.0,2027,Yes
+Kieser,AES Clean Energy,IL,Solar,5.0,2027,Yes
+Turnpike Solar Plant,"Duke Energy Florida, LLC",FL,Solar,74.9,2027,Yes
+"Piping Plover Clean Energy, LLC","NineDot Holdings, LLC",NY,Battery,2.3,2027,Yes
+Warbler Clean Energy LLC,"NineDot Holdings, LLC",NY,Battery,2.3,2027,Yes
+Water Willow A Clean Energy LLC,"NineDot Holdings, LLC",NY,Battery,3.9,2027,Yes
+Water Willow B Clean Energy LLC,"NineDot Holdings, LLC",NY,Battery,3.9,2027,Yes
+"Jamaica Community Energy, LLC","NineDot Holdings, LLC",NY,Battery,4.9,2027,Yes
+Carver Garden,Bullrock-NxtGenREA,MN,Solar,1.0,2027,Yes
+"VS HR Warner NEM, LLC",Valta Energy,CA,Solar,1.0,2027,Yes
+Marley Neck 3 - SLBAL005,Prologis Logistics Services Incorporated,MD,Solar,2.0,2027,Yes
+Marley Neck 4 - SLBAL006,Prologis Logistics Services Incorporated,MD,Solar,1.4,2027,Yes
+Newman Buffer,El Paso Electric Co,TX,Solar,102.2,2027,Yes
+Mount Whitney BESS,Mount Whitney BESS LLC,TX,Battery,11.0,2027,Yes
+Denali Energy Storage,Denali Energy Storage LLC,TX,Battery,11.0,2027,Yes
+Grey Wolf,ET Genco LLC,TX,Natural gas,10.0,2027,Yes
+"Janus Solar PV, LLC","RWE Americas, LLC",CA,Battery,106.3,2027,Yes
+Pivot Solar 45 LLC,Pivot Energy,CO,Solar,5.0,2027,Yes
+"Cologix - South Charleston, WV",Bloom Energy,WV,Natural gas,25.0,2027,Yes
+"Tallgrass - Cheyenne, WY",Bloom Energy,WY,Natural gas,702.0,2027,Yes
+"AEP - Hilliard, OH",Bloom Energy,OH,Natural gas,79.2,2027,Yes
+"County Road 2175N Solar, LLC",Aligned Solar Partners 6 LP,IL,Solar,5.0,2027,Yes
+Plant No 1 Freeport,Village of Freeport - (NY),NY,Other,3.0,2027,Yes
+Elk Station,"Golden Spread Electric Cooperative, Inc",TX,Natural gas,199.8,2027,Yes
+Braddock Lock and Dam,"Lock+ Hydro Friends Fund XLII, LLC",PA,Hydro,5.3,2027,No
+Easter,"Enbridge Wind (Easter), LLC",TX,Wind,152.0,2027,Yes
+Solar Carver 3 Hybrid,"Solar Carver 3, LLC",MA,Battery,1.0,2027,Yes
+Solar Carver 3 Hybrid,"Solar Carver 3, LLC",MA,Solar,1.0,2027,Yes
+Solar Carver 1 Hybrid,"Solar Carver 1, LLC",MA,Battery,2.0,2027,Yes
+Solar Carver 1 Hybrid,"Solar Carver 1, LLC",MA,Solar,2.0,2027,Yes
+Grape,"Westlands Grape, LLC",CA,Solar,246.4,2027,Yes
+JVR Energy Park LLC,JVR Energy Park LLC,CA,Solar,90.0,2027,Yes
+JVR Energy Park LLC,JVR Energy Park LLC,CA,Battery,70.0,2027,Yes
+Coyote Springs (TX),"HEN Infrastructure, L.L.C.",TX,Natural gas,10.0,2027,Yes
+Clear Fork Creek Solar and BESS SLF,Clear Fork,TX,Battery,600.0,2027,Yes
+Clear Fork Creek Solar and BESS SLF,Clear Fork,TX,Solar,600.0,2027,Yes
+Grizzly Ridge Solar,Grizzly Ridge Solar LLC,TX,Battery,10.0,2027,Yes
+Crossvine Solar,Crossvine Solar 1 LLC,IN,Solar,100.0,2027,Yes
+Nottingham Solar,Nottingham Solar LLC,OH,Solar,100.0,2027,Yes
+Jones City 2 Solar,"Lightsource Renewable Energy Asset Management, LLC",TX,Battery,200.0,2027,Yes
+Rock Rose Energy Storage,Rock Rose Energy Storage LLC,TX,Battery,200.0,2027,Yes
+Little Trout Solar,DTE Electric Company,MI,Solar,150.0,2027,Yes
+Bensenville Ind Park 4-SLCHI424,Prologis Logistics Services Incorporated,IL,Solar,1.7,2027,Yes
+Northlake 4-SLCHI304,Prologis Logistics Services Incorporated,IL,Solar,1.4,2027,Yes
+Braley Hill North Solar,"Agilitas Energy, Inc.",MA,Battery,5.0,2027,Yes
+Braley Hill North Solar,"Agilitas Energy, Inc.",MA,Solar,5.0,2027,Yes
+Featherbed Lane South Solar,"Agilitas Energy, Inc.",MA,Battery,1.0,2027,Yes
+Featherbed Lane South Solar,"Agilitas Energy, Inc.",MA,Solar,1.0,2027,Yes
+Randall Lane Solar,"Agilitas Energy, Inc.",MA,Battery,5.0,2027,Yes
+Randall Lane Solar,"Agilitas Energy, Inc.",MA,Solar,5.0,2027,Yes
+Snipatuit Road Solar,"Agilitas Energy, Inc.",MA,Battery,4.0,2027,Yes
+Snipatuit Road Solar,"Agilitas Energy, Inc.",MA,Solar,4.0,2027,Yes
+Greenwater BESS,"GREE bn, LLC",WA,Battery,200.0,2027,Yes
+Voyager Energy Storage,Voyager Energy Storage LLC,MI,Battery,100.0,2027,Yes
+Gatsby Energy Storage Project,Gatsby Energy Storage LLC,TX,Battery,103.4,2027,Yes
+Coyanosa Gas,"RPC Merchant, LLC",TX,Natural gas,2.5,2027,Yes
+Coyanosa Gas,"RPC Merchant, LLC",TX,Natural gas,2.5,2027,Yes
+Coyanosa Gas,"RPC Merchant, LLC",TX,Natural gas,2.5,2027,Yes
+Coyanosa Gas,"RPC Merchant, LLC",TX,Natural gas,2.5,2027,Yes
+Waterton Solar I,Public Service Co of Colorado,CO,Solar,4.0,2027,Yes
+Singer Solar,"Singer Solar, LLC",LA,Solar,300.0,2027,Yes
+Honeycomb Solar and Storage,"Honeycomb Solar Holdco, LLC",TX,Battery,76.5,2027,Yes
+Honeycomb Solar and Storage,"Honeycomb Solar Holdco, LLC",TX,Solar,74.8,2027,Yes
+Knox II PV,Knox II PV LLC,NY,Solar,5.0,2027,Yes
+Barton Branch IA,Barton Branch IA LLC,TX,Battery,200.0,2027,Yes
+Foxtrot Solar Energy LLC,Evergy Missouri West,MO,Solar,108.9,2027,Yes
+Essex VT BESS 1,Essex VT BESS 1 LLC,VT,Battery,16.0,2027,Yes
+Tennyson Solar,BNB Tennyson Solar LLC,TX,Solar,150.0,2027,Yes
+Sunflower Sky Energy Center,Evergy Missouri West,KS,Solar,65.0,2027,Yes
+Rosamond South II,"Golden Fields Solar VI, LLC",CA,Battery,48.0,2027,Yes
+Rosamond South II,"Golden Fields Solar VI, LLC",CA,Battery,92.0,2027,Yes
+Kalaeloa Home Lands Solar,Pivot Energy,HI,Solar,1.7,2027,Yes
+Hashknife Energy Center II LLC,Invenergy Services LLC,AZ,Solar,200.0,2027,Yes
+Hashknife Energy Center II LLC,Invenergy Services LLC,AZ,Battery,200.0,2027,Yes
+Oystercatcher Solar,"Cardinal Investment Company, Inc.",TX,Solar,197.0,2027,Yes
+SV CSG Brownstown 1,"SV CSG Brownstown 1, LLC",IL,Solar,1.0,2027,Yes
+Franklin White Church Road Solar LLC,Dimension Energy LLC,PA,Solar,3.0,2027,Yes
+Greenwood Bottom Road Solar LLC,Dimension Energy LLC,PA,Solar,3.0,2027,Yes
+Greenwood Route 254 Solar LLC,Dimension Energy LLC,PA,Solar,3.0,2027,Yes
+Macedon CSG LLC,Dimension Energy LLC,NY,Solar,5.0,2027,Yes
+Madison Taylor Road Solar LLC,Dimension Energy LLC,PA,Solar,3.0,2027,Yes
+Cincinnati CSG 1 LLC,Dimension Energy LLC,IL,Solar,5.0,2027,Yes
+Cincinnati CSG 2 LLC,Dimension Energy LLC,IL,Solar,5.0,2027,Yes
+Fabius CSG LLC,Dimension Energy LLC,NY,Solar,5.0,2027,Yes
+Wallace Solar - (TX),"Delaware Ranch Solar, LLC",TX,Solar,36.0,2027,Yes
+Scipio Solar,"Altus Power America Management, LLC",NY,Solar,18.0,2027,Yes
+Westside - (NM),"Saddle Butte Energy Farmington, LLC",NM,Natural gas,16.0,2027,Yes
+"Pioneer Creek Wind, LLC","NextEra Energy Resources, LLC",KS,Wind,252.0,2027,Yes
+MN CSG 2019-57,MN CSG 2019-57 LLC,MN,Solar,1.0,2027,No
+"Gum Swamp Solar, LLC","Headwater Energy, LLC",NC,Solar,80.0,2027,Yes
+Coral Honeysuckle Clean Energy LLC,"NineDot Holdings, LLC",NY,Battery,3.7,2027,Yes
+"Linden Clean Energy, LLC","NineDot Holdings, LLC",NY,Battery,3.7,2027,Yes
+Walker Solar,MN8 Energy LLC,PA,Solar,80.0,2027,Yes
+Crane Creek Garden,Bullrock-NxtGenREA,MN,Solar,5.0,2027,Yes
+Fuller Garden,Bullrock-NxtGenREA,MN,Solar,1.0,2027,Yes
+Kraemer Garden,Bullrock-NxtGenREA,MN,Solar,4.0,2027,Yes
+Grand Basin Energy Storage,"Grand Basin Energy Storage, LLC",MI,Battery,100.0,2027,Yes
+"Winchester Solar I, LLC","Torch Operating Company, LLC",AZ,Battery,87.8,2027,Yes
+"Winchester Solar I, LLC","Torch Operating Company, LLC",AZ,Solar,87.8,2027,Yes
+"VS Long Beach Solar One, LLC",Valta Energy,CA,Solar,2.3,2027,Yes
+Fry Ontario Solar Project,"Fry Foods, Inc.",OR,Solar,4.2,2027,Yes
+EESolar29,EESolar29 LLC,MN,Solar,5.0,2027,Yes
+Salem Route 11 Solar LLC,Dimension Energy LLC,PA,Solar,3.0,2027,Yes
+"Kyan Solar, LLC","RWE Americas, LLC",CA,Solar,100.0,2027,Yes
+Indigo Solar,Generate Capital,IL,Solar,5.0,2027,Yes
+CF BESS Seven,CF BESS Seven LLC,TX,Battery,9.9,2027,No
+CF BESS Two,"CF BESS Two, LLC",TX,Battery,9.9,2027,No
+CF BESS Ten,CF BESS Ten LLC,TX,Battery,9.9,2027,No
+Edgewater,Wisconsin Power & Light Co,WI,Battery,99.0,2027,Yes
+Pasco Cnty Solid Waste Resource Recovery,Pasco County - (FL),FL,Other,17.0,2027,Yes
+Chidsey Hill Road Solar,"NY Pulteney I, LLC",NY,Solar,3.0,2027,Yes
+"Springwater Solar, LLC","Springwater Solar, LLC",OH,Solar,155.0,2027,Yes
+Cattlemen Solar Park,Cattlemen Solar Park LLC,TX,Solar,240.0,2027,Yes
+"Myrtle Solar, LLC","Myrtle Solar, LLC",TX,Solar,313.0,2027,Yes
+Blackford Solar,"Leeward Asset Management, LLC",IN,Solar,150.0,2027,Yes
+Ripley Energy Center,"Associated Electric Coop, Inc",OK,Natural gas,419.0,2027,Yes
+Cattlemen Solar II,Cattlemen Solar Park II LLC,TX,Solar,200.0,2027,Yes
+Bensenville 14-SLCHI414,Prologis Logistics Services Incorporated,IL,Solar,1.3,2027,Yes
+Atlas BESS IV LLC,"ATLAS BESS IV, LLC",AZ,Battery,150.0,2027,Yes
+Pioneer Clean Energy Center,"Yuma bn, LLC",AZ,Solar,300.0,2027,Yes
+Pioneer Clean Energy Center,"Yuma bn, LLC",AZ,Battery,300.0,2027,Yes
+Solway Solar,Otter Tail Power Co,MN,Solar,50.0,2027,Yes
+SR Tullahoma,"SR Tullahoma, LLC",TN,Solar,200.0,2027,Yes
+Pelicans Jaw Hybrid Solar,Pelicans Jaw Solar LLC,CA,Battery,238.5,2027,Yes
+Pelicans Jaw Hybrid Solar,Pelicans Jaw Solar LLC,CA,Solar,440.0,2027,Yes
+Beavertail Solar,"Beavertail Solar, LLC",MO,Solar,400.0,2027,Yes
+Iron BESS,Panoche BESS LLC,CA,Battery,59.5,2027,Yes
+Pivot Energy Minnesota Solar 2,Pivot Energy,MN,Solar,1.0,2027,Yes
+Crimson Orchard Solar and BESS,Clenera DevCo LLC,ID,Battery,100.0,2027,Yes
+Crimson Orchard Solar and BESS,Clenera DevCo LLC,ID,Solar,100.0,2027,Yes
+American Canyon RV Boat Storage,Napa Junction RV Storage LLC,CA,Solar,1.9,2027,Yes
+Bartell South PV I,Bartell South PV I LLC,NY,Solar,3.0,2027,Yes
+Gabriel,San Gabriel Project LLC,CA,Battery,400.0,2027,Yes
+Amador BESS,BT Amador Storage LLC,TX,Battery,220.0,2027,Yes
+Orchard BESS,"IEP Tejas Verde, LLC",TX,Battery,10.0,2027,Yes
+Taft BESS,FE Taft LLC,MA,Battery,200.0,2027,Yes
+Rockford Plant 7,ENGIE Distributed Renewables Development LLC,IL,Solar,1.5,2027,Yes
+"TJA-NY-1806 Perth Rd Galway, LLC",Dimension Energy LLC,NY,Solar,3.3,2027,Yes
+Hockley,Hockley LLC,TX,Battery,9.9,2027,Yes
+Watertown Solar,"Watertown Solar, LLC",MI,Solar,154.4,2027,Yes
+"SL Portland Community, LLC","SL Portland Community, LLC",NY,Solar,3.5,2027,Yes
+"SL Portland Community 2, LLC","SL Portland Community 2, LLC",NY,Solar,3.8,2027,Yes
+Staccato BESS,Sunraycer Assets I LLC,TX,Battery,200.5,2027,Yes
+White Tank Energy Storage,"White Tank Energy Storage, LLC",AZ,Battery,100.0,2027,Yes
+"North Star Energy Storage, LLC","North Star Energy Storage, LLC",MN,Battery,80.0,2027,Yes
+Fort Lyon Solar,"Clay Creek Energy, LLC",CO,Solar,1.8,2027,Yes
+La Junta Solar,"Clay Creek Energy, LLC",CO,Solar,4.8,2027,Yes
+Lamar Solar,"Clay Creek Energy, LLC",CO,Solar,4.8,2027,Yes
+Trinidad Solar,"Clay Creek Energy, LLC",CO,Solar,1.8,2027,Yes
+Lonesome Camp Solar Plant,"Duke Energy Florida, LLC",FL,Solar,74.9,2027,Yes
+Cunningham Solar II,Southwestern Public Service Co,NM,Solar,196.0,2027,Yes
+WT2,ET Genco LLC,TX,Natural gas,10.0,2027,Yes
+"BWC Rexmere Lakes, LLC",BlueWave Energy,NY,Solar,5.0,2027,Yes
+"Odell Lake, LLC",BlueWave Energy,NY,Solar,3.8,2027,Yes
+Bonham Solar and Storage,J & J Solar Ranch LLC,TX,Solar,138.7,2027,Yes
+Hoke Solar Project,"Hoke Solar Project, LLC",TX,Battery,33.0,2027,Yes
+Hoke Solar Project,"Hoke Solar Project, LLC",TX,Solar,95.0,2027,Yes
+E W Brown,Kentucky Utilities Co,KY,Battery,125.0,2027,Yes
+Franklin Heating Station,Franklin Heating Station,MN,Natural gas,7.5,2027,Yes
+Franklin Heating Station,Franklin Heating Station,MN,Other,3.4,2027,Yes
+Franklin Heating Station,Franklin Heating Station,MN,Other,3.4,2027,Yes
+Franklin Heating Station,Franklin Heating Station,MN,Other,3.4,2027,Yes
+Franklin Heating Station,Franklin Heating Station,MN,Other,3.4,2027,Yes
+Franklin Heating Station,Franklin Heating Station,MN,Other,3.4,2027,Yes
+McGinness Hills 3,Ormat Nevada Inc,NV,Solar,14.0,2027,Yes
+Solar BESS Hybrid,Cobb Electric Membership Corporation,GA,Natural gas,2.0,2027,Yes
+Solar BESS Hybrid,Cobb Electric Membership Corporation,GA,Natural gas,2.0,2027,Yes
+Solar BESS Hybrid,Cobb Electric Membership Corporation,GA,Natural gas,2.0,2027,Yes
+OES Biogas Power,"Organic Energy Solutions, Inc.",CA,Other,1.3,2027,Yes
+OES Biogas Power,"Organic Energy Solutions, Inc.",CA,Other,1.3,2027,Yes
+SunEast Valley Solar Project,"Altus Power America Management, LLC",NY,Solar,20.0,2027,Yes
+Pecan Prairie South Solar,Repsol Renewables NA,TX,Solar,132.9,2027,Yes
+Pecan Prairie North Solar,Repsol Renewables NA,TX,Solar,324.1,2027,Yes
+Anode (Springville) BESS,Southern California Edison Co,CA,Battery,112.5,2027,Yes
+Anode (Springville) BESS,Southern California Edison Co,CA,Battery,112.5,2027,Yes
+Tehuacana Creek Solar,Parliament Energy Holdings LLC,TX,Solar,622.4,2027,Yes
+Maple Leaf Solar,Capital Power Corporation,NC,Solar,73.0,2027,Yes
+Fish Creek Solar Park,DTE Electric Company,MI,Battery,132.0,2027,Yes
+Pine River Solar Park,DTE Electric Company,MI,Battery,225.0,2027,Yes
+Coles Wind,"Coles Wind, LLC",IL,Wind,300.0,2027,Yes
+Firelands Wind,"Firelands Wind, LLC",OH,Wind,297.0,2027,Yes
+Cushman Road Solar,"Agilitas Energy, Inc.",MA,Battery,3.0,2027,Yes
+Cushman Road Solar,"Agilitas Energy, Inc.",MA,Solar,3.0,2027,Yes
+South Bay Dis Ctr 6-SLLAX680,Prologis Logistics Services Incorporated,CA,Solar,1.3,2027,Yes
+AC Ranch I,Lydian Energy,NM,Solar,75.0,2027,Yes
+SV CSG East St Louis,SV CSG East St Louis LLC,IL,Solar,5.0,2027,Yes
+Goodnight Wind II,"FGE Goodnight II, LLC",TX,Wind,265.5,2027,Yes
+Cold Creek Solar Park,DTE Electric Company,MI,Battery,100.0,2027,Yes
+Tracy BESS,Middle River Power,CA,Battery,40.0,2027,Yes
+Sunrise Magnolia DE,Standard Solar,DE,Solar,3.0,2027,Yes
+Hollis Creek Solar,"Hollis Creek PV I, LLC",LA,Solar,220.0,2027,Yes
+San Leandro 10 - sleba702,Prologis Logistics Services Incorporated,CA,Solar,1.0,2027,Yes
+Vast Sands Power,Permian Power I LLC,TX,Natural gas,440.0,2027,Yes
+Vast Sands Power,Permian Power I LLC,TX,Natural gas,440.0,2027,Yes
+Menard 1,ENGIE Distributed Renewables Development LLC,IL,Solar,2.8,2027,Yes
+Trenton Solar - (OH),ENGIE Distributed Renewables Development LLC,OH,Solar,9.5,2027,Yes
+Weirs Creek,Weirs Creek Solar LLC,KY,Solar,150.0,2027,Yes
+"Foxtail Flats Solar, LLC","Foxtail Flats Solar, LLC",NM,Battery,80.0,2027,Yes
+"Foxtail Flats Solar, LLC","Foxtail Flats Solar, LLC",NM,Solar,170.0,2027,Yes
+"Harper Creek Solar, LLC",Dimension Energy LLC,IL,Solar,5.0,2027,Yes
+Monroe Route 35 Solar LLC,Dimension Energy LLC,PA,Solar,3.0,2027,Yes
+Penn Shoofly Solar LLC,Dimension Energy LLC,PA,Solar,3.0,2027,Yes
+Blue Lake BESS,Northern States Power Co - Minnesota,MN,Battery,135.5,2027,Yes
+Clinton Solar 5,Pivot Energy,IL,Solar,2.6,2027,Yes
+Boxcar Energy Storage,"Boxcar Energy Storage, LLC",TX,Battery,150.0,2027,Yes
+"Winchester Solar II, LLC","Torch Operating Company, LLC",AZ,Battery,87.8,2027,Yes
+"Winchester Solar II, LLC","Torch Operating Company, LLC",AZ,Solar,87.8,2027,Yes
+Buckaroo Solar 1,"Buckaroo Solar 1, LLC",OR,Solar,2.4,2027,Yes
+"Willington Solar One, LLC",NJR Clean Energy Ventures Corporation,CT,Solar,2.0,2027,Yes
+Plainfield Solar One,NJR Clean Energy Ventures Corporation,CT,Solar,4.0,2027,Yes
+Blackman Battery Energy Storage System,City Utilities of Springfield - (MO),MO,Battery,5.0,2027,Yes
+Valerian Solar,Generate Capital,IL,Solar,4.5,2027,Yes
+Chaberton Solar Orchard Hill LLC,Aligned Solar Partners 6 LP,MD,Solar,3.2,2027,Yes
+Bushnell,City of Bushnell - (IL),IL,Other,2.5,2027,Yes
+Crawfordsville Power Plant,Crawfordsville Energy LLC,IN,Natural gas,16.3,2027,No
+Belleville,City of Belleville - (KS),KS,Other,3.0,2027,Yes
+Mill Creek (KY),Louisville Gas & Electric Co,KY,Natural gas,740.0,2027,Yes
+Rancho Penasquitos,San Diego County Water Auth,CA,Hydro,4.3,2027,Yes
+Rhubarb One SC,SolRiver Capital LLC,SC,Solar,9.6,2027,No
+Apple Hill Solar,Ecos Energy LLC,VT,Solar,2.0,2027,Yes
+Big Fork Solar,Big Fork Solar,SC,Battery,74.9,2027,No
+Juniper Solar,Juniper Solar,SC,Solar,74.9,2027,No
+SunEast Skyline Solar Project,SunEast Skyline Solar LLC,NY,Solar,20.0,2027,No
+SunEast Manchester Solar Project,SunEast Manchester Solar LLC,NY,Solar,20.0,2027,No
+Highland Solar North,"Placid Solar II, LLC",FL,Solar,74.9,2027,No
+Boulder Solar III LLC,174 Power Global Corp.,NV,Solar,128.0,2027,No
+Boulder Solar III LLC,174 Power Global Corp.,NV,Battery,128.0,2027,No
+Salt City Solar Project - Hybrid,Salt City Solar LLC,OH,Battery,12.5,2027,No
+ENGIE Solidago Solar Project - Hybrid,ENGIE Solidago Solar LLC,DE,Battery,12.5,2027,No
+Powells Creek Solar - Hybrid,"Powells Creek Farm Solar, LLC",VA,Battery,17.5,2027,No
+Sunnybrook Solar Project - Hybrid,"Sunnybrook Farm Solar, LLC",VA,Battery,12.5,2027,No
+Putnam Meadow Solar Station,"Putnam Meadow Solar Station, LLC",CT,Solar,4.0,2027,No
+Coyote Springs (TX),"HEN Infrastructure, L.L.C.",TX,Other,9.9,2027,No
+"Ursa Solar, LLC","Samsung C&T Renewables, LLC",WI,Solar,200.0,2027,No
+Clover Creek Solar,Dominion Energy Inc.,VA,Solar,77.2,2027,Yes
+"Conez Solar, LLC","Samsung C&T Renewables, LLC",GA,Solar,150.0,2027,No
+Beaver Creek Solar,"Panthera Grid Partners, LLC",PA,Solar,34.2,2027,No
+Iron Belt,"Iron Belt Energy Storage Project, LLC",TX,Battery,400.0,2027,No
+East Road Storage Project,Form Energy Inc.,CA,Battery,1.0,2027,No
+Cairos Solar and Storage,"Samsung C&T Renewables, LLC",TX,Solar,153.3,2027,No
+Cairos Solar and Storage,"Samsung C&T Renewables, LLC",TX,Battery,77.3,2027,No
+Zeta Solar & Storage,"Zeta Solar, LLC",CA,Solar,75.0,2027,Yes
+Zeta Solar & Storage,"Zeta Solar, LLC",CA,Battery,75.0,2027,Yes
+"Champaign BESS, LLC","Samsung C&T Renewables, LLC",TX,Battery,202.7,2027,No
+South Branch Solar,"Leeward Asset Management, LLC",OH,Solar,115.0,2027,No
+Internationale Ctr 11-SLCHI321,Prologis Logistics Services Incorporated,IL,Solar,1.8,2027,Yes
+Northlake 5-SLCHI305,Prologis Logistics Services Incorporated,IL,Solar,2.5,2027,Yes
+Templeton Wind,"Templeton Wind Energy Center, LLC",IN,Wind,200.2,2027,No
+KYMEA Energy Center I,Kentucky Municipal Energy Agency,KY,Natural gas,18.8,2027,Yes
+KYMEA Energy Center I,Kentucky Municipal Energy Agency,KY,Natural gas,18.8,2027,Yes
+KYMEA Energy Center I,Kentucky Municipal Energy Agency,KY,Natural gas,18.8,2027,Yes
+KYMEA Energy Center I,Kentucky Municipal Energy Agency,KY,Natural gas,18.8,2027,Yes
+Madena 4,ZGlobal Inc,CA,Battery,5.0,2027,No
+SR Magnolia,"SR Magnolia, LLC",MS,Solar,160.0,2027,Yes
+Fordyce - SLLAX680,Prologis Logistics Services Incorporated,CA,Solar,1.3,2027,Yes
+Watson 1,"NY Union I, LLC",NY,Solar,4.8,2027,Yes
+Watson 2,"NY Union II, LLC",NY,Solar,4.9,2027,Yes
+New Frontiers Solar,Clover Creek Solar Project LLC d/b/a New Frontiers Solar Park,KY,Solar,100.0,2027,No
+Midway BESS,Midway BESS LLC,CA,Battery,124.6,2027,Yes
+Glenarm BESS Plant,Glenarm BESS LLC,CA,Battery,25.0,2027,No
+"Freshwater Solar, LLC",Freshwater Solar LLC,MI,Solar,200.0,2027,Yes
+San Pedro Public Market (SPPM),"SPPM Operating, LLC",CA,Solar,1.2,2027,Yes
+Powerline Energy Storage,"Duke Energy Florida, LLC",FL,Battery,100.0,2027,Yes
+Beecher Solar Park,DTE Electric Company,MI,Solar,80.0,2027,Yes
+Marici,Marici Project LLC,CA,Battery,400.0,2027,Yes
+Blacks Creek Solar,"Blacks Creek Energy Center, LLC",ID,Solar,400.0,2027,Yes
+Pike County Solar,Illinois Rural Electric Coop,IL,Solar,1.0,2027,No
+Project Matador Gas Plant (PMG),Fermi America,TX,Natural gas,40.0,2027,No
+Project Matador Gas Plant (PMG),Fermi America,TX,Natural gas,40.0,2027,No
+Project Matador Gas Plant (PMG),Fermi America,TX,Natural gas,40.0,2027,No
+"Grant Solar, LLC",Geronimo Power,SD,Solar,99.0,2027,Yes
+Richmond Road Solar LLC,Dimension Energy LLC,VA,Solar,5.0,2027,No
+South Platte Storage,"South Platte Storage, LLC",CO,Battery,250.0,2027,Yes
+Gardenia 1,ZGlobal Inc,CA,Battery,3.0,2027,No
+Gardenia 1,ZGlobal Inc,CA,Solar,3.0,2027,No
+Jade Solar 3,ZGlobal Inc,CA,Battery,1.5,2027,No
+Jade Solar 3,ZGlobal Inc,CA,Solar,1.5,2027,No
+Raceway Solar - (CO),"Raceway Solar, LLC",CO,Solar,7.0,2027,No
+Romero Energy Center,"Romero Energy Center, LLC",AZ,Battery,225.0,2027,Yes
+Lucy Solar,Concho County Solar 1 LLC,TX,Solar,351.3,2027,Yes
+Cypert - Fallsburg I,"NY Fallsburg II, LLC",NY,Solar,5.0,2027,Yes
+PF Onsite BESS,PF Onsite Generation LLC,PA,Battery,21.0,2027,No
+Adams Creek Solar Project,"Adams Creek Solar Project, LLC",TX,Solar,250.0,2027,No
+Bee Branch IA,"Bee Branch IA, LLC",TX,Battery,200.0,2027,Yes
+Willow Solar,"Willow Solar, LLC",VA,Solar,12.0,2027,No
+SR 415 - NY Avoca I,"NY Avoca I, LLC",NY,Solar,3.3,2027,Yes
+City Breeze Energy Storage,"City Breeze Energy Storage, LLC",TX,Battery,140.0,2027,Yes
+Nine Springs Solar,Madison Gas & Electric Co,WI,Solar,8.0,2027,Yes
+Nash Solar,Ellomay USA Inc,TX,Solar,10.0,2027,Yes
+Mercer County Solar,Kentucky Utilities Co,KY,Solar,120.0,2027,Yes
+"Janus Solar PV, LLC","RWE Americas, LLC",CA,Solar,106.3,2027,Yes
+Skull Creek Solar,"Skull Creek Solar, LLC",TX,Solar,136.0,2027,Yes
+Tierra Blanco Solar,CIG DS1 Solar,TX,Solar,406.6,2027,Yes
+MH637,Generate Capital,IL,Solar,5.0,2027,Yes
+"Beardsley Creek, LLC",BlueWave Energy,NY,Solar,5.0,2027,Yes
+"BWC Basset Brook, LLC",BlueWave Energy,NY,Solar,3.0,2027,Yes
+"Coyote Road Solar, LLC","RWE Americas, LLC",IL,Solar,150.0,2027,Yes
+"Wythe BESS, LLC","RWE Americas, LLC",VA,Battery,52.0,2027,Yes
+New York University Central Plant,New York University,NY,Natural gas,2.9,2027,No
+Coolidge Generation Station,Salt River Project,AZ,Natural gas,49.5,2027,Yes
+Coolidge Generation Station,Salt River Project,AZ,Natural gas,49.5,2027,Yes
+Coolidge Generation Station,Salt River Project,AZ,Natural gas,49.5,2027,Yes
+Coolidge Generation Station,Salt River Project,AZ,Natural gas,49.5,2027,Yes
+Coolidge Generation Station,Salt River Project,AZ,Natural gas,49.5,2027,Yes
+Coolidge Generation Station,Salt River Project,AZ,Natural gas,49.5,2027,Yes
+KRS I Anahola Solar Hybrid,Kauai Island Utility Cooperative,HI,Battery,12.0,2027,No
+Palomino Solar,"Palomino Solar, LLC",OH,Solar,200.0,2027,Yes
+Raceway Solar,Freepoint Commodities LLC,DE,Solar,50.0,2027,Yes
+Cherry,"Westlands Cherry, LLC",CA,Battery,110.0,2027,No
+Cherry,"Westlands Cherry, LLC",CA,Solar,249.7,2027,No
+Big Creek Solar LLC,Big Creek Solar LLC,AR,Solar,400.0,2027,Yes
+"Hinds Solar, LLC","Hinds Solar, LLC",MS,Solar,150.0,2027,Yes
+Varnsen,Cypress Creek Renewables,IL,Solar,5.0,2027,No
+Hanson,Cypress Creek Renewables,TX,Solar,396.0,2027,No
+Blue Ridge Solar,Dominion Renewable Energy,VA,Solar,95.0,2027,Yes
+Chisme Solar and Storage,Red River Clean Energy,TX,Battery,146.0,2027,Yes
+Chisme Solar and Storage,Red River Clean Energy,TX,Solar,147.0,2027,Yes
+Cicero 3-SLCHI603,Prologis Logistics Services Incorporated,IL,Solar,1.9,2027,Yes
+Elk Grove 51-SLCHI151,Prologis Logistics Services Incorporated,IL,Solar,1.4,2027,Yes
+Glendale Heights 10-SLCHI910,Prologis Logistics Services Incorporated,IL,Solar,1.3,2027,Yes
+Alamo City ESS,Alamo City ESS LLC,TX,Battery,200.0,2027,No
+SR Middleton,"SR Middleton, LLC",TN,Solar,55.0,2027,Yes
+Pinecone,Florida Power & Light Co,FL,Solar,74.5,2027,Yes
+Catfish,Florida Power & Light Co,FL,Solar,74.5,2027,Yes
+Cocoplum,Florida Power & Light Co,FL,Solar,74.5,2027,Yes
+Hardwood Hammock,Florida Power & Light Co,FL,Solar,74.5,2027,Yes
+Joshua Creek,Florida Power & Light Co,FL,Solar,74.5,2027,Yes
+Maple Trail,Florida Power & Light Co,FL,Solar,74.5,2027,Yes
+Imperial Sun Solar,Imperial Sun Solar LLC,CA,Battery,100.0,2027,Yes
+Imperial Sun Solar,Imperial Sun Solar LLC,CA,Solar,100.0,2027,Yes
+Flint,Flint,OH,Battery,200.0,2027,Yes
+Maiden Creek Battery,"Duke Energy Carolinas, LLC",NC,Battery,50.0,2027,Yes
+Cedar Field Solar Park,DTE Electric Company,MI,Solar,145.0,2027,Yes
+Vaca BESS,Vaca Dixon BESS LLC,CA,Battery,59.5,2027,No
+Bishop Ranch - BR 3-GG,"Camino Ramon BR 3-GG Solar Project 2020, LLC",CA,Battery,0.6,2027,Yes
+Bishop Ranch - BR 3-GG,"Camino Ramon BR 3-GG Solar Project 2020, LLC",CA,Solar,1.1,2027,Yes
+Bishop Ranch - BR 3-GG,"Camino Ramon BR 3-GG Solar Project 2020, LLC",CA,Solar,0.2,2027,Yes
+Bishop Ranch - BR 3-HH,"Camino Ramon BR 3-HH Solar Project 2020, LLC",CA,Battery,0.6,2027,Yes
+Bishop Ranch - BR 3-HH,"Camino Ramon BR 3-HH Solar Project 2020, LLC",CA,Solar,0.6,2027,Yes
+Bishop Ranch - BR 3-HH,"Camino Ramon BR 3-HH Solar Project 2020, LLC",CA,Solar,0.2,2027,Yes
+Bishop Ranch - BR 3-FF,"Camino Ramon BR 3-FF Solar Project 2020, LLC",CA,Battery,0.6,2027,Yes
+Bishop Ranch - BR 3-FF,"Camino Ramon BR 3-FF Solar Project 2020, LLC",CA,Solar,0.6,2027,Yes
+Bishop Ranch - BR 3-FF,"Camino Ramon BR 3-FF Solar Project 2020, LLC",CA,Solar,0.2,2027,Yes
+Stockton 1 - slcva801,Prologis Logistics Services Incorporated,CA,Solar,1.0,2027,Yes
+Stockton 9 - slcva209,Prologis Logistics Services Incorporated,CA,Solar,1.0,2027,Yes
+Cheyenne Ridge II,Public Service Co of Colorado,CO,Wind,438.0,2027,Yes
+"Portage Solar, LLC",Geronimo Power,WI,Solar,250.0,2027,Yes
+"Four Mile Mesa Solar, LLC","Four Mile Mesa Solar, LLC",NM,Solar,100.0,2027,Yes
+"Four Mile Mesa Solar, LLC","Four Mile Mesa Solar, LLC",NM,Battery,100.0,2027,Yes
+Sherwood Forest BESS,"Entergy New Orleans, LLC",LA,Battery,7.7,2027,No
+Lobelia Clean Energy LLC,"NineDot Holdings, LLC",NY,Battery,4.9,2027,Yes
+Lobelia 4452 Clean Energy LLC,"NineDot Holdings, LLC",NY,Battery,4.9,2027,Yes
+"Wintergreen Clean Energy, LLC","NineDot Holdings, LLC",NY,Battery,4.9,2027,Yes
+Wintergreen B Clean Energy LLC,"NineDot Holdings, LLC",NY,Battery,4.9,2027,Yes
+Wintergreen C Clean Energy LLC,"NineDot Holdings, LLC",NY,Battery,4.9,2027,Yes
+Wintergreen D Clean Energy LLC,"NineDot Holdings, LLC",NY,Battery,4.9,2027,Yes
+Clems Way Solar,CleanCapital Holdings,MA,Solar,5.0,2027,Yes
+Groton Flanders Road Landfill,NJR Clean Energy Ventures Corporation,CT,Solar,5.0,2027,Yes
+Pledger Solar I,Ellomay USA Inc,TX,Solar,5.0,2027,Yes
+Pledger Solar II,Ellomay USA Inc,TX,Solar,5.0,2027,Yes
+SOSA Energy Center,"SOSA Energy Center, LLC",TX,Battery,155.8,2027,Yes
+Vernia,Florida Power & Light Co,FL,Solar,74.5,2027,Yes
+"BWC Kecks Center Creek, LLC",BlueWave Energy,NY,Solar,3.4,2027,Yes
+"BWC Briggs Run, LLC",BlueWave Energy,NY,Solar,5.0,2027,Yes
+"BWC Indian Rd Pond, LLC",BlueWave Energy,NY,Solar,3.6,2027,Yes
+Star Dairy Solar and Storage,Star Dairy Solar LLC,TX,Battery,205.2,2027,Yes
+Star Dairy Solar and Storage,Star Dairy Solar LLC,TX,Solar,115.6,2027,Yes
+Bonham Solar and Storage,J & J Solar Ranch LLC,TX,Battery,104.5,2027,Yes
+Volt Facility,"Kinetik Power, LLC",TX,Natural gas,44.2,2027,No
+Lansing,Interstate Power and Light Co,IA,Battery,150.0,2027,Yes
+Tecumseh,City of Tecumseh - (NE),NE,Other,2.1,2027,Yes
+Tecumseh,City of Tecumseh - (NE),NE,Other,2.1,2027,Yes
+Bayonne Energy Center,Bayonne Energy Center LLC,NJ,Battery,49.8,2027,Yes
+Meridian Wind Park,DTE Electric Company,MI,Battery,225.0,2027,Yes
+"Stark Solar, LLC","Samsung C&T Renewables, LLC",OH,Solar,150.0,2027,No
+TX Nazareth Solar,Vesper Energy Development LLC,TX,Solar,201.0,2027,No
+"Dios BESS, LLC","Samsung C&T Renewables, LLC",TX,Battery,201.6,2027,No
+Pepper Solar Farm,"Pepper Solar Farm, LLC",TX,Solar,120.0,2027,Yes
+SR Puryear,"SR Puryear, LLC",TN,Solar,50.0,2027,Yes
+Bloomfield Solar,"Bloomfield Solar, LLC",NY,Solar,5.0,2027,Yes
+Pine Forest Solar I,"Pine Forest Solar I, LLC",TX,Battery,200.0,2027,Yes
+CO Bar C Solar and BESS,Clenera DevCo LLC,AZ,Battery,206.0,2027,Yes
+CO Bar C Solar and BESS,Clenera DevCo LLC,AZ,Solar,206.0,2027,Yes
+Snowflake A Solar and BESS,Clenera DevCo LLC,AZ,Solar,475.0,2027,Yes
+Snowflake A Solar and BESS,Clenera DevCo LLC,AZ,Battery,475.0,2027,Yes
+Sommer,Generate Capital,IL,Solar,2.0,2027,Yes
+Lucky 7 Solar Farm LLC,Lucky 7 Solar Farm LLC,TX,Solar,100.0,2027,Yes
+Cooperative Solar Three-Marion,"East Kentucky Power Coop, Inc",KY,Solar,96.0,2027,No
+Grace Energy Center,"Grace Orchard Interconnection, LLC",CA,Solar,500.0,2027,No
+Madden Creek Solar,"Madden Creek Solar, LLC",IL,Solar,5.0,2027,No
+Swenson Solar,Swenson Solar LLC,TX,Solar,600.0,2027,Yes
+Cobalt,RE Cobalt LLC,CA,Solar,250.0,2027,Yes
+Blue Aster Clean Energy LLC,"NineDot Holdings, LLC",NY,Battery,4.9,2027,Yes
+Blue Aster B Clean Energy LLC,"NineDot Holdings, LLC",NY,Battery,4.9,2027,Yes
+Blue Aster C Clean Energy LLC,"NineDot Holdings, LLC",NY,Battery,4.9,2027,Yes
+Mazaska Garden,Bullrock-NxtGenREA,MN,Solar,5.0,2027,Yes
+Logging Swamp North,CleanCapital Holdings,MA,Solar,5.0,2027,Yes
+Logging Swamp South,CleanCapital Holdings,MA,Solar,5.0,2027,Yes
+Hoyte Solar,Milano Solar LLC,TX,Solar,206.8,2027,Yes
+Marion County Solar,Kentucky Utilities Co,KY,Solar,120.0,2027,Yes
+Mesa View,Mesa View Storage LLC,TX,Battery,250.0,2027,Yes
+"Desert Pine Solar, LLC","Lightsource Renewable Energy Asset Management, LLC",TX,Solar,150.0,2027,No
+"Desert Pine Solar, LLC","Lightsource Renewable Energy Asset Management, LLC",TX,Battery,150.0,2027,No
+Laurel Energy Center,"Laurel Energy Center, LLC",TX,Wind,312.0,2027,Yes
+Happy Dog Solar,Rosula Solar LLC,TX,Solar,85.2,2027,Yes
+Ergon Refining Vicksburg,Ergon Refining Inc,MS,Natural gas,7.9,2027,Yes
+Ergon Refining Vicksburg,Ergon Refining Inc,MS,Natural gas,7.9,2027,Yes
+Ameresco Ox Mountain,AMERESCO Ox Mountain Energy LLC,CA,Other,3.0,2027,No
+"West River Solar, LLC","West River Solar, LLC",NC,Solar,40.0,2027,Yes
+SunEast Flat Hill Solar Project,"Altus Power America Management, LLC",NY,Solar,20.0,2027,Yes
+Austin Creek Solar,Engie North America,IL,Solar,140.0,2027,No
+Patoka Solar,Engie North America,IN,Solar,250.0,2027,No
+Prairie Oak Solar,Engie North America,IL,Solar,250.0,2027,No
+Hillsboro Solar 3,"Panthera Grid Partners, LLC",AL,Solar,200.0,2027,No
+Indigo Solar & Storage,Innovative Solar 245 LLC,TX,Battery,240.0,2027,Yes
+"Lupinus Solar 1, LLC",Sunraycer Assets I LLC,TX,Battery,83.0,2027,Yes
+"Lupinus Solar 1, LLC",Sunraycer Assets I LLC,TX,Solar,165.0,2027,Yes
+Turney Energy Center,"Associated Electric Coop, Inc",MO,Natural gas,419.0,2027,Yes
+Elm Flats Solar,"Headwater Energy, LLC",TX,Battery,250.0,2027,Yes
+Elm Flats Solar,"Headwater Energy, LLC",TX,Solar,125.0,2027,Yes
+Scotch Grove Solar,Cypress Creek Renewables,NC,Solar,80.0,2027,No
+Willis Storage,"Belltown Power Texas 2, LLC",TX,Battery,176.1,2027,No
+Romeoville 34 - SLCHI234 - BSCHI234,Prologis Logistics Services Incorporated,IL,Battery,0.5,2027,Yes
+SR Horus,"SR Horus, LLC",KY,Solar,79.7,2027,Yes
+Cedar Range Solar,Cedar Range LLC,TX,Solar,150.0,2027,No
+Gilman Solar LLC,Gilman Solar LLC PV,IL,Solar,4.5,2027,Yes
+Singing Grass Wind,Public Service Co of Colorado,CO,Wind,603.0,2027,Yes
+New Hill 1 Battery,Duke Energy Progress - (NC),NC,Battery,56.0,2027,Yes
+City of Detroit Greenfield,DTE Electric Company,MI,Solar,7.0,2027,No
+High Noon Solar Energy LLC,Invenergy Services LLC,WI,Solar,300.0,2027,Yes
+El Patrimonio,Heritage Solar LLC,TX,Solar,150.0,2027,No
+Rock Island Generation Project,Kerrville Public Utility Board Public Facility Corp,TX,Natural gas,20.3,2027,No
+Rock Island Generation Project,Kerrville Public Utility Board Public Facility Corp,TX,Natural gas,20.3,2027,No
+Rock Island Generation Project,Kerrville Public Utility Board Public Facility Corp,TX,Natural gas,20.3,2027,No
+Rock Island Generation Project,Kerrville Public Utility Board Public Facility Corp,TX,Natural gas,20.3,2027,No
+Rock Island Generation Project,Kerrville Public Utility Board Public Facility Corp,TX,Natural gas,20.3,2027,No
+Rock Island Generation Project,Kerrville Public Utility Board Public Facility Corp,TX,Natural gas,20.3,2027,No
+Henderson County Solar,Stellar Renewable Power,KY,Solar,51.1,2027,Yes
+Project Matador Gas Plant (PMG),Fermi America,TX,Natural gas,18.9,2027,No
+Project Matador Gas Plant (PMG),Fermi America,TX,Natural gas,18.9,2027,No
+Project Matador Gas Plant (PMG),Fermi America,TX,Natural gas,18.9,2027,No
+Project Matador Gas Plant (PMG),Fermi America,TX,Natural gas,18.9,2027,No
+Project Matador Gas Plant (PMG),Fermi America,TX,Natural gas,18.9,2027,No
+Project Matador Gas Plant (PMG),Fermi America,TX,Natural gas,18.9,2027,No
+Project Matador Gas Plant (PMG),Fermi America,TX,Natural gas,18.9,2027,No
+SV CSG North Creek 1,"SV CSG North Creek 1, LLC",IL,Solar,2.1,2027,No
+Gateway#1&2 (Newark CA),"Coast Energy Holdings, LLC",CA,Solar,1.1,2027,No
+Milford Solar Phase II,"Milford Solar Phase II, LLC",UT,Solar,310.0,2027,Yes
+Corazon Energy Storage,"Corazon Energy Storage, LLC",NM,Battery,150.0,2027,Yes
+Montour Tower Drive Solar LLC,Dimension Energy LLC,PA,Solar,3.0,2027,No
+Pinopolis BESS,Pinopolis BESS LLC,SC,Battery,300.0,2027,Yes
+Edgecombe Solar LLC,Invenergy Services LLC,NC,Solar,75.0,2027,Yes
+Eastern BlueBird Clean Energy LLC,"NineDot Holdings, LLC",NY,Battery,4.4,2027,Yes
+"Northern Cardinal Clean Energy, LLC","NineDot Holdings, LLC",NY,Battery,4.4,2027,Yes
+Dawn Harvest Solar Energy Center LLC,Invenergy Services LLC,WI,Solar,150.0,2027,No
+Towner Wind,Public Service Co of Colorado,CO,Wind,500.0,2027,No
+Pure Hedge LLC,Pure Hedge LLC,CT,Battery,20.0,2027,Yes
+Pure Hedge LLC,Pure Hedge LLC,CT,Solar,70.0,2027,Yes
+Red Hawk,Arizona Public Service Co,AZ,Natural gas,49.0,2027,Yes
+Red Hawk,Arizona Public Service Co,AZ,Natural gas,49.0,2027,Yes
+Red Hawk,Arizona Public Service Co,AZ,Natural gas,49.0,2027,Yes
+Red Hawk,Arizona Public Service Co,AZ,Natural gas,49.0,2027,Yes
+Red Hawk,Arizona Public Service Co,AZ,Natural gas,49.0,2027,Yes
+Red Hawk,Arizona Public Service Co,AZ,Natural gas,49.0,2027,Yes
+Red Hawk,Arizona Public Service Co,AZ,Natural gas,49.0,2027,Yes
+Red Hawk,Arizona Public Service Co,AZ,Natural gas,49.0,2027,Yes
+SunEast Hills Solar Project,Hills Solar NY LLC,NY,Solar,20.0,2027,No
+SunEast Grassy Knoll Solar Project,Grassy Knoll Solar NY LLC,NY,Solar,20.0,2027,No
+Plum Nellie Wind Farm LLC,Plum Nellie Wind Farm LLC,KS,Wind,201.6,2027,No
+OCI Hillsboro,HEC Renewable Energy America LLC,TX,Solar,200.0,2027,Yes
+Yellow Viking Solar,Lydian Energy,TX,Solar,170.0,2027,No
+Bear Valley Battery Plant,Bear Valley Electric Service,CA,Battery,5.0,2027,No
+Sunrise Wind,Orsted Wind Power North America LLC,NY,Wind,924.0,2027,Yes
+Castle Bluff Energy Center,Union Electric Co - (MO),MO,Natural gas,216.0,2027,No
+Castle Bluff Energy Center,Union Electric Co - (MO),MO,Natural gas,216.0,2027,No
+Castle Bluff Energy Center,Union Electric Co - (MO),MO,Natural gas,216.0,2027,No
+McDowell Creek Solar LLC,McDowell Creek Solar LLC,NC,Solar,2.0,2027,Yes
+Concho Pearl Solar and Storage,Red River Clean Energy,TX,Battery,162.4,2027,No
+Concho Pearl Solar and Storage,Red River Clean Energy,TX,Solar,171.9,2027,No
+Sandersville Solar,"Sandersville Solar, LLC",GA,Solar,50.0,2027,No
+Delta Solar Plant,Entergy Mississippi LLC,LA,Solar,80.0,2027,Yes
+Frontier Solar,"FRON bn, LLC",KY,Solar,120.0,2027,Yes
+Empire Wind 1,Empire Offshore Wind LLC,NY,Wind,810.0,2027,Yes
+Darkwood Solar,"Mustang Creek Solar I, LLC",TX,Solar,150.7,2027,No
+Rock N' Roll,Lydian Energy,TX,Battery,250.0,2027,No
+Eagle Creek Solar Park LLC,Eagle Creek Solar Park LLC,MI,Solar,120.0,2027,No
+Allen 2 BESS,"Duke Energy Carolinas, LLC",NC,Battery,167.0,2027,No
+Red Egret,"Red Egret, LLC",TX,Battery,300.0,2027,Yes
+Grace Energy Center,"Grace Orchard Interconnection, LLC",CA,Battery,500.0,2027,No
+"Fiddle Leaf Solar, LLC","Lightsource Renewable Energy Asset Management, LLC",OK,Solar,80.0,2027,Yes
+"Sleepy Creek Solar, LLC","Headwater Energy, LLC",NC,Solar,80.0,2027,Yes
+Roseate Tern Clean Energy LLC,"NineDot Holdings, LLC",NY,Battery,3.3,2027,Yes
+Pace Road Battery Storage,Tampa Electric Co,FL,Battery,20.0,2027,Yes
+Royal Slope,Royal Slope Solar LLC,WA,Battery,260.0,2027,No
+Royal Slope,Royal Slope Solar LLC,WA,Solar,260.0,2027,No
+Benton Solar,"Benton Solar, LLC",MN,Solar,100.0,2027,Yes
+"Cone Renewable Energy Project, LLC","Cone Renewable Energy Project, LLC",TX,Wind,150.0,2027,Yes
+Culpepper Solar,Culpepper Solar,SC,Solar,74.9,2027,No
+Rollins Solar,Rollins Solar,SC,Solar,74.9,2027,No
+Ross Solar,Ross Solar,SC,Solar,74.9,2027,No
+Shorthorn Solar,Shorthorn Solar,SC,Solar,60.0,2027,No
+KY No. 11 L&D Hydroelectric Project,"Lock 11 Hydro Partners, LLC",KY,Hydro,0.6,2027,No
+KY No. 11 L&D Hydroelectric Project,"Lock 11 Hydro Partners, LLC",KY,Hydro,0.6,2027,No
+KY No. 11 L&D Hydroelectric Project,"Lock 11 Hydro Partners, LLC",KY,Hydro,0.6,2027,No
+KY No. 11 L&D Hydroelectric Project,"Lock 11 Hydro Partners, LLC",KY,Hydro,0.2,2027,No
+KY No. 11 L&D Hydroelectric Project,"Lock 11 Hydro Partners, LLC",KY,Hydro,0.2,2027,No
+KY No. 11 L&D Hydroelectric Project,"Lock 11 Hydro Partners, LLC",KY,Hydro,0.6,2027,No
+SunEast Watkins Road Solar Project,Watkins Road Solar NY LLC,NY,Solar,20.0,2027,No
+Shepherd's Run Solar,Shepherd's Run Solar,NY,Solar,42.0,2027,No
+Tracy Solar Energy Center,"EDF Renewables Development, Inc.",NY,Solar,119.0,2027,No
+Homer Solar Energy Center,"EDF Renewables Development, Inc.",NY,Solar,90.0,2027,No
+Hatchery Solar,"Hatchery Solar, LLC",NY,Solar,20.0,2027,No
+"Black Walnut Solar, LLC",Cypress Creek Renewables,NC,Solar,80.0,2027,No
+CA Bloomington 2551 S Lilac Avenue Micro,Catalyze Bloomington 2551 S Lilac Avenue Microgrid LLC,CA,Solar,1.0,2027,Yes
+CA Riverside 2356 Fleetwood Dr.,Catalyze Riverside 2356 Fleetwood Drive Microgrid LLC,CA,Solar,2.0,2027,Yes
+Rock House Solar,"EDF Renewables Development, Inc.",GA,Solar,250.0,2027,No
+Cosper Solar,Gransolar Texas Twenty LLC,TX,Solar,148.2,2027,No
+Drawhorn Solar,"Drawhorn Solar, LLC",GA,Solar,80.0,2027,No
+Puuloa Solar,Puuloa Solar LLC,HI,Solar,6.4,2027,No
+Puuloa Solar,Puuloa Solar LLC,HI,Battery,6.0,2027,No
+Wildcat Ranch Energy Storage,"Wildcat Ranch Energy Storage, LLC",TX,Battery,120.0,2027,No
+Ho-Fel Solar,Ho-Fel Solar LLC,VA,Solar,50.2,2027,Yes
+Dover Solar (PA),"Dover Solar, LLC (PA)",PA,Solar,75.0,2027,No
+SV CSG Ottawa 1,SV CSG Ottawa 1 LLC,IL,Solar,3.0,2027,No
+Plant X Solar,Southwestern Public Service Co,TX,Battery,150.0,2027,Yes
+Cooperative Solar Two-Fayette,"East Kentucky Power Coop, Inc",KY,Solar,40.0,2027,Yes
+SV CSG Sun Trust Solar,"SV CSG Sun Trust Solar, LLC",IL,Solar,5.0,2027,Yes
+Cabokenze Energy Storage,"Cabokenze Energy Storage, LLC",GA,Battery,76.0,2027,No
+Muncy Creek Lime Bluff Road Solar,Dimension Energy LLC,PA,Solar,3.0,2027,No
+Cortland CSG 2 LLC,Dimension Energy LLC,NY,Solar,5.0,2027,Yes
+Bigler - PA 0409 (Flango 1),CVE US PA Bigler 409 LLC,PA,Solar,3.0,2027,Yes
+Buckingham - PA 0151 (Crea),CVE US PA BUCKINGHAM 151 LLC,PA,Solar,3.0,2027,Yes
+Burrell - PA 0396 (Copeland),CVE US PA Burrell 396 LLC,PA,Solar,3.0,2027,Yes
+CVE US PA Dayton 379,CVE US PA Dayton 379 LLC,PA,Solar,3.0,2027,Yes
+Jones - PA 0399 (Rhodes),CVE US PA Jones 399 LLC,PA,Solar,3.0,2027,Yes
+Sherco BESS,Northern States Power Co - Minnesota,MN,Battery,300.0,2027,Yes
+Suffolk - VA 0141 (Johnson South),CVE US VA Suffolk 141 LLC,VA,Solar,5.0,2027,Yes
+Waynesboro - VA 0426 (Patterson B),CVE US VA Patterson 426 LLC,VA,Solar,5.0,2027,Yes
+Unity - PA 0385 (Soccerhound),CVE US PA Latrobe 385 LLC,PA,Solar,3.0,2027,Yes
+Wetmore - PA 0187 (Chittester),CVE US PA Kane 187 LLC,PA,Solar,3.0,2027,Yes
+Kittanning - PA 0383 (Hoeter),CVE US PA Kittanning 383 LLC,PA,Solar,3.0,2027,Yes
+Flatland Solar,"Flatland Solar Energy, LLC",TX,Solar,180.0,2027,Yes
+Mammoth Plains Energy Storage,"Mammoth Plains Energy Storage, LLC",OK,Battery,150.0,2027,No
+Lorenzo Energy Storage,"Lorenzo Energy Storage, LLC",TX,Battery,50.0,2027,No
+Palo Duro Energy Storage,"Palo Duro Energy Storage, LLC",TX,Battery,150.0,2027,No
+Jarratt Energy Facility,"Torch Operating Company, LLC",VA,Solar,16.3,2027,No
+Jarratt Energy Facility,"Torch Operating Company, LLC",VA,Solar,14.9,2027,No
+Jarratt Energy Facility,"Torch Operating Company, LLC",VA,Solar,22.4,2027,No
+White Pine Energy Storage,"White Pine Energy Storage, LLC",GA,Battery,100.0,2027,No
+Saunders Crossing Energy Storage,"Saunder's Crossing Energy Storage, LLC",GA,Battery,150.0,2027,No
+Decatur Energy Storage,Decatur Energy Storage,GA,Battery,200.0,2027,No
+Dougherty Energy Storage,Dougherty Energy Storage,GA,Battery,120.0,2027,No
+"Rabbit's Foot Solar, LLC","RWE Americas, LLC",TX,Solar,298.0,2027,Yes
+MOC-1 High Performance Compute Center,"Valara Holdings, LLC",SC,Battery,1.9,2027,No
+MOC-1 High Performance Compute Center,"Valara Holdings, LLC",SC,Battery,1.9,2027,No
+MOC-1 High Performance Compute Center,"Valara Holdings, LLC",SC,Battery,1.9,2027,No
+MOC-1 High Performance Compute Center,"Valara Holdings, LLC",SC,Natural gas,16.9,2027,No
+MOC-1 High Performance Compute Center,"Valara Holdings, LLC",SC,Natural gas,16.9,2027,No
+MOC-1 High Performance Compute Center,"Valara Holdings, LLC",SC,Natural gas,16.9,2027,No
+MOC-1 High Performance Compute Center,"Valara Holdings, LLC",SC,Natural gas,16.9,2027,No
+MOC-1 High Performance Compute Center,"Valara Holdings, LLC",SC,Natural gas,16.9,2027,No
+Yates,Georgia Power Co,GA,Natural gas,482.8,2027,No
+Yates,Georgia Power Co,GA,Natural gas,482.8,2027,No
+Cambridge CT Hybrid,Great River Energy,MN,Battery,1.0,2027,Yes
+Kingston,Tennessee Valley Authority,TN,Natural gas,454.8,2027,No
+Kingston,Tennessee Valley Authority,TN,Natural gas,65.8,2027,No
+Kingston,Tennessee Valley Authority,TN,Natural gas,65.8,2027,No
+Kingston,Tennessee Valley Authority,TN,Natural gas,65.8,2027,No
+Kingston,Tennessee Valley Authority,TN,Natural gas,65.8,2027,No
+Kingston,Tennessee Valley Authority,TN,Natural gas,65.8,2027,No
+Kingston,Tennessee Valley Authority,TN,Natural gas,65.8,2027,No
+Kingston,Tennessee Valley Authority,TN,Natural gas,65.8,2027,No
+Kingston,Tennessee Valley Authority,TN,Natural gas,65.8,2027,No
+Kingston,Tennessee Valley Authority,TN,Natural gas,65.8,2027,No
+Kingston,Tennessee Valley Authority,TN,Natural gas,65.8,2027,No
+Kingston,Tennessee Valley Authority,TN,Natural gas,65.8,2027,No
+Kingston,Tennessee Valley Authority,TN,Natural gas,65.8,2027,No
+Kingston,Tennessee Valley Authority,TN,Natural gas,65.8,2027,No
+Kingston,Tennessee Valley Authority,TN,Natural gas,65.8,2027,No
+Kingston,Tennessee Valley Authority,TN,Natural gas,65.8,2027,No
+Kingston,Tennessee Valley Authority,TN,Natural gas,65.8,2027,No
+Kingston,Tennessee Valley Authority,TN,Natural gas,323.0,2027,No
+R M Schahfer,Northern Indiana Pub Serv Co,IN,Natural gas,71.5,2027,No
+R M Schahfer,Northern Indiana Pub Serv Co,IN,Natural gas,71.5,2027,No
+R M Schahfer,Northern Indiana Pub Serv Co,IN,Natural gas,71.5,2027,No
+R M Schahfer,Northern Indiana Pub Serv Co,IN,Natural gas,233.8,2027,No
+Fort St Vrain,Public Service Co of Colorado,CO,Natural gas,239.0,2027,Yes
+Fort St Vrain,Public Service Co of Colorado,CO,Natural gas,239.0,2027,Yes
+Winyah,South Carolina Public Service Authority,SC,Other,57.0,2027,No
+Winyah,South Carolina Public Service Authority,SC,Other,57.0,2027,No
+Marina Landfill Gas,Monterey Regional Waste Mgmt,CA,Other,1.6,2027,No
+Marina Landfill Gas,Monterey Regional Waste Mgmt,CA,Other,1.6,2027,No
+Marina Landfill Gas,Monterey Regional Waste Mgmt,CA,Other,1.6,2027,No
+Marina Landfill Gas,Monterey Regional Waste Mgmt,CA,Other,1.6,2027,No
+Pueblo Airport Generating Station,Black Hills Service Company LLC,CO,Battery,50.0,2027,No
+Cimarron Wind Energy LLC,Cimarron Wind Energy LLC,KS,Battery,165.5,2027,No
+Central Utility Plant - Texas A&M,"Texas A&M, Utilities & Energy Services",TX,Natural gas,5.0,2027,No
+KRS II Koloa Solar,Kauai Island Utility Cooperative,HI,Battery,12.0,2027,No
+Marseilles Lock and Dam Hydro,Marseilles Land and Water Company,IL,Hydro,2.6,2027,Yes
+Marseilles Lock and Dam Hydro,Marseilles Land and Water Company,IL,Hydro,2.6,2027,Yes
+Marseilles Lock and Dam Hydro,Marseilles Land and Water Company,IL,Hydro,2.6,2027,Yes
+Marseilles Lock and Dam Hydro,Marseilles Land and Water Company,IL,Hydro,2.6,2027,Yes
+Mahoney Lake Hydroelectric,Ketchikan Electric Company,AK,Hydro,9.6,2027,No
+Nolin Hills,"Nolin Hills Wind, LLC",OR,Wind,300.0,2027,No
+Nolin Hills,"Nolin Hills Wind, LLC",OR,Solar,300.0,2027,No
+Hu Honua Bioenergy Facility,"Hu Honua Bioenergy, LLC",HI,Other,36.0,2027,Yes
+Dodge County Wind,"Dodge County Wind, LLC",MN,Wind,228.0,2027,No
+Water Valley Wind Energy,"Tri Global Energy, LLC",TX,Wind,180.0,2027,No
+High Bridge Wind Project,"High Bridge Wind, LLC",NY,Wind,103.2,2027,No
+Rooney Ranch,Viracocha Wind LLC,CA,Wind,21.0,2027,No
+Sand Hill A,Viracocha Wind LLC,CA,Wind,13.5,2027,No
+TREX US Red Holly,TREX US Red Holly LLC,TX,Solar,250.0,2027,No
+TREX US Red Holly,TREX US Red Holly LLC,TX,Battery,50.0,2027,No
+Sand Hill B,Viracocha Wind LLC,CA,Wind,17.0,2027,No
+Sand Hill C,Viracocha Wind LLC,CA,Wind,80.0,2027,No
+Rough Hat,"Candela Renewables, LLC",NV,Solar,400.0,2027,No
+"Great Bear Solar, LLC",Avangrid Power LLC,OH,Solar,46.0,2027,No
+Rockmont Solar and Storage Project,201LC 8me LLC,NM,Solar,100.0,2027,No
+Rockmont Solar and Storage Project,201LC 8me LLC,NM,Battery,30.0,2027,No
+Mohawk Solar,Avangrid Power LLC,NY,Solar,90.5,2027,No
+Vonore Battery Energy Storage System,Tennessee Valley Authority,TN,Battery,20.0,2027,Yes
+Potic Solar,FPS Potic Solar LLC,NY,Solar,4.9,2027,No
+"Sanford ESS, LLC","Sanford ESS, LLC",ME,Battery,5.0,2027,No
+"South Portland ESS, LLC","South Portland ESS, LLC",ME,Battery,10.0,2027,No
+Manorville II,"Agilitas Energy, Inc.",NY,Solar,0.6,2027,No
+Manorville II,"Agilitas Energy, Inc.",NY,Battery,0.8,2027,No
+Canyonland Solar,Canyonland Solar LLC,CO,Solar,140.0,2027,No
+South Ripley Solar,Repsol Renewables NA,NY,Battery,20.0,2027,No
+South Ripley Solar,Repsol Renewables NA,NY,Solar,270.0,2027,No
+Pike Creek Wind,Repsol Renewables NA,IL,Wind,202.5,2027,No
+CT Airport Authority Solar One,"CAA CT Solar One, LLC",CT,Solar,4.0,2027,No
+Renegade Solar Project (Dawn),"Renegade Renewables, LLC",TX,Solar,515.0,2027,No
+Noria Hondo Solar (Hybrid),"Nexus Renewable Power, LLC",TX,Solar,145.0,2027,No
+Noria Hondo Solar (Hybrid),"Nexus Renewable Power, LLC",TX,Battery,75.0,2027,No
+Emery Meadow Solar Station,"Emery Meadow Solar Station, LLC",ME,Solar,16.4,2027,No
+Beartooth Energy Storage LLC,"Beartooth Energy Storage, LLC",MT,Battery,50.0,2027,No
+Kingwood Solar,Vesper Energy Development LLC,OH,Solar,175.0,2027,No
+Rose Gold Solar,"Leeward Asset Management, LLC",IN,Solar,100.0,2027,No
+Honey Creek Solar,"Leeward Asset Management, LLC",IN,Battery,20.0,2027,No
+Honey Creek Solar,"Leeward Asset Management, LLC",IN,Solar,200.0,2027,No
+Elio Energy LLC,Elio Energy LLC,TX,Battery,300.0,2027,No
+OCI SunRoper,OCI Energy LLC,TX,Solar,260.0,2027,No
+Clear View Solar,"Clear View Solar, LLC",NY,Solar,20.0,2027,No
+Vermillion Rise Solar,"Vermillion Rise Solar, LLC",IN,Solar,185.0,2027,No
+Big Elk Solar,"Lightsource Renewable Energy Asset Management, LLC",NE,Solar,100.0,2027,No
+Yaupon Solar Project (Hybrid),"Yaupon Solar, LLC",TX,Battery,100.0,2027,No
+Uvalde Solar 2,"RWE Americas, LLC",TX,Solar,300.0,2027,No
+Canyonville Solar LLC (CSG),SolRiver Capital LLC,OR,Solar,2.5,2027,No
+"Healing Springs Solar, LLC",Cypress Creek Renewables,NC,Solar,55.0,2027,No
+OCI Hillsboro,HEC Renewable Energy America LLC,TX,Battery,200.0,2027,No
+Hecate Grid East Valley Storage,"Hecate Grid East Valley Storage, LLC",TX,Battery,255.0,2027,No
+Hecate Energy Ramsey Storage,"Hecate Energy Ramsey Storage, LLC",TX,Battery,500.0,2027,No
+Despain Solar,"Gransolar Texas Thirteen, LLC",TX,Solar,236.2,2027,No
+Utah Solar 1,"ECG Utah Solar1, LLC",UT,Solar,300.0,2027,No
+MA Acushnet 540R Main St,"TJA 540R Main St. Acushnet, LLC",MA,Solar,4.0,2027,No
+MA Acushnet 540R Main St,"TJA 540R Main St. Acushnet, LLC",MA,Battery,2.0,2027,No
+Mowata Solar,"Lightsource Renewable Energy Asset Management, LLC",LA,Solar,150.0,2027,No
+Fish Lake Geothermal,Fish Lake Geothermal LLC,NV,Other,3.3,2027,No
+Fish Lake Geothermal,Fish Lake Geothermal LLC,NV,Other,3.3,2027,No
+Fish Lake Geothermal,Fish Lake Geothermal LLC,NV,Other,4.7,2027,No
+Fish Lake Geothermal,Fish Lake Geothermal LLC,NV,Other,6.2,2027,No
+Fish Lake Geothermal,Fish Lake Geothermal LLC,NV,Other,9.0,2027,No
+Arco Wind and Solar Project,PacifiCorp,ID,Wind,153.0,2027,No
+Empire Solar (NY),AES Clean Energy,NY,Solar,125.0,2027,No
+"Briggs Solar, LLC","Intersect USA, LLC",TX,Solar,305.0,2027,No
+"Briggs Solar, LLC","Intersect USA, LLC",TX,Battery,70.5,2027,No
+Elevate Middletown,"Lighthouse Middletown, LLC",CT,Battery,275.0,2027,No
+Lycan Solar Project,"EDF Renewables Development, Inc.",CA,Solar,400.0,2027,No
+Fairview Solar (AR),"Panthera Grid Partners, LLC",AR,Solar,75.0,2027,No
+"Albatross Solar, LLC",Sunraycer Assets I LLC,TX,Battery,50.4,2027,No
+"Albatross Solar, LLC",Sunraycer Assets I LLC,TX,Solar,101.0,2027,No
+"Lupinus Solar 2, LLC",Sunraycer Assets I LLC,TX,Battery,122.9,2027,No
+"Lupinus Solar 2, LLC",Sunraycer Assets I LLC,TX,Solar,244.0,2027,No
+Wylie Ridge Solar,Monongahela Power Co,WV,Solar,8.4,2027,No
+"Lumberton PV I, LLC","Lumberton PV I, LLC",TX,Solar,200.0,2027,No
+Bonanza Solar and Storage Project,"EDF Renewables Development, Inc.",NV,Battery,195.0,2027,No
+Bonanza Solar and Storage Project,"EDF Renewables Development, Inc.",NV,Solar,300.0,2027,No
+"Carol Wind, LLC","Carol Wind, LLC",TX,Wind,167.8,2027,No
+Powell Solar,Invenergy Services LLC,OR,Solar,55.9,2027,No
+Hoosier Line Solar,"Leeward Asset Management, LLC",IN,Solar,180.0,2027,Yes
+Lawrence County Solar,Tennessee Valley Authority,AL,Solar,193.0,2027,No
+Cherry Valley,Greenbacker Renewable Energy Corporation,IL,Solar,12.5,2027,Yes
+SGT Hoskins Solar Project Hybrid,"SGT Hoskins Solar Project, LLC",TX,Battery,102.1,2027,No
+SGT Hoskins Solar Project Hybrid,"SGT Hoskins Solar Project, LLC",TX,Solar,204.1,2027,No
+Waco Solar II,"Waco Solar II, LLC",TX,Solar,200.0,2027,No
+Lake Whitney Solar,"Lake Whitney Solar, LLC",TX,Solar,150.0,2027,No
+Whitetail Wind Farm,Invenergy Services LLC,WI,Wind,67.2,2027,No
+NY ELBA 7195 OAK ORCHARD RD - Genesee 1,NY CDG Genesee 1 LLC,NY,Solar,5.0,2027,Yes
+Kinglet,Cypress Creek Renewables,VA,Solar,5.0,2027,No
+Bhalu,Cypress Creek Renewables,TX,Battery,200.0,2027,No
+OIT BESS,PacifiCorp,OR,Battery,2.0,2027,Yes
+Lampe Solar,Gransolar Texas Seven LLC,TX,Solar,60.2,2027,No
+Gibson Solar Project - Hybrid,"Emeren US, LLC",CA,Solar,13.0,2027,No
+Gibson Solar Project - Hybrid,"Emeren US, LLC",CA,Battery,13.0,2027,No
+Parks Valley Energy LLC,Parks Valley Energy LLC,WV,Battery,150.0,2027,No
+Flora Solar,"Flora Solar, LLC",IL,Solar,125.0,2027,No
+Quaker Creek Farm Solar,"Quaker Creek Farm Solar, LLC",NC,Solar,34.9,2027,Yes
+Firefly Solar PA,Vesper Energy Development LLC,PA,Solar,401.6,2027,No
+Bright Mountain Solar,Avangrid Power LLC,KY,Solar,80.0,2027,No
+Bradford Solar PA,Vesper Energy Development LLC,PA,Solar,100.5,2027,No
+Scopus Solar,Vesper Energy Development LLC,MO,Battery,200.0,2027,No
+Scopus Solar,Vesper Energy Development LLC,MO,Solar,200.0,2027,No
+Sunrose Renewable Energy,Vesper Energy Development LLC,TX,Solar,300.0,2027,No
+Sunrose Renewable Energy,Vesper Energy Development LLC,TX,Battery,300.0,2027,No
+Vichy Solar,Vesper Energy Development LLC,MO,Battery,200.0,2027,No
+Vichy Solar,Vesper Energy Development LLC,MO,Solar,200.0,2027,No
+Bluebonnet Prairie Wind,"Leeward Asset Management, LLC",TX,Wind,170.0,2027,Yes
+SR Copeland,"SR Copeland, LLC",TN,Solar,110.0,2027,No
+SR Hope Hull,"SR Hope Hull, LLC",AL,Solar,80.0,2027,No
+Fremont Solar,"Fremont Solar, LLC",UT,Battery,198.0,2027,Yes
+Fremont Solar,"Fremont Solar, LLC",UT,Solar,99.0,2027,Yes
+Brotherton Storage,"Belltown Power Texas 2, LLC",TX,Battery,176.1,2027,No
+Mcmurtre Storage,"Belltown Power Texas 2, LLC",TX,Battery,176.1,2027,No
+Symank Solar,"Belltown Power Texas 2, LLC",TX,Solar,66.6,2027,No
+Yooperlite Storage,"Belltown Power Texas 2, LLC",TX,Battery,175.7,2027,No
+Maryland Line Road Solar,"Maryland Line Road Solar, LLC",DE,Solar,2.5,2027,No
+SR Bear Creek,"SR Bear Creek, LLC",AL,Solar,4.5,2027,No
+SR Shelby,"SR Shelby, LLC",TN,Solar,9.8,2027,No
+Sweetleaf Solar LLC,CleanChoice Energy,NC,Solar,93.0,2027,No
+Greater Wise Solar Project,BQ Energy Development,VA,Solar,20.0,2027,No
+Tualatin Battery Energy Storage System,"TUAL bn, LLC",OR,Battery,200.0,2027,No
+Lake Trout Solar,Lake Trout Solar,IN,Solar,245.0,2027,No
+Anthelope Hills Solar Generation BESS,"ARFL bn, LLC",MT,Solar,200.0,2027,No
+Anthelope Hills Solar Generation BESS,"ARFL bn, LLC",MT,Battery,200.0,2027,No
+Biglow Solar Generation and BESS,"BIGL bn, LLC",OR,Solar,125.0,2027,No
+Biglow Solar Generation and BESS,"BIGL bn, LLC",OR,Battery,125.0,2027,No
+Sunstone Solar,"Sunstone Solar, LLC",OR,Battery,1200.0,2027,No
+Sunstone Solar,"Sunstone Solar, LLC",OR,Solar,1200.0,2027,No
+Hallsville,Southwestern Electric Power Co,TX,Natural gas,225.0,2027,No
+Hallsville,Southwestern Electric Power Co,TX,Natural gas,225.0,2027,No
+Vienna Walbec Customer Hosted,Wisconsin Power & Light Co,WI,Solar,1.4,2027,Yes
+Ritter Solar,Repsol Renewables NA,OH,Solar,199.0,2027,No
+Dynamo Solar LLC,Laketricity USA Inc.,CA,Solar,24.5,2027,No
+SR Bacon II,"SR Bacon II, LLC",GA,Solar,115.0,2027,No
+SR Bacon III,"SR Bacon III, LLC",GA,Solar,100.0,2027,No
+SR Cordova,"SR Cordova, LLC",SC,Solar,100.0,2027,No
+SR Durhamville,"SR Durhamville, LLC",TN,Solar,66.0,2027,No
+SR Forrest City,"SR Forrest City, LLC",AR,Solar,4.8,2027,No
+SR Lott,"SR Lott, LLC",AL,Solar,8.3,2027,No
+SR Marion Junction,"SR Marion Junction, LLC",AL,Solar,15.0,2027,No
+SR Mount Pleasant,"SR Mount Pleasant, LLC",MS,Solar,50.0,2027,No
+SR Norwood,"SR Norwood, LLC",GA,Solar,107.0,2027,No
+SR Rochelle II,"SR Rochelle II, LLC",GA,Solar,50.0,2027,No
+SR Sipsey,"SR Sipsey, LLC",AL,Solar,10.0,2027,No
+SR Sunset,"SR Sunset, LLC",LA,Solar,4.3,2027,No
+SR Ulm,"SR Ulm, LLC",AR,Solar,4.8,2027,No
+SR West Helena,"SR West Helena, LLC",AR,Solar,4.8,2027,No
+Liberty Solar Energy Center,Consumers Energy Co - (MI),MI,Solar,220.0,2027,Yes
+Greenalia Solar Power Misae III,"Greenlia Solar Power Misae III, LLC",TX,Solar,169.6,2027,No
+Mora Solar,Cypress Creek Renewables,PA,Solar,60.0,2027,No
+Cavern,"Cavern Solar, LLC",NY,Solar,2.0,2027,No
+Endicott,"Endicott NY Solar Farm, LLC",NY,Solar,5.0,2027,No
+Tully 5,CP Tully Five LLC,NY,Solar,2.0,2027,No
+Tully 4,CP Tully Four LLC,NY,Solar,5.0,2027,No
+Emerson NY,"Emerson Solar, LLC",NY,Solar,5.0,2027,No
+Okolona Solar,"Okolona Solar, LLC",MS,Solar,145.0,2027,No
+Glen Mary,"NY Tioga IV, LLC",NY,Solar,3.4,2027,No
+Echols Grove Solar,Echols Grove LLC,TX,Solar,201.0,2027,No
+Solex Ridge Solar,"Solex Ridge, LLC",TX,Solar,100.0,2027,No
+Enterprise BESS,Enterprise BESS LLC,CA,Battery,54.1,2027,No
+Coggon Solar LLC,Clenera DevCo LLC,IA,Solar,100.0,2027,Yes
+Strinestown Solar,"Strinestown Solar, LLC",PA,Solar,79.6,2027,No
+CO Bar Solar and BESS,Clenera DevCo LLC,AZ,Battery,400.0,2027,No
+CO Bar Solar and BESS,Clenera DevCo LLC,AZ,Solar,400.0,2027,No
+SV CSG Reeder Solar,"SV CSG Reeder Solar, LLC",IL,Solar,5.0,2027,Yes
+"Freshwater Solar II, LLC","Freshwater Solar II, LLC",MI,Solar,100.0,2027,Yes
+Cowboy Solar II,Cowboy Solar II,WY,Battery,200.0,2027,No
+Cowboy Solar II,Cowboy Solar II,WY,Solar,365.0,2027,No
+"ATLAS Solar X, LLC","ATLAS Solar Manager, LLC",AZ,Solar,225.0,2027,No
+"ATLAS Solar XI, LLC","ATLAS Solar Manager, LLC",AZ,Solar,200.0,2027,No
+High Spring Solar Energy,High Spring Solar Energy,OK,Solar,400.0,2027,No
+AB Van Nuys,"Roscoe Boulevard Operating, LLC",CA,Solar,1.6,2027,No
+Bluebird Solar,Avangrid Power LLC,WA,Solar,140.0,2027,No
+"Chester Solar Technology Park, LLC","Chester Solar Technology Park, LLC",VA,Solar,160.0,2027,Yes
+Red Butte Wind,Red Butte Wind,ND,Wind,202.0,2027,No
+Panther Grove 2,Panther Grove 2 LLC,IL,Wind,472.5,2027,Yes
+Energizar BESS,Energizar Storage LLC,MA,Battery,250.0,2027,No
+Mohave Energy Park,Arizona Electric Pwr Coop Inc,AZ,Natural gas,60.5,2027,No
+Mohave Energy Park,Arizona Electric Pwr Coop Inc,AZ,Natural gas,60.5,2027,No
+Mohave Energy Park,Arizona Electric Pwr Coop Inc,AZ,Natural gas,60.5,2027,No
+Mohave Energy Park,Arizona Electric Pwr Coop Inc,AZ,Natural gas,60.5,2027,No
+Project Matador Gas Plant (PMG),Fermi America,TX,Natural gas,105.0,2027,No
+Project Matador Gas Plant (PMG),Fermi America,TX,Natural gas,105.0,2027,No
+Project Matador Gas Plant (PMG),Fermi America,TX,Natural gas,105.0,2027,No
+Project Matador Gas Plant (PMG),Fermi America,TX,Natural gas,105.0,2027,No
+Project Matador Gas Plant (PMG),Fermi America,TX,Natural gas,105.0,2027,No
+Project Matador Gas Plant (PMG),Fermi America,TX,Natural gas,105.0,2027,No
+Project Matador Gas Plant (PMG),Fermi America,TX,Natural gas,50.0,2027,Yes
+Project Matador Gas Plant (PMG),Fermi America,TX,Natural gas,50.0,2027,Yes
+Project Matador Gas Plant (PMG),Fermi America,TX,Natural gas,50.0,2027,Yes
+Project Matador Gas Plant (PMG),Fermi America,TX,Natural gas,50.0,2027,Yes
+Project Matador Gas Plant (PMG),Fermi America,TX,Natural gas,50.0,2027,Yes
+Project Matador Gas Plant (PMG),Fermi America,TX,Natural gas,50.0,2027,Yes
+Project Matador Gas Plant (PMG),Fermi America,TX,Natural gas,105.0,2027,No
+SV CSG St Anne 1,"SV CSG St Anne 1, LLC",IL,Solar,5.0,2027,No
+Libra Solar,Libra Solar LLC,NV,Battery,700.0,2027,Yes
+Libra Solar,Libra Solar LLC,NV,Solar,700.0,2027,Yes
+Fulton Energy Center,Missouri Jnt Muni.Pwr Elec. Ut. Comm.,MO,Natural gas,16.5,2027,No
+E 1300 Street Solar LLC,"HQCA Energy Solutions, LLC",IL,Solar,5.0,2027,No
+SV CSG Manteno,"SV CSG Manteno, LLC",IL,Battery,5.0,2027,No
+SV CSG Manteno,"SV CSG Manteno, LLC",IL,Solar,5.0,2027,No
+SV CSG Bloomington,"SV CSG Bloomington, LLC",IL,Battery,5.0,2027,No
+SV CSG Bloomington,"SV CSG Bloomington, LLC",IL,Solar,5.0,2027,No
+Yellow Wood Solar Energy LLC,Invenergy Services LLC,OH,Solar,300.0,2027,Yes
+South Platte Solar,South Platte Solar,CO,Solar,150.0,2027,Yes
+Station Solar,Birch Creek Development,IL,Solar,40.0,2027,Yes
+Diamondback Solar,"Diamondback Solar, LLC",TX,Solar,200.0,2027,No
+Decoy Solar Energy LLC,Invenergy Services LLC,AR,Solar,155.0,2027,Yes
+Selenite Springs Solar,NextEra Energy Resources - ERCOT,TX,Solar,250.0,2027,No
+Bigler - PA 0437 (Flango 3),CVE US PA Bigler 437 LLC,PA,Solar,3.0,2027,Yes
+Bigler - PA 0438 (Flango 4),CVE US PA Bigler 438 LLC,PA,Solar,2.0,2027,Yes
+Dayton - PA 0404 (Good East),CVE US PA Dayton 404 LLC,PA,Solar,2.5,2027,Yes
+Sherco BESS,Northern States Power Co - Minnesota,MN,Battery,300.0,2027,Yes
+Jasmine,AES Clean Energy,CA,Battery,64.4,2027,Yes
+Jasmine,AES Clean Energy,CA,Solar,70.0,2027,Yes
+New Alexandria  - PA 0363 (Weimer North),CVE US PA New Alexandria 363 LLC,PA,Solar,1.5,2027,Yes
+New Alexandria - PA 0185 (Weimer),CVE US PA New Alexandria 185 LLC,PA,Solar,3.0,2027,Yes
+Petersburg - VA 0224 (Murphy),CVE US VA Petersburg 224 LLC,VA,Solar,2.6,2027,Yes
+Roulette - PA 0467,CVE US PA Roulette 467 LLC,PA,Solar,2.6,2027,Yes
+Roulette - PA 0479,CVE US PA Roulette 479 LLC,PA,Solar,1.1,2027,Yes
+Latrobe - PA 0408 (Soccerhound B),CVE US PA Latrobe 408 LLC,PA,Solar,1.0,2027,Yes
+Monroe - PA 0485 (Lawrence),CVE US PA Monroe 485 LLC,PA,Solar,2.4,2027,Yes
+Monroe - PA 0486 (Acey),CVE US PA Monroe 486 LLC,PA,Solar,3.0,2027,Yes
+ZSS Solar,NextEra Energy Resources - ERCOT,TX,Solar,450.0,2027,No
+Cantaloupe Solar,Cantaloupe Solar - ERCOT,TX,Solar,300.0,2027,Yes
+Selma Energy Center,"Selma Energy Center, LLC",AZ,Battery,150.0,2027,Yes
+Selma Energy Center,"Selma Energy Center, LLC",AZ,Solar,125.0,2027,Yes
+Valley Farms Energy Center,"Valley Farms Energy Center, LLC",AZ,Battery,400.0,2027,Yes
+Robinson Solar Plant,"Duke Energy Carolinas, LLC",SC,Solar,76.0,2027,No
+Roadhouse Energy Center,Roadhouse Energy Storage,CA,Battery,300.0,2027,No
+Blackwater Solar Center - NM,"Blackwater Solar Center, LLC",NM,Solar,200.0,2027,No
+Bighorn Ridge Solar,NextEra Energy Resources - ERCOT,TX,Solar,300.0,2027,No
+"Carousel Energy Storage, LLC","Carousel Energy Storage, LLC",CO,Battery,149.6,2027,No
+"Thunder Wolf II, LLC","Thunder Wolf II, LLC",CO,Solar,200.0,2027,No
+Roy Solar,"Roy Solar, LLC",OK,Solar,258.0,2027,Yes
+Wheatridge Optimization I,"Wheatridge Optimization I, LLC",OR,Battery,65.0,2027,Yes
+Wheatridge Optimization I,"Wheatridge Optimization I, LLC",OR,Solar,110.0,2027,Yes
+Wheatridge Optimization II,"Wheatridge Optimization II, LLC",OR,Battery,60.0,2027,Yes
+Wheatridge Optimization II,"Wheatridge Optimization II, LLC",OR,Solar,130.0,2027,Yes
+Pawnee Solar & BESS,Public Service Co of Colorado,CO,Battery,200.0,2027,Yes
+Pawnee Solar & BESS,Public Service Co of Colorado,CO,Solar,250.0,2027,Yes
+Greer Energy Storage,"Greer Energy Storage, LLC",MS,Battery,150.0,2027,No
+Wildwood Energy Storage,"Wildwood Energy Storage, LLC",MS,Battery,75.0,2027,No
+"Highland Solar I, LLC - (CO)","Highland Solar I, LLC",CO,Battery,100.0,2027,No
+"Highland Solar I, LLC - (CO)","Highland Solar I, LLC",CO,Solar,300.0,2027,No
+"Waterloo Solar 1, LLC (TX)","RWE Americas, LLC",TX,Solar,228.8,2027,Yes
+Greenlee Solar,"Greenlee Solar, LLC",AR,Solar,135.0,2027,Yes
+Sol Marina Energy Center,"Sol Marina Energy Center, LLC",TX,Solar,175.3,2027,No
+Paloma Energy Center,"Paloma Energy Center, LLC",TX,Solar,193.8,2027,No
+Greeley Wind,Greeley Wind Nebraska,NE,Wind,115.0,2027,Yes
+Reclamation,"Mosaic Plain, LLC",IN,Solar,150.0,2027,Yes
+Matamoral Solar,Engie Distributed Renewables Development LLC,PA,Solar,3.0,2027,Yes
+Vincent Solar,Engie Distributed Renewables Development LLC,PA,Solar,3.0,2027,Yes
+"Blue Rock Solar, LLC","RWE Americas, LLC",VA,Solar,100.0,2027,Yes
+"Crooked Creek Solar, LLC","RWE Americas, LLC",OK,Solar,155.0,2027,Yes
+"Prairie Creek Wind, LLC","RWE Americas, LLC",IN,Wind,200.0,2027,Yes
+"Prairie Creek Wind Farm II, LLC","RWE Americas, LLC",IN,Wind,100.0,2027,Yes
+"South Park Battery Storage, LLC","RWE Americas, LLC",CO,Battery,200.0,2027,Yes
+Dry Creek Solar II,Oak Hill Solar II LLC,TX,Solar,201.3,2027,Yes
+Belleville,City of Belleville - (KS),KS,Other,3.0,2028,No
+T B Simon Power Plant,Michigan State University,MI,Natural gas,15.0,2028,Yes
+Franklin Heating Station,Franklin Heating Station,MN,Other,3.1,2028,No
+Sweetheart Lake Hydroelectric Facility,"Juneau Hydropower, Inc",AK,Hydro,6.6,2028,No
+Sweetheart Lake Hydroelectric Facility,"Juneau Hydropower, Inc",AK,Hydro,6.6,2028,No
+Sweetheart Lake Hydroelectric Facility,"Juneau Hydropower, Inc",AK,Hydro,6.6,2028,No
+Eytcheson Solar,"Gransolar Texas Fourteen, LLC",TX,Solar,76.4,2028,No
+MPW Solar 1,"MPW Solar 1, LLC",IA,Solar,24.0,2028,No
+Findley PV and BESS,"Gransolar Texas Sixteen, LLC",TX,Battery,50.3,2028,No
+Findley PV and BESS,"Gransolar Texas Sixteen, LLC",TX,Solar,50.3,2028,No
+Rodatherm Milford 1,Rodatherm Energy Corporation,UT,Other,1.8,2028,Yes
+Rocky Run Solar,Dominion Renewable Energy,VA,Solar,300.0,2028,No
+Ambersweet,Florida Power & Light Co,FL,Solar,74.5,2028,Yes
+Pivot Solar 36,Pivot Energy,CO,Solar,5.0,2028,Yes
+Bush River Solar Plant,"Duke Energy Carolinas, LLC",SC,Solar,45.0,2028,No
+SV CSG Mahomet,"SV CSG Mahomet, LLC",IL,Solar,3.5,2028,No
+SV CSG Wilson School Solar,"SV CSG Wilson School Solar, LLC",IL,Solar,5.0,2028,No
+SV CSG South Roxana,"SV CSG South Roxana, LLC",IL,Solar,5.0,2028,No
+"Evlou Solar, LLC","Evlou Solar, LLC",TX,Solar,250.0,2028,Yes
+"Evlou Solar, LLC","Evlou Solar, LLC",TX,Battery,250.0,2028,Yes
+Pivot Solar 33 LLC,Pivot Energy,CO,Solar,5.0,2028,Yes
+Pivot Solar 53 LLC,Pivot Energy,CO,Solar,4.0,2028,Yes
+Pivot Solar 56 LLC,Pivot Energy,CO,Solar,3.6,2028,Yes
+Hudson Place Solar Plant,"Duke Energy Carolinas, LLC",SC,Solar,70.7,2028,No
+"Dry Creek Energy Storage, LLC","Dry Creek Energy Storage, LLC",CA,Battery,160.0,2028,Yes
+Westside - (NM),"Saddle Butte Energy Farmington, LLC",NM,Natural gas,24.0,2028,Yes
+South Oak Creek,Wisconsin Electric Power Co,WI,Natural gas,236.3,2028,No
+South Oak Creek,Wisconsin Electric Power Co,WI,Natural gas,236.3,2028,No
+South Oak Creek,Wisconsin Electric Power Co,WI,Natural gas,236.3,2028,No
+South Oak Creek,Wisconsin Electric Power Co,WI,Natural gas,236.3,2028,No
+South Oak Creek,Wisconsin Electric Power Co,WI,Natural gas,236.3,2028,No
+Parowan Solar,"Leeward Asset Management, LLC",UT,Battery,58.0,2028,No
+Parowan Solar,"Leeward Asset Management, LLC",UT,Solar,58.0,2028,No
+Spring Valley Solar 2,"Panthera Grid Partners, LLC",AL,Solar,200.0,2028,No
+"Third Coast BESS, LLC",Cypress Creek Renewables,TX,Battery,100.0,2028,No
+Aurora 7-SLCHI307,Prologis Logistics Services Incorporated,IL,Solar,1.9,2028,Yes
+IP Meitner Wind,"Intersect USA, LLC",TX,Wind,500.0,2028,No
+Lotus Solar,Modal Power LLC,SC,Solar,75.0,2028,No
+Clark Creek Solar Plant,"Duke Energy Carolinas, LLC",NC,Battery,14.0,2028,No
+Clark Creek Solar Plant,"Duke Energy Carolinas, LLC",NC,Solar,40.0,2028,No
+"SR Shelby II, LLC","SR Shelby II, LLC",TN,Solar,6.0,2028,No
+Bigler - PA 0436 (Flango 2),CVE US PA Bigler 436 LLC,PA,Solar,3.0,2028,Yes
+MOC-1 High Performance Compute Center,"Valara Holdings, LLC",SC,Natural gas,54.0,2028,No
+MOC-1 High Performance Compute Center,"Valara Holdings, LLC",SC,Natural gas,54.0,2028,No
+Muscatine Plant #1,Board of Water Electric & Communications,IA,Natural gas,35.0,2028,No
+Rawhide,Platte River Power Authority,CO,Natural gas,44.6,2028,No
+Rawhide,Platte River Power Authority,CO,Natural gas,44.6,2028,No
+Rawhide,Platte River Power Authority,CO,Natural gas,44.6,2028,No
+Rawhide,Platte River Power Authority,CO,Natural gas,44.6,2028,No
+Rawhide,Platte River Power Authority,CO,Natural gas,44.6,2028,No
+Pine Flat,Kings River Conservation Dist,CA,Hydro,3.8,2028,No
+Changing Winds,Invenergy Services LLC,TX,Wind,288.0,2028,No
+English Farms,Interstate Power and Light Co,IA,Battery,170.0,2028,No
+Auburn PV - BD Solar Auburn LLC,BD Solar Auburn LLC,ME,Solar,5.0,2028,No
+Lewiston Jn PV - BD Solar Lewiston Jn LL,BD Solar Lewiston Junction LLC,ME,Solar,5.0,2028,No
+Covington (MS),"Origis Energy USA, Inc",MS,Solar,96.0,2028,No
+Warren Meadow Solar Station,"Warren Meadow Solar Station, LLC",ME,Solar,74.5,2028,No
+Ash Creek BESS,ACTX BESS Project LLC,TX,Battery,306.0,2028,No
+Flint Mine Solar,"Flint Mine Solar, LLC",NY,Solar,100.0,2028,No
+Zephyr Storage,"RIC Development, LLC",TX,Battery,185.6,2028,No
+Braswell Solar,Gransolar Texas Nine LLC,TX,Solar,44.2,2028,No
+Hayrick BESS,Gransolar Texas Five LLC,TX,Battery,113.9,2028,No
+Juniper Creek Storage,Vesper Energy Development LLC,CA,Battery,200.0,2028,No
+Hornet Solar II (TX) (Hybrid),Vesper Energy Development LLC,TX,Solar,200.0,2028,No
+Hornet Solar II (TX) (Hybrid),Vesper Energy Development LLC,TX,Battery,200.0,2028,No
+Mystic Springs Renewable Energy (Hybrid),Vesper Energy Development LLC,TX,Battery,250.0,2028,No
+Mystic Springs Renewable Energy (Hybrid),Vesper Energy Development LLC,TX,Solar,250.0,2028,No
+Cowboy Solar I,Cowboy Solar I,WY,Solar,400.0,2028,No
+Penton Solar Plant,Entergy Mississippi LLC,MS,Solar,190.0,2028,No
+Noor Solar,"Industrial Kilo Project, LLC",TX,Solar,188.2,2028,No
+Short Creek Solar,"Wichita Solar I, LLC",TX,Solar,606.4,2028,No
+Easley Solar,"IPX Power USA, LLC",CA,Battery,300.0,2028,No
+Adelite Storage Project LLC,"Acciona Energy USA Global, LLC",TX,Battery,230.0,2028,No
+Fortress 1,Fortress Solar 1 LLC,CO,Solar,199.0,2028,No
+Fortress 1,Fortress Solar 1 LLC,CO,Battery,150.0,2028,No
+Fortress 1,Fortress Solar 1 LLC,CO,Battery,49.9,2028,No
+Sweet Sue Solar,Dominion Renewable Energy,VA,Solar,74.8,2028,Yes
+Darden I Solar,"IPX Power USA, LLC",CA,Battery,303.7,2028,No
+Darden I Solar,"IPX Power USA, LLC",CA,Solar,342.7,2028,No
+Darden II Solar,"IPX Power USA, LLC",CA,Battery,303.7,2028,No
+Darden II Solar,"IPX Power USA, LLC",CA,Solar,342.7,2028,No
+Darden III Solar,"IPX Power USA, LLC",CA,Battery,303.7,2028,No
+Darden III Solar,"IPX Power USA, LLC",CA,Solar,342.7,2028,No
+Darden IV Solar,"IPX Power USA, LLC",CA,Battery,303.7,2028,No
+Darden IV Solar,"IPX Power USA, LLC",CA,Solar,342.7,2028,No
+Fair Haven Solar,Freepoint Commodities LLC,VT,Solar,20.0,2028,No
+Hackberry Creek Solar,"Hackberry Creek Solar, LLC",TX,Solar,175.0,2028,No
+Beaver Gross Road Solar LLC,Dimension Energy LLC,PA,Solar,3.0,2028,No
+Delaware Conrath Road Solar LLC,Dimension Energy LLC,PA,Solar,3.0,2028,No
+East Windsor Solar 1 LLC,Dimension Energy LLC,NJ,Solar,1.4,2028,No
+Drennan Energy Storage,Drennan Energy Storage LLC,CO,Battery,100.0,2028,No
+Shutler Energy Storage,Avangrid Power LLC,OR,Battery,41.0,2028,Yes
+"Hawkeye Solar, LLC","Hawkeye Solar, LLC",IA,Solar,200.0,2028,No
+"Hawkeye Solar II, LLC","Hawkeye Solar II, LLC",IA,Solar,250.0,2028,No
+Rippon Energy Facility,"Torch Operating Company, LLC",WV,Solar,117.1,2028,No
+Grenada Lake Hydroelectric Project,Rye Development,MS,Hydro,5.0,2028,No
+Hecate Energy Pulaski 1,AES Clean Energy,VA,Solar,150.0,2028,No
+Serrano BESS,"RIC Development, LLC",TX,Battery,185.6,2028,No
+Blackcat BESS,"RIC Development, LLC",TX,Battery,200.6,2028,No
+Callan Solar,"RIC Development, LLC",TX,Solar,90.0,2028,No
+Stonewall Solar,"RIC Development, LLC",TX,Solar,60.2,2028,No
+"Dolce BESS, LLC","Samsung C&T Renewables, LLC",TX,Battery,101.4,2028,No
+Aurora Renewable Energy (Hybrid),Vesper Energy Development LLC,CA,Battery,50.0,2028,No
+Aurora Renewable Energy (Hybrid),Vesper Energy Development LLC,CA,Solar,50.0,2028,No
+IP Meitner Solar,"Intersect USA, LLC",TX,Solar,500.0,2028,No
+Grears Corner Solar,"Grears Corner Solar, LLC",DE,Solar,4.0,2028,No
+"Bob Creek Wind, LLC","Bob Creek Wind, LLC",TX,Wind,175.0,2028,No
+Broadleaf Solar,"Broadleaf Solar, LLC",CT,Solar,200.0,2028,No
+Chimney Rock BESS,"RIC Development, LLC",TX,Battery,156.0,2028,No
+Coke BESS,"RIC Development, LLC",TX,Battery,220.0,2028,No
+Cannibal Draw Solar and Storage,Red River Clean Energy,TX,Battery,98.6,2028,No
+Cannibal Draw Solar and Storage,Red River Clean Energy,TX,Solar,149.5,2028,No
+Poseyville Solar Park,DTE Electric Company,MI,Solar,206.4,2028,Yes
+Illinois Generation LLC,Pattern Operators LP,IL,Wind,616.5,2028,No
+Murphysboro 1,Navisun LLC,IL,Solar,5.0,2028,No
+Murphysboro 2,Navisun LLC,IL,Solar,1.3,2028,No
+Norris City 2,Navisun LLC,IL,Solar,3.2,2028,No
+Galva School,Navisun LLC,IL,Solar,1.5,2028,No
+Maple Ridge A,ENGIE Distributed Renewables Development LLC,PA,Solar,3.0,2028,Yes
+Maple Ridge B,ENGIE Distributed Renewables Development LLC,PA,Solar,3.0,2028,Yes
+"Gardner Draw Solar, LLC","RWE Americas, LLC",TX,Solar,308.0,2028,Yes
+Dynegy Oakland Power Plant,"Dynegy Oakland, LLC",CA,Battery,43.3,2028,No
+North Valmy,Sierra Pacific Power Co,NV,Natural gas,208.0,2028,Yes
+North Valmy,Sierra Pacific Power Co,NV,Natural gas,208.0,2028,Yes
+Grenada Lake Hydroelectric Project,Rye Development,MS,Hydro,5.0,2028,No
+Red Antelope Solar & Energy Storage Farm,302PN 8me LLC,AZ,Solar,400.0,2028,No
+Red Antelope Solar & Energy Storage Farm,302PN 8me LLC,AZ,Battery,300.0,2028,No
+"AEUG Fleming Solar, LLC","Acciona Energy USA Global, LLC",KY,Solar,188.5,2028,Yes
+Tokio Solar,"Gransolar Texas Eight, LLC",TX,Solar,170.4,2028,No
+"Accalia Point Solar, LLC","Accalia Point Solar, LLC",TX,Solar,190.5,2028,No
+Timber Cove Solar,Freestone Solar LLC,TX,Solar,100.0,2028,No
+Bear Ridge,Cypress Creek Renewables,NY,Solar,93.0,2028,No
+Harryoung PV and BESS,Gransolar Texas Four LLC,TX,Battery,190.0,2028,No
+Harryoung PV and BESS,Gransolar Texas Four LLC,TX,Solar,190.0,2028,No
+Whistle Solar,Gransolar Texas Nineteen LLC,TX,Solar,56.3,2028,No
+Delta Blues Advanced Power Station,Entergy Mississippi LLC,MS,Natural gas,477.0,2028,No
+Delta Blues Advanced Power Station,Entergy Mississippi LLC,MS,Natural gas,341.7,2028,No
+Rich Road Solar Energy Center,Rich Road Solar Energy Center,NY,Solar,240.0,2028,No
+Eagle Eye Solar and Storage,"EAGL bn, LLC",AZ,Solar,400.0,2028,No
+Eagle Eye Solar and Storage,"EAGL bn, LLC",AZ,Battery,400.0,2028,No
+Brookside Solar,AES Clean Energy,NY,Solar,100.0,2028,No
+Sherco LDES,Northern States Power Co - Minnesota,MN,Battery,10.0,2028,No
+CO Bar D Solar and BESS,Clenera DevCo LLC,AZ,Battery,394.0,2028,No
+CO Bar D Solar and BESS,Clenera DevCo LLC,AZ,Solar,394.0,2028,No
+Greens Bayou 6,NRG Greens Bayou 6 LLC,TX,Natural gas,447.0,2028,Yes
+Oso Negro,"Oso Negro, LLC",NM,Battery,100.0,2028,No
+Westside - (NM),"Saddle Butte Energy Farmington, LLC",NM,Natural gas,20.0,2028,Yes
+Dawn Harvest Solar Energy Center LLC,Invenergy Services LLC,WI,Battery,50.0,2028,No
+"McDuff Battery Storage, LLC","RWE Americas, LLC",IL,Battery,135.0,2028,Yes
+Hauser,NorthWestern Energy (MT Hydro),MT,Hydro,3.5,2028,No
+Cotton Solar,"Cotton Solar, LLC",SC,Solar,16.0,2028,No
+Grays Landing L&D Hydroelectric Project,Rye Development,PA,Hydro,6.0,2028,No
+Overton Hydroelectric Project,Rye Development,LA,Hydro,8.1,2028,No
+Overton Hydroelectric Project,Rye Development,LA,Hydro,8.1,2028,No
+Arkabutla Lake Hydroelectric Project,Rye Development,MS,Hydro,2.5,2028,No
+Hollow Branch Creek,Parliament Energy Holdings LLC,TX,Solar,460.0,2028,No
+Banita Creek- Spindletop Solar,Parliament Energy Holdings LLC,TX,Solar,371.0,2028,Yes
+Rowdy Creek Solar and BESS,Parliament Energy Holdings LLC,TX,Solar,455.0,2028,Yes
+Hyco Solar LLC,Cypress Creek Renewables,NC,Solar,80.0,2028,No
+NTEC Gas Plant,Navajo Transitional Energy Company,NM,Natural gas,60.5,2028,No
+NTEC Gas Plant,Navajo Transitional Energy Company,NM,Natural gas,60.5,2028,No
+NTEC Gas Plant,Navajo Transitional Energy Company,NM,Natural gas,60.5,2028,No
+NTEC Gas Plant,Navajo Transitional Energy Company,NM,Natural gas,60.5,2028,No
+NTEC Gas Plant,Navajo Transitional Energy Company,NM,Natural gas,60.5,2028,No
+NTEC Gas Plant,Navajo Transitional Energy Company,NM,Natural gas,60.5,2028,No
+NTEC Gas Plant,Navajo Transitional Energy Company,NM,Natural gas,60.5,2028,No
+NTEC Gas Plant,Navajo Transitional Energy Company,NM,Natural gas,60.5,2028,No
+NTEC Gas Plant,Navajo Transitional Energy Company,NM,Natural gas,60.5,2028,No
+NTEC Gas Plant,Navajo Transitional Energy Company,NM,Natural gas,60.5,2028,No
+NTEC Gas Plant,Navajo Transitional Energy Company,NM,Natural gas,60.5,2028,No
+NTEC Gas Plant,Navajo Transitional Energy Company,NM,Natural gas,60.5,2028,No
+NTEC Gas Plant,Navajo Transitional Energy Company,NM,Natural gas,60.5,2028,No
+NTEC Gas Plant,Navajo Transitional Energy Company,NM,Natural gas,60.5,2028,No
+NTEC Gas Plant,Navajo Transitional Energy Company,NM,Natural gas,60.5,2028,No
+NTEC Gas Plant,Navajo Transitional Energy Company,NM,Natural gas,60.5,2028,No
+NTEC Gas Plant,Navajo Transitional Energy Company,NM,Natural gas,60.5,2028,No
+NTEC Gas Plant,Navajo Transitional Energy Company,NM,Natural gas,60.5,2028,No
+Steubenville Solar,BQ Energy Development,OH,Solar,43.0,2028,No
+Alina Energy LLC,Alina Energy LLC,TX,Battery,200.0,2028,No
+Alina Energy LLC,Alina Energy LLC,TX,Solar,200.0,2028,No
+Dill Holdings LLC,Dill Holdings LLC,NC,Solar,10.0,2028,Yes
+Athens Solar I (Hybrid),Vesper Energy Development LLC,CA,Solar,250.0,2028,No
+Athens Solar I (Hybrid),Vesper Energy Development LLC,CA,Battery,250.0,2028,No
+Meadow Springs Renewable Energy (Hybrid),Vesper Energy Development LLC,IL,Battery,150.0,2028,No
+Meadow Springs Renewable Energy (Hybrid),Vesper Energy Development LLC,IL,Solar,150.0,2028,No
+Skylight Renewable Energy,Vesper Energy Development LLC,CA,Solar,100.0,2028,No
+Skylight Renewable Energy,Vesper Energy Development LLC,CA,Battery,100.0,2028,No
+Heritage Wind,"Heritage Wind, LLC",NY,Wind,126.0,2028,No
+IP Roman Solar,"Intersect USA, LLC",TX,Solar,500.0,2028,No
+Greenwood Solar I,"Greenwood Solar I, LLC",VA,Solar,100.0,2028,No
+Laurens Solar,"Laurens Solar I, LLC",GA,Solar,150.0,2028,No
+Dahlia Energy,Dahlia Energy LLC,TX,Battery,100.0,2028,No
+Dahlia Energy,Dahlia Energy LLC,TX,Solar,200.0,2028,No
+Vitex Storage,Cypress Creek Renewables,NV,Battery,300.0,2028,No
+Sawtooth Solar,"EDF Renewables Development, Inc.",AZ,Battery,250.0,2028,No
+Sawtooth Solar,"EDF Renewables Development, Inc.",AZ,Solar,250.0,2028,No
+Liberty Keefer Mill Road Solar LLC,Dimension Energy LLC,PA,Solar,3.0,2028,No
+"Romero Energy Center II, LLC","Romero Energy Center II, LLC",AZ,Battery,225.0,2028,Yes
+Hera Solar,"Hera Solar, LLC",VA,Solar,13.3,2028,No
+Big Bend III Battery Storage,Tampa Electric Co,FL,Battery,75.0,2028,No
+Hoodlebug Solar,Hoodlebug Solar Energy LLC,PA,Solar,110.0,2028,No
+Homer City Generating Station,"Homer City Generation, L.P.",PA,Natural gas,268.0,2028,No
+Homer City Generating Station,"Homer City Generation, L.P.",PA,Natural gas,268.0,2028,No
+Homer City Generating Station,"Homer City Generation, L.P.",PA,Natural gas,360.0,2028,No
+Homer City Generating Station,"Homer City Generation, L.P.",PA,Natural gas,360.0,2028,No
+Grays Landing L&D Hydroelectric Project,Rye Development,PA,Hydro,6.0,2028,No
+Overton Hydroelectric Project,Rye Development,LA,Hydro,8.1,2028,No
+Overton Hydroelectric Project,Rye Development,LA,Hydro,8.1,2028,No
+Arkabutla Lake Hydroelectric Project,Rye Development,MS,Hydro,2.5,2028,No
+Southern Bighorn Solar Hybrid,300MS 8me LLC,NV,Battery,300.0,2028,No
+Southern Bighorn Solar Hybrid,300MS 8me LLC,NV,Solar,300.0,2028,No
+NY2 Battery,Key Capture Energy,NY,Battery,151.5,2028,No
+Cedar Creek Solar,FPS Cedar Creek Solar LLC,DE,Solar,114.0,2028,No
+Hope Solar One,"Hope Solar One, LLC",RI,Solar,3.5,2028,No
+Eldora Energy LLC,Eldora Energy LLC,TX,Battery,200.0,2028,No
+Eldora Energy LLC,Eldora Energy LLC,TX,Solar,200.0,2028,No
+Trinity River Solar 1,"Lightsource Renewable Energy Asset Management, LLC",TX,Solar,150.0,2028,No
+Intermountain Pumped Storage Project,Premium Energy Holdings,UT,Hydro,250.0,2028,No
+Intermountain Pumped Storage Project,Premium Energy Holdings,UT,Hydro,250.0,2028,No
+Intermountain Pumped Storage Project,Premium Energy Holdings,UT,Hydro,250.0,2028,No
+Intermountain Pumped Storage Project,Premium Energy Holdings,UT,Hydro,250.0,2028,No
+Whale Rock Pumped Storage Hydro Project,Premium Energy Holdings,CA,Hydro,200.0,2028,No
+Whale Rock Pumped Storage Hydro Project,Premium Energy Holdings,CA,Hydro,200.0,2028,No
+Whale Rock Pumped Storage Hydro Project,Premium Energy Holdings,CA,Hydro,200.0,2028,No
+Haiwee Pumped Storage Project,Premium Energy Holdings,CA,Hydro,250.0,2028,No
+Haiwee Pumped Storage Project,Premium Energy Holdings,CA,Hydro,250.0,2028,No
+Haiwee Pumped Storage Project,Premium Energy Holdings,CA,Hydro,250.0,2028,No
+Haiwee Pumped Storage Project,Premium Energy Holdings,CA,Hydro,250.0,2028,No
+RedSun PV and BESS,Gransolar Texas Twenty Two LLC,TX,Battery,84.0,2028,No
+RedSun PV and BESS,Gransolar Texas Twenty Two LLC,TX,Solar,84.0,2028,No
+Legend Power Station,Entergy Texas Inc.,TX,Natural gas,754.0,2028,No
+SR Milan,"SR Milan, LLC",TN,Solar,2.8,2028,No
+Dolomite Storage,"Belltown Power Texas 2, LLC",TX,Battery,125.7,2028,No
+Abeja Solar Farm,Abeja Solar Farm LLC,TX,Solar,200.0,2028,No
+Sun Angel ESS,Sun Angel ESS LLC,TX,Battery,200.0,2028,No
+Horizon,City of Colorado Springs - (CO),CO,Natural gas,48.0,2028,No
+Horizon,City of Colorado Springs - (CO),CO,Natural gas,48.0,2028,No
+Horizon,City of Colorado Springs - (CO),CO,Natural gas,48.0,2028,No
+Horizon,City of Colorado Springs - (CO),CO,Natural gas,48.0,2028,No
+Horizon,City of Colorado Springs - (CO),CO,Natural gas,48.0,2028,No
+Horizon,City of Colorado Springs - (CO),CO,Natural gas,48.0,2028,No
+Horizon,City of Colorado Springs - (CO),CO,Natural gas,48.0,2028,No
+Horizon,City of Colorado Springs - (CO),CO,Natural gas,48.0,2028,No
+Horizon,City of Colorado Springs - (CO),CO,Natural gas,48.0,2028,No
+Horizon,City of Colorado Springs - (CO),CO,Natural gas,48.0,2028,No
+MPG Solar,"MPG Solar, LLC",PA,Solar,162.0,2028,No
+Lone Star Power Station,Entergy Texas Inc.,TX,Natural gas,467.3,2028,No
+Coneflower Storage Project LLC,"Acciona Energy USA Global, LLC",TX,Battery,170.9,2028,No
+Peatville Solar Park,DTE Electric Company,MI,Solar,185.0,2028,Yes
+Ironwood Power Station,Entergy Arkansas LLC,AR,Natural gas,467.3,2028,No
+Southern Bighorn Solar 2,425LM 8ME LLC,NV,Solar,100.0,2028,No
+Southern Bighorn Solar 2,425LM 8ME LLC,NV,Battery,100.0,2028,No
+Opekiska L&D Hydroelectric Project,Rye Development,WV,Hydro,3.0,2028,No
+Morgantown L&D Hydroelectric Project,Rye Development,WV,Hydro,2.5,2028,No
+Overton Hydroelectric Project,Rye Development,LA,Hydro,8.1,2028,No
+Overton Hydroelectric Project,Rye Development,LA,Hydro,8.1,2028,No
+"Caden Energix New Kent, LLC","Caden Energix New Kent, LLC",VA,Solar,20.0,2028,No
+Turtle Creek,Omaha Public Power District,NE,Natural gas,264.0,2028,No
+"Panther Branch Solar, LLC",Cypress Creek Renewables,NC,Solar,80.0,2028,No
+South Davidson,Cypress Creek Renewables,NC,Solar,80.0,2028,No
+Myers Solar and Storage,"Belltown Power Texas 2, LLC",TX,Battery,75.7,2028,No
+Myers Solar and Storage,"Belltown Power Texas 2, LLC",TX,Solar,100.9,2028,No
+Gigawatt Solar,Gigawatt Solar LLC,TX,Solar,429.0,2028,No
+Gigawatt Solar,Gigawatt Solar LLC,TX,Solar,344.0,2028,No
+Abercrombie Solar,Otter Tail Power Co,ND,Solar,295.1,2028,No
+Cedar Bayou 5,Cedar Bayou 5 LLC,TX,Natural gas,721.0,2028,Yes
+Uva Creek Solar,Red River Clean Energy,TX,Solar,301.0,2028,No
+Okolona Solar,"Okolona Solar, LLC",MS,Battery,145.0,2028,No
+Vicksburg Advanced Power Station,Entergy Mississippi LLC,MS,Natural gas,477.7,2028,Yes
+Vicksburg Advanced Power Station,Entergy Mississippi LLC,MS,Natural gas,341.7,2028,Yes
+Au Gres Solar Park,DTE Electric Company,MI,Solar,175.0,2028,Yes
+Silver Creek Solar Park,DTE Electric Company,MI,Solar,200.0,2028,Yes
+Gail Mountain Solar,Red River Clean Energy,TX,Solar,244.4,2028,No
+Brigham City Gas,Brigham City Corporation,UT,Natural gas,2.5,2028,Yes
+Brigham City Gas,Brigham City Corporation,UT,Natural gas,2.5,2028,Yes
+Brigham City Gas,Brigham City Corporation,UT,Natural gas,2.5,2028,Yes
+Harvey Solar,"Leeward Asset Management, LLC",OH,Solar,350.0,2028,No
+Cypress Harvest Solar Station,Entergy Louisiana LLC,LA,Solar,200.0,2028,No
+Traceview Advanced Power Station,Entergy Mississippi LLC,MS,Natural gas,477.7,2028,Yes
+Traceview Advanced Power Station,Entergy Mississippi LLC,MS,Natural gas,341.7,2028,Yes
+Mule Shoe Energy Storage,Mule Shoe Energy Storage LLC,TX,Battery,207.0,2028,No
+Foundry Ridge Energy Center LLC,Invenergy Services LLC,WI,Natural gas,108.0,2028,No
+Foundry Ridge Energy Center LLC,Invenergy Services LLC,WI,Natural gas,108.0,2028,No
+Foundry Ridge Energy Center LLC,Invenergy Services LLC,WI,Natural gas,108.0,2028,No
+Steel River Solar Phase 1,Cypress Creek Renewables,AR,Battery,250.0,2028,Yes
+Steel River Solar Phase 1,Cypress Creek Renewables,AR,Solar,500.0,2028,Yes
+Duffy Solar,Duffy Project Co LLC,TX,Solar,500.0,2028,No
+MOC-1 High Performance Compute Center,"Valara Holdings, LLC",SC,Natural gas,54.0,2028,No
+MOC-1 High Performance Compute Center,"Valara Holdings, LLC",SC,Natural gas,54.0,2028,No
+Opekiska L&D Hydroelectric Project,Rye Development,WV,Hydro,3.0,2028,No
+Morgantown L&D Hydroelectric Project,Rye Development,WV,Hydro,2.5,2028,No
+"AEUG Madison Solar, LLC","Acciona Energy USA Global, LLC",KY,Solar,100.0,2028,Yes
+Notch Peak Solar LLC,Notch Peak Solar LLC,UT,Solar,324.0,2028,No
+Axton Solar,Vesper Energy Development LLC,VA,Solar,201.1,2028,No
+Indigo Solar & Storage,Innovative Solar 245 LLC,TX,Solar,150.0,2028,No
+Edens Solar,"RIC Development, LLC",TX,Solar,70.0,2028,No
+Ventures BESS,Gransolar Texas Twelve LLC,TX,Battery,226.8,2028,No
+Vial BESS,Gransolar Texas Eleven LLC,TX,Battery,141.4,2028,No
+Steelhead Energy Storage,"GRS BESS Texas Seven, LLC",TX,Battery,193.7,2028,No
+BAI-Boyles Run-Phase I,"Boyles Run Solar I, LLC",PA,Solar,15.9,2028,No
+BAI-Boyles Run-Phase 2,"Boyles Run Solar II, LLC",PA,Solar,15.9,2028,No
+New Jay PV & BESS,Hodson Greendefine Jay Desoto LLC,IN,Solar,39.0,2028,No
+Elisabeth Solar,"Leeward Asset Management, LLC",AZ,Solar,350.0,2028,No
+Red Maple LRE,"Leeward Asset Management, LLC",IL,Solar,95.0,2028,No
+IP Roman Wind,"Intersect USA, LLC",TX,Wind,670.5,2028,No
+La Salle Solar,La Salle Solar LLC,TX,Solar,500.0,2028,No
+Yellow Barn Solar,Lydian Energy,NY,Solar,160.0,2028,No
+York Run Solar,Lydian Energy,NY,Solar,90.0,2028,No
+Resaca Oasis Storage,Red River Clean Energy,TX,Battery,200.7,2028,No
+Heritage Prairie Solar LLC,Pattern Operators LP,IL,Solar,300.0,2028,No
+Project Matador Gas Plant (PMG),Fermi America,TX,Natural gas,260.0,2028,No
+Project Matador Gas Plant (PMG),Fermi America,TX,Natural gas,260.0,2028,No
+Project Matador Gas Plant (PMG),Fermi America,TX,Natural gas,260.0,2028,No
+Project Matador Gas Plant (PMG),Fermi America,TX,Natural gas,260.0,2028,No
+Project Matador Gas Plant (PMG),Fermi America,TX,Natural gas,260.0,2028,No
+Project Matador Gas Plant (PMG),Fermi America,TX,Natural gas,260.0,2028,No
+Westhampton - NY 0243 (Giaquinto 1),CVE US NY Westhampton 243 LLC,NY,Solar,5.0,2028,No
+Swan Solar,Swan Solar LLC,MO,Solar,650.0,2028,Yes
+NISA Electric Generation Project,NYC Energy LLC,NY,Battery,79.9,2028,No
+NISA Electric Generation Project,NYC Energy LLC,NY,Battery,220.1,2028,No
+Montgomery L&D Hydroelectric Project,Rye Development,PA,Hydro,6.8,2028,No
+Monongahela L&D4 Hydroelectric Project,Rye Development,PA,Hydro,6.0,2028,No
+Sardis Lake Hydroelectric Project,Rye Development,MS,Hydro,7.5,2028,No
+Enid Lake Hydroelectric Project,Rye Development,MS,Hydro,2.5,2028,No
+Two Rivers Wind Facility,Two Rivers Wind LLC,WY,Wind,6.1,2028,No
+Silver Queen Wind Farm,"Silver Queen Wind Farm, LLC",IA,Wind,252.0,2028,No
+"Bedington Energy Facility, LLC","Bedington Energy Facility, LLC",WV,Solar,100.0,2028,No
+Topsham Meadow Solar Station,Topsham Meadow Solar Station LLC,ME,Solar,17.2,2028,No
+Redbud Run Solar,Dominion Renewable Energy,VA,Solar,30.0,2028,No
+"Switchgrass Solar, LLC","RWE Americas, LLC",VA,Solar,70.0,2028,No
+Naduah Solar,"Gransolar Texas Fifteen, LLC",TX,Solar,102.3,2028,No
+"KCE NY 10, LLC",Key Capture Energy,NY,Battery,20.0,2028,No
+Quarter Ranch Solar,"Gransolar Texas Three, LLC",TX,Solar,154.1,2028,No
+Donegal Solar Project,"HE-Cottonwood Solar, LLC",TX,Solar,204.2,2028,No
+Stony Creek Solar,"Stony Creek Solar, LLC",PA,Solar,15.0,2028,No
+Sunscape Renewable Energy,Vesper Energy Development LLC,TX,Battery,500.0,2028,No
+Sunscape Renewable Energy,Vesper Energy Development LLC,TX,Solar,500.0,2028,No
+Syracuse and Tours Renewable Energy,Vesper Energy Development LLC,CA,Battery,40.0,2028,No
+Syracuse and Tours Renewable Energy,Vesper Energy Development LLC,CA,Solar,44.0,2028,No
+Gemstone Solar LLC,Clenera DevCo LLC,MI,Solar,150.0,2028,No
+Bridleton Solar,Dominion Renewable Energy,VA,Solar,20.0,2028,No
+Sandow Lakes Energy Station,"SL Energy Power Plant I, LLC",TX,Natural gas,645.0,2028,No
+Rustic Hills Solar I,Clenera DevCo LLC,IN,Solar,100.0,2028,No
+Rustic Hills Solar II LLC,Clenera DevCo LLC,IN,Solar,100.0,2028,No
+Jones - PA 0429 (Rhodes South),CVE US PA Jones 429 LLC,PA,Solar,3.0,2028,No
+Burt County Solar (Sandhills Energy),"Burt County Solar, LLC",NE,Solar,250.0,2028,Yes
+Grand River Energy Storage,Grand River Energy Storage LLC,OK,Battery,200.0,2028,No
+Homer City Generating Station,"Homer City Generation, L.P.",PA,Natural gas,268.0,2028,No
+Homer City Generating Station,"Homer City Generation, L.P.",PA,Natural gas,268.0,2028,No
+Homer City Generating Station,"Homer City Generation, L.P.",PA,Natural gas,360.0,2028,No
+Homer City Generating Station,"Homer City Generation, L.P.",PA,Natural gas,360.0,2028,No
+"Gallegos Wind Farm, Phase 1",Gallegos Wind Farm LLC,NM,Wind,190.0,2028,No
+Big Fork Solar,Big Fork Solar,SC,Solar,74.9,2028,No
+Colleton Solar,Colleton Solar,SC,Solar,74.9,2028,No
+Crossroads Solar,Crossroads Solar,SC,Solar,50.0,2028,No
+GEB Solar,GEB Solar,SC,Solar,50.0,2028,No
+Holliday Solar I,Holliday Solar I,SC,Solar,74.0,2028,No
+Melsam Solar,Melsam Solar,SC,Solar,65.0,2028,No
+Quest Solar,Quest Solar,SC,Solar,50.0,2028,No
+Shining Sun Solar,Shining Sun Solar,SC,Solar,74.0,2028,No
+Point Marion L&D Hydroelectric Project,Rye Development,PA,Hydro,2.5,2028,No
+Maxwell L&D Hydroelectric Project,Rye Development,PA,Hydro,6.0,2028,No
+Montgomery L&D Hydroelectric Project,Rye Development,PA,Hydro,6.8,2028,No
+Monongahela L&D4 Hydroelectric Project,Rye Development,PA,Hydro,6.0,2028,No
+Sardis Lake Hydroelectric Project,Rye Development,MS,Hydro,7.5,2028,No
+Enid Lake Hydroelectric Project,Rye Development,MS,Hydro,2.5,2028,No
+Horseshoe Solar Energy,Invenergy Services LLC,NY,Solar,180.0,2028,No
+Hecate Energy Harley Hand Solar LLC,Hecate Energy Harley Hand Solar LLC,TX,Solar,514.0,2028,No
+Merrillville Solar,"Lightsource Renewable Energy Asset Management, LLC",IN,Solar,100.0,2028,No
+Bell Creek BESS LLC,Nexus Renewables U.S. Inc.,TX,Battery,200.9,2028,No
+Wensowitch Solar Park,"Greenalia Solar Power Wensowitch, LLC",TX,Solar,145.6,2028,No
+Carriger,Cypress Creek Renewables,WA,Solar,160.0,2028,No
+Purple Sage Energy Center,Noble Solar LLC,NV,Battery,400.0,2028,No
+Purple Sage Energy Center,Noble Solar LLC,NV,Solar,400.0,2028,No
+Sand Luis West,"Origis Energy USA, Inc",CA,Solar,125.0,2028,No
+Sand Luis West,"Origis Energy USA, Inc",CA,Battery,31.3,2028,No
+Brazos River BESS LLC,Nexus Renewables U.S. Inc.,TX,Battery,180.0,2028,No
+Kuihelani Phase 2,AES Clean Energy,HI,Solar,40.0,2028,No
+Deckerville Solar Park,DTE Electric Company,MI,Solar,200.0,2028,Yes
+Bealeton Solar,"TerraForm Power Operating, LLC",VA,Solar,14.2,2028,No
+Shortleaf Solar,"Shortleaf Solar, LLC",GA,Solar,185.0,2028,No
+Cheyenne Prairie Generating Station,Black Hills Service Company LLC,WY,Natural gas,40.0,2028,No
+Cheyenne Prairie Generating Station,Black Hills Service Company LLC,WY,Natural gas,40.0,2028,No
+Cheyenne Prairie Generating Station,Black Hills Service Company LLC,WY,Natural gas,40.0,2028,No
+Wolf Summit Energy,Wolf Summit Energy LLC,WV,Natural gas,207.4,2028,No
+Wolf Summit Energy,Wolf Summit Energy LLC,WV,Natural gas,371.5,2028,No
+M&G Resins USA,CC Polymers LLC,TX,Other,14.3,2028,Yes
+M&G Resins USA,CC Polymers LLC,TX,Other,14.3,2028,Yes
+Plum Creek,Geronimo Power,MN,Wind,200.0,2028,No
+Whispering Willow North,Interstate Power and Light Co,IA,Battery,100.0,2028,No
+Point Marion L&D Hydroelectric Project,Rye Development,PA,Hydro,2.5,2028,No
+Maxwell L&D Hydroelectric Project,Rye Development,PA,Hydro,6.0,2028,No
+Montgomery L&D Hydroelectric Project,Rye Development,PA,Hydro,6.8,2028,No
+Obsidian Solar Center,Obsidian Solar Center LLC,OR,Solar,400.0,2028,No
+Westminister NC,"Ecoplexus, Inc",NC,Solar,60.0,2028,No
+Shaftsbury Solar,Freepoint Commodities LLC,VT,Solar,20.0,2028,No
+Sienna Solar Farm,"99MT 8me, LLC",CA,Solar,200.0,2028,No
+Sienna Solar Farm,"99MT 8me, LLC",CA,Battery,200.0,2028,No
+Kingsley Solar Farm,"90FI 8me, LLC",CA,Solar,225.0,2028,No
+Kingsley Solar Farm,"90FI 8me, LLC",CA,Battery,74.0,2028,No
+Wildcat Solar Power Plant LLC,"Solariant Capital, LLC",NM,Battery,50.0,2028,No
+Wildcat Solar Power Plant LLC,"Solariant Capital, LLC",NM,Solar,90.0,2028,No
+Mill Point Solar,Repsol Renewables NA,NY,Solar,250.0,2028,No
+Caden Energix Piney River LLC,Caden Energix Piney River LLC,VA,Solar,50.0,2028,No
+Elm Spring Solar 1,Antares Group Inc,VA,Solar,3.0,2028,No
+Sunset Solar,Avangrid Power LLC,OR,Solar,103.0,2028,No
+West Baldwin Solar Station,West Baldwin Solar Station LLC,ME,Solar,17.1,2028,No
+Octans,Engie North America,TX,Battery,125.0,2028,Yes
+Turner Meadow Solar Station,"Turner Meadow Solar Station, LLC",ME,Solar,19.8,2028,No
+Boulder Flats Solar,"Boulder Flats Solar, LLC",NV,Solar,113.0,2028,Yes
+Sculpin Solar,"RWE Americas, LLC",IN,Solar,180.0,2028,No
+"Black Walnut Solar, LLC",Cypress Creek Renewables,NC,Battery,32.0,2028,No
+Hecate Grid Gwent Storage 1,"Hecate Grid Gwent Storage 1, LLC",CA,Battery,135.0,2028,No
+"Glen Canyon Solar A, LLC",AES Distributed Energy,UT,Solar,95.0,2028,Yes
+Arco Wind and Solar Project,PacifiCorp,ID,Wind,206.0,2028,No
+Horsepen Branch Solar,Horsepen Branch Solar,VA,Solar,25.0,2028,No
+Davis Solar (WV),Monongahela Power Co,WV,Solar,11.5,2028,No
+Northern Prairie 1,"Leeward Asset Management, LLC",WI,Solar,101.0,2028,No
+Erath County Solar,Erath County Solar LLC,TX,Solar,204.0,2028,No
+Mineral Basin Solar Power,"Mineral Basin Solar Power, LLC",PA,Solar,401.6,2028,No
+Vista Sands Solar,Vista Sands Solar LLC,WI,Solar,1182.0,2028,No
+Soleil,Cypress Creek Renewables,TX,Solar,450.0,2028,No
+Pecan BESS,"Gransolar Texas Three, LLC",TX,Battery,157.1,2028,No
+Cuchillas PV and BESS,Gransolar Texas Two LLC,TX,Battery,306.9,2028,No
+Cuchillas PV and BESS,Gransolar Texas Two LLC,TX,Solar,305.6,2028,No
+Richwood Solar and Storage,"Samsung C&T Renewables, LLC",OH,Battery,50.0,2028,No
+Cowboy Solar I,Cowboy Solar I,WY,Battery,400.0,2028,No
+Robeson Solar I,AES Clean Energy,NC,Solar,80.0,2028,No
+Robeson Solar I,AES Clean Energy,NC,Battery,28.0,2028,No
+Kahla Storage,"Belltown Power Texas 2, LLC",TX,Battery,200.9,2028,No
+Sandford Solar and Storage,"Belltown Power Texas 2, LLC",TX,Battery,100.9,2028,No
+Sandford Solar and Storage,"Belltown Power Texas 2, LLC",TX,Solar,126.2,2028,No
+Panton,Viridis Solar,VT,Solar,50.0,2028,No
+Franklin Farms 1&2,Entergy Louisiana LLC,LA,Natural gas,469.3,2028,No
+Franklin Farms 1&2,Entergy Louisiana LLC,LA,Natural gas,311.0,2028,No
+Franklin Farms 1&2,Entergy Louisiana LLC,LA,Natural gas,469.3,2028,No
+Franklin Farms 1&2,Entergy Louisiana LLC,LA,Natural gas,311.0,2028,No
+Naples Power Plant,Arkansas Electric Coop Corp,TX,Natural gas,450.0,2028,No
+Naples Power Plant,Arkansas Electric Coop Corp,TX,Natural gas,450.0,2028,No
+Centralia Battery Energy Storage System,"CENT bn, LLC",WA,Battery,200.0,2028,No
+Desert Sand BESS,"DESA bn, LLC",AZ,Battery,300.0,2028,No
+Desert Sand BESS,"DESA bn, LLC",AZ,Solar,300.0,2028,No
+Girasol Solar Farm,Girasol Solar Farm LLC,MS,Solar,100.0,2028,No
+Rexford 2 Solar Farm,22SV 8ME LLC,CA,Solar,200.0,2028,No
+Rexford 2 Solar Farm,22SV 8ME LLC,CA,Battery,200.0,2028,No
+Sandow Lakes Energy Station,"SL Energy Power Plant I, LLC",TX,Natural gas,645.0,2028,No
+Henry Solar,Repsol Renewables NA,OH,Solar,206.0,2028,No
+Summerhill BESS,"RIC Development, LLC",TX,Battery,143.0,2028,No
+Timber Mill Solar,Cypress Creek Renewables,NC,Battery,32.0,2028,No
+Timber Mill Solar,Cypress Creek Renewables,NC,Solar,80.0,2028,No
+Orion - Helion,"Helion Energy, Inc.",WA,Other,50.0,2028,No
+Eastern Cottontail Solar,"EDF Renewables Development, Inc.",OH,Solar,220.0,2028,No
+New Caledonia,Tennessee Valley Authority,MS,Natural gas,84.0,2028,No
+New Caledonia,Tennessee Valley Authority,MS,Natural gas,84.0,2028,No
+New Caledonia,Tennessee Valley Authority,MS,Natural gas,84.0,2028,No
+New Caledonia,Tennessee Valley Authority,MS,Natural gas,84.0,2028,No
+New Caledonia,Tennessee Valley Authority,MS,Natural gas,84.0,2028,No
+New Caledonia,Tennessee Valley Authority,MS,Natural gas,84.0,2028,No
+Emerald Bluffs Solar Park,Emerald Bluffs Solar Park LLC,WI,Solar,225.0,2028,No
+Lyon County Generating Station,Northern States Power Co - Minnesota,MN,Natural gas,210.0,2028,No
+Lyon County Generating Station,Northern States Power Co - Minnesota,MN,Natural gas,210.0,2028,No
+"Superior Solar Project, LLC",Invenergy Services LLC,MI,Solar,150.0,2028,No
+Rising Star Solar,"Rising Star Solar, LLC",TX,Solar,500.0,2028,No
+Sinnissippi Solar Energy LLC,Invenergy Services LLC,WI,Solar,100.0,2028,No
+New Salem Wind I,New Salem Wind I,ND,Wind,200.0,2028,No
+New Salem Wind II,New Salem Wind II,ND,Wind,226.0,2028,No
+Salt Cod BESS,"Somerset Energy Storage, LLC",MA,Battery,168.0,2028,No
+Liberty Station,"East Kentucky Power Coop, Inc",KY,Natural gas,18.1,2028,No
+Liberty Station,"East Kentucky Power Coop, Inc",KY,Natural gas,18.1,2028,No
+Liberty Station,"East Kentucky Power Coop, Inc",KY,Natural gas,18.1,2028,No
+Liberty Station,"East Kentucky Power Coop, Inc",KY,Natural gas,18.1,2028,No
+Liberty Station,"East Kentucky Power Coop, Inc",KY,Natural gas,18.1,2028,No
+Liberty Station,"East Kentucky Power Coop, Inc",KY,Natural gas,18.1,2028,No
+Liberty Station,"East Kentucky Power Coop, Inc",KY,Natural gas,18.1,2028,No
+Liberty Station,"East Kentucky Power Coop, Inc",KY,Natural gas,18.1,2028,No
+Liberty Station,"East Kentucky Power Coop, Inc",KY,Natural gas,18.1,2028,No
+Liberty Station,"East Kentucky Power Coop, Inc",KY,Natural gas,18.1,2028,No
+Liberty Station,"East Kentucky Power Coop, Inc",KY,Natural gas,18.1,2028,No
+Liberty Station,"East Kentucky Power Coop, Inc",KY,Natural gas,18.1,2028,No
+Strasburg Solar Park,DTE Electric Company,MI,Solar,100.0,2028,Yes
+Marshall Energy Center,Missouri Jnt Muni.Pwr Elec. Ut. Comm.,MO,Natural gas,38.0,2028,No
+Marshall Energy Center,Missouri Jnt Muni.Pwr Elec. Ut. Comm.,MO,Natural gas,38.0,2028,No
+Bogalusa West Solar Station,Entergy Louisiana LLC,LA,Solar,200.0,2028,No
+Kittanning - PA 0406 (Hoeter B),CVE US PA Kittanning 406 LLC,PA,Solar,3.0,2028,Yes
+Kittanning - PA 0407 (Hoeter C),CVE US PA Kittanning 407 LLC,PA,Solar,3.0,2028,Yes
+"Mirasol Energy Center, LLC.","Mirasol Energy Center, LLC",CO,Solar,400.0,2028,No
+Bodkin BESS,Bodkin BESS LLC,TX,Battery,75.0,2028,No
+Boot Hill Energy Storage,Boot Hill Energy Storage LLC,KS,Battery,75.0,2028,No
+O'Bannion Energy Storage,"O'Bannion Energy Storage, LLC",TX,Battery,300.0,2028,No
+White Cloud Generating,"White Cloud Generating, LLC",MO,Natural gas,50.2,2028,No
+White Cloud Generating,"White Cloud Generating, LLC",MO,Natural gas,50.2,2028,No
+White Cloud Generating,"White Cloud Generating, LLC",MO,Natural gas,50.2,2028,No
+White Cloud Generating,"White Cloud Generating, LLC",MO,Natural gas,50.2,2028,No
+White Cloud Generating,"White Cloud Generating, LLC",MO,Natural gas,50.2,2028,No
+White Cloud Generating,"White Cloud Generating, LLC",MO,Natural gas,50.2,2028,No
+White Cloud Generating,"White Cloud Generating, LLC",MO,Natural gas,50.2,2028,No
+White Cloud Generating,"White Cloud Generating, LLC",MO,Natural gas,50.2,2028,No
+White Cloud Generating,"White Cloud Generating, LLC",MO,Natural gas,50.2,2028,No
+White Cloud Generating,"White Cloud Generating, LLC",MO,Natural gas,50.2,2028,No
+White Cloud Generating,"White Cloud Generating, LLC",MO,Natural gas,50.2,2028,No
+White Cloud Generating,"White Cloud Generating, LLC",MO,Natural gas,50.2,2028,No
+Hecate Energy Sunfish Solar LLC,Hecate Energy Sunfish Solar LLC,MI,Solar,499.0,2028,No
+Mammoth,MN8 Energy LLC,WV,Solar,86.0,2028,No
+Potentia Viridi BESS,"Levy Alameda, LLC",CA,Battery,400.0,2028,Yes
+Elk Creek Solar,Northern States Power Co - Minnesota,WI,Battery,75.0,2028,No
+Elk Creek Solar,Northern States Power Co - Minnesota,WI,Solar,300.0,2028,No
+Heartland 1,"Heartland Solar 1, LLC",CA,Battery,138.5,2028,Yes
+Heartland 1,"Heartland Solar 1, LLC",CA,Solar,300.0,2028,Yes
+Altamaha Green Energy,"Altamaha Green Energy, LLC",GA,Other,70.0,2028,Yes
+Cumberland (TN),Tennessee Valley Authority,TN,Natural gas,454.8,2029,No
+Cumberland (TN),Tennessee Valley Authority,TN,Natural gas,323.0,2029,No
+Talbot County Energy,Oglethorpe Power Corporation,GA,Natural gas,262.0,2029,No
+Tygart Hydropower,"Agilitas Energy, Inc.",WV,Hydro,10.0,2029,No
+Tygart Hydropower,"Agilitas Energy, Inc.",WV,Hydro,10.0,2029,No
+Tygart Hydropower,"Agilitas Energy, Inc.",WV,Hydro,10.0,2029,No
+High Top Solar,Cypress Creek Renewables,WA,Solar,80.0,2029,No
+Chisholm Trail Generating Station,"Evergy Kansas Central, Inc",KS,Natural gas,765.0,2029,No
+Freedom Pine Solar,"Freedom Pine Solar, LLC",ME,Solar,250.0,2029,No
+Pike Island Hydroelectric Project,Pike Island Hydropower Corporation,OH,Hydro,10.0,2029,No
+Pike Island Hydroelectric Project,Pike Island Hydropower Corporation,OH,Hydro,10.0,2029,No
+Arkansas Cypress Solar Station,Entergy Arkansas LLC,AR,Solar,600.0,2029,No
+Arkansas Cypress Solar Station,Entergy Arkansas LLC,AR,Battery,350.0,2029,No
+Horseshoe Lake,Oklahoma Gas & Electric Co,OK,Natural gas,224.0,2029,No
+Horseshoe Lake,Oklahoma Gas & Electric Co,OK,Natural gas,224.0,2029,No
+Cass County,Omaha Public Power District,NE,Natural gas,264.0,2029,No
+Cass County,Omaha Public Power District,NE,Natural gas,264.0,2029,No
+Cass County,Omaha Public Power District,NE,Natural gas,264.0,2029,No
+Willow Beach Wind,AES Clean Energy,TX,Wind,200.0,2029,No
+AGATE BESS,BrightNight Power,WA,Battery,170.0,2029,No
+Salmonfly Solar and Storage,BrightNight Power,OR,Solar,247.0,2029,No
+Salmonfly Solar and Storage,BrightNight Power,OR,Battery,247.0,2029,No
+Bison Generation Station,Basin Electric Power Coop,ND,Natural gas,263.0,2029,No
+Bison Generation Station,Basin Electric Power Coop,ND,Natural gas,496.0,2029,No
+CPV Basin Ranch Energy Center,CPV Basin Ranch,TX,Natural gas,722.5,2029,Yes
+CPV Basin Ranch Energy Center,CPV Basin Ranch,TX,Natural gas,722.5,2029,Yes
+R.C. Byrd L&D Hydroelectric Project,Ohio Power and Light LLC,WV,Hydro,4.8,2029,No
+R.C. Byrd L&D Hydroelectric Project,Ohio Power and Light LLC,WV,Hydro,4.8,2029,No
+R.C. Byrd L&D Hydroelectric Project,Ohio Power and Light LLC,WV,Hydro,4.8,2029,No
+R.C. Byrd L&D Hydroelectric Project,Ohio Power and Light LLC,WV,Hydro,4.8,2029,No
+R.C. Byrd L&D Hydroelectric Project,Ohio Power and Light LLC,WV,Hydro,4.8,2029,No
+R.C. Byrd L&D Hydroelectric Project,Ohio Power and Light LLC,WV,Hydro,4.8,2029,No
+Homer City Generating Station,"Homer City Generation, L.P.",PA,Natural gas,268.0,2029,No
+Homer City Generating Station,"Homer City Generation, L.P.",PA,Natural gas,360.0,2029,No
+Mayapple Solar 1,"Lightsource Renewable Energy Asset Management, LLC",IN,Solar,224.0,2029,No
+Hoffman Falls Wind 2,Liberty Renewables Incorporated,NY,Wind,103.5,2029,No
+Sienna 2 Solar and Storage Project,44ST 8ME LLC,CA,Solar,55.0,2029,No
+Sienna 2 Solar and Storage Project,44ST 8ME LLC,CA,Battery,55.0,2029,No
+Segno Solar Station,Entergy Louisiana LLC,TX,Solar,170.0,2029,No
+"Sycamore Riverside Energy, LLC",Invenergy Services LLC,IN,Natural gas,964.0,2029,No
+MOC-1 High Performance Compute Center,"Valara Holdings, LLC",SC,Natural gas,54.0,2029,No
+MOC-1 High Performance Compute Center,"Valara Holdings, LLC",SC,Natural gas,54.0,2029,No
+Bramble Energy Center,Mission Clean Energy Devco LLC,TX,Battery,225.1,2029,No
+Red Hollow Renewable Energy,Vesper Energy Development LLC,TX,Solar,300.0,2029,No
+Red Hollow Renewable Energy,Vesper Energy Development LLC,TX,Battery,300.0,2029,No
+Agricola Wind,Liberty Renewables Incorporated,NY,Wind,99.0,2029,No
+Puuloa Energy,Puuloa Energy LLC,HI,Other,9.4,2029,No
+Puuloa Energy,Puuloa Energy LLC,HI,Other,9.4,2029,No
+Puuloa Energy,Puuloa Energy LLC,HI,Other,9.4,2029,No
+Puuloa Energy,Puuloa Energy LLC,HI,Other,9.4,2029,No
+Puuloa Energy,Puuloa Energy LLC,HI,Other,9.4,2029,No
+Puuloa Energy,Puuloa Energy LLC,HI,Other,9.4,2029,No
+Puuloa Energy,Puuloa Energy LLC,HI,Other,9.4,2029,No
+Puuloa Energy,Puuloa Energy LLC,HI,Other,9.4,2029,No
+Puuloa Energy,Puuloa Energy LLC,HI,Other,9.4,2029,No
+Puuloa Energy,Puuloa Energy LLC,HI,Other,9.4,2029,No
+Puuloa Energy,Puuloa Energy LLC,HI,Other,9.4,2029,No
+THREE SISTERS Solar Generation and BESS,"THSI bn, LLC",AZ,Battery,300.0,2029,No
+THREE SISTERS Solar Generation and BESS,"THSI bn, LLC",AZ,Solar,300.0,2029,No
+Red Butte Solar and Storage,BrightNight Power,UT,Solar,300.0,2029,No
+Red Butte Solar and Storage,BrightNight Power,UT,Battery,300.0,2029,No
+Houston County BESS,"RIC Development, LLC",TX,Battery,125.0,2029,No
+New Cumberland Hydroelectric Project,"Current Hydro Project 19, LLC",WV,Hydro,10.0,2029,No
+New Cumberland Hydroelectric Project,"Current Hydro Project 19, LLC",WV,Hydro,10.0,2029,No
+Reis Solar Park,"Greenalia Solar Power Reis, LLC",TX,Solar,105.5,2029,No
+Oxbow Hill,Cypress Creek Renewables,NY,Solar,140.0,2029,No
+Holstein 2 Battery Storage,"229HD 8me, LLC",TX,Battery,100.0,2029,No
+Riverstone Solar,"Riverstone Solar, LLC",VA,Solar,149.5,2029,No
+Votaw Solar Station,Entergy Louisiana LLC,TX,Solar,141.0,2029,No
+Allen Acres Solar,Avangrid Power LLC,IL,Solar,150.0,2029,No
+Palo Duro Energy Storage II,"Palo Duro Energy Center, LLC",TX,Battery,165.7,2029,No
+Mammoth Plains Energy Storage II,"Mammoth Plains Energy Center, LLC",OK,Battery,101.2,2029,No
+Chesterfield,Virginia Electric & Power Co,VA,Natural gas,250.0,2029,No
+Chesterfield,Virginia Electric & Power Co,VA,Natural gas,250.0,2029,No
+Chesterfield,Virginia Electric & Power Co,VA,Natural gas,250.0,2029,No
+Chesterfield,Virginia Electric & Power Co,VA,Natural gas,250.0,2029,No
+Terry Bundy Generating Station,Lincoln Electric System,NE,Natural gas,52.0,2029,No
+Terry Bundy Generating Station,Lincoln Electric System,NE,Natural gas,52.0,2029,No
+CE&P Imperial Valley 1,"California Ethanol Power, LLC",CA,Other,50.0,2029,No
+Arida Solar (Hybrid),326FW 8me LLC,NV,Solar,370.0,2029,No
+Arida Solar (Hybrid),326FW 8me LLC,NV,Battery,370.0,2029,No
+Rail Tie Wind,Repsol Renewables NA,WY,Wind,504.0,2029,No
+Elk Run,Cypress Creek Renewables,CO,Solar,200.0,2029,No
+Sycamore Cross Solar,AES Clean Energy,VA,Solar,208.2,2029,No
+Alabama Creek Solar,"Alabama Creek Solar, LLC",AL,Solar,80.0,2029,No
+Gage Solar,"GGSO, LLC",KY,Solar,200.0,2029,No
+Dutchman Solar generation and BESS,"DUTC bn, LLC",WY,Solar,499.0,2029,No
+Dutchman Solar generation and BESS,"DUTC bn, LLC",WY,Battery,499.0,2029,No
+Smarr Combined Cycle Energy Facility,Oglethorpe Power Corporation,GA,Natural gas,459.0,2029,No
+Smarr Combined Cycle Energy Facility,Oglethorpe Power Corporation,GA,Natural gas,345.0,2029,No
+AC Ranch II,Lydian Energy,NM,Solar,230.0,2029,No
+Waterford 5,Entergy Louisiana LLC,LA,Natural gas,478.0,2029,No
+Waterford 5,Entergy Louisiana LLC,LA,Natural gas,342.0,2029,No
+Princeton Road Station,Nebraska Public Power District,NE,Natural gas,18.1,2029,No
+Princeton Road Station,Nebraska Public Power District,NE,Natural gas,18.1,2029,No
+Princeton Road Station,Nebraska Public Power District,NE,Natural gas,18.1,2029,No
+Princeton Road Station,Nebraska Public Power District,NE,Natural gas,18.1,2029,No
+Princeton Road Station,Nebraska Public Power District,NE,Natural gas,18.1,2029,No
+Princeton Road Station,Nebraska Public Power District,NE,Natural gas,18.1,2029,No
+Princeton Road Station,Nebraska Public Power District,NE,Natural gas,18.1,2029,No
+Princeton Road Station,Nebraska Public Power District,NE,Natural gas,18.1,2029,No
+Princeton Road Station,Nebraska Public Power District,NE,Natural gas,18.1,2029,No
+Princeton Road Station,Nebraska Public Power District,NE,Natural gas,18.1,2029,No
+Princeton Road Station,Nebraska Public Power District,NE,Natural gas,18.1,2029,No
+Princeton Road Station,Nebraska Public Power District,NE,Natural gas,18.1,2029,No
+Hannibal Energy Center,Missouri Jnt Muni.Pwr Elec. Ut. Comm.,MO,Natural gas,38.0,2029,No
+Hannibal Energy Center,Missouri Jnt Muni.Pwr Elec. Ut. Comm.,MO,Natural gas,38.0,2029,No
+Crawfish Creek Energy Storage,Crawfish Creek Energy Storage LLC,AL,Battery,200.0,2029,No
+Mammoth,MN8 Energy LLC,WV,Battery,70.0,2029,No
+Mammoth,MN8 Energy LLC,WV,Battery,10.0,2029,No
+"Cassius Blue Solar, LLC","RWE Americas, LLC",VA,Solar,370.0,2029,Yes
+Homer City Generating Station,"Homer City Generation, L.P.",PA,Natural gas,268.0,2029,No
+Homer City Generating Station,"Homer City Generation, L.P.",PA,Natural gas,360.0,2029,No
+Cody Road Wind Farm,Green Power Energy LLC,NY,Wind,2.4,2029,Yes
+Cody Road Wind Farm,Green Power Energy LLC,NY,Wind,2.4,2029,Yes
+Cody Road Wind Farm,Green Power Energy LLC,NY,Wind,2.4,2029,Yes
+Pigeon Run Solar Project,"Pigeon Run Solar, LLC",VA,Solar,60.0,2029,No
+Riverside Solar LLC,AES Clean Energy,NY,Solar,100.0,2029,No
+Amerada,Cypress Creek Renewables,TX,Solar,300.0,2029,No
+Crossroads Solar - GA,"Crossroads bn, LLC",GA,Solar,150.0,2029,No
+Avant Prairie ESS,Avant Prairie ESS LLC,TX,Battery,200.0,2029,No
+Bravo ESS,Bravo ESS LLC,TX,Battery,200.0,2029,No
+Clairemont Solar,Clairemont Solar LLC,TX,Solar,250.0,2029,No
+La Salle ESS,La Salle ESS LLC,TX,Battery,500.0,2029,No
+Lazy U ESS 2,Lazy U ESS 2 LLC,TX,Battery,250.0,2029,No
+Lazy U Solar 1,Lazy U Solar 1 LLC,TX,Solar,250.0,2029,No
+Lazy U Solar 2,Lazy U Solar 2 LLC,TX,Solar,250.0,2029,No
+Prost ESS,Prost ESS LLC,TX,Battery,200.0,2029,No
+SunShiner ESS,SunShiner ESS LLC,TX,Battery,200.0,2029,No
+Tex-Bar ESS,Tex-Bar ESS LLC,TX,Battery,200.0,2029,No
+Steel River Solar Phase 2,Cypress Creek Renewables,AR,Battery,250.0,2029,Yes
+Steel River Solar Phase 2,Cypress Creek Renewables,AR,Solar,500.0,2029,Yes
+Ratcliff Solar Park,"Greenalia Solar Power Ratcliff, LLC",TX,Solar,78.8,2029,No
+Marcos PV and BESS,GRS BESS Texas Eight LLC,TX,Battery,115.9,2029,No
+Marcos PV and BESS,GRS BESS Texas Eight LLC,TX,Solar,115.9,2029,No
+El Centro Hybrid,Imperial Irrigation District,CA,Natural gas,18.8,2029,No
+El Centro Hybrid,Imperial Irrigation District,CA,Natural gas,18.8,2029,No
+El Centro Hybrid,Imperial Irrigation District,CA,Natural gas,18.8,2029,No
+El Centro Hybrid,Imperial Irrigation District,CA,Natural gas,18.8,2029,No
+El Centro Hybrid,Imperial Irrigation District,CA,Natural gas,18.8,2029,No
+El Centro Hybrid,Imperial Irrigation District,CA,Natural gas,18.8,2029,No
+Comanche (OK),Public Service Co of Oklahoma,OK,Natural gas,408.8,2029,No
+Comanche (OK),Public Service Co of Oklahoma,OK,Natural gas,277.6,2029,No
+Comanche (OK),Public Service Co of Oklahoma,OK,Natural gas,408.8,2029,No
+Comanche (OK),Public Service Co of Oklahoma,OK,Natural gas,277.6,2029,No
+Burt County Wind,"RWE Americas, LLC",NE,Wind,75.0,2029,No
+Humidor Storage I,Hecate Grid Humidor Storage 1 LLC,CA,Battery,300.0,2029,No
+Highbanks Solar,"Highbanks Solar, LLC",NY,Solar,20.0,2029,No
+Pepper Hammock Solar and Storage,BrightNight Power,GA,Solar,900.0,2029,No
+Pepper Hammock Solar and Storage,BrightNight Power,GA,Solar,1200.0,2029,No
+Pepper Hammock Solar and Storage,BrightNight Power,GA,Battery,400.0,2029,No
+Starfire Mountain Solar,BrightNight Power,KY,Solar,410.0,2029,No
+Dawn Break Solar,"Dawn Break Solar, LLC",WI,Battery,180.0,2029,No
+Dawn Break Solar,"Dawn Break Solar, LLC",WI,Solar,180.0,2029,No
+Oak Valley Solar,Oak Valley Solar LLC,TX,Solar,251.3,2029,No
+Cypress Harvest Solar Station,Entergy Louisiana LLC,LA,Battery,200.0,2029,No
+Saddle Mountain East Wind Farm,EDP Renewables North America LLC,WA,Wind,126.0,2029,No
+Somerset Solar LLC,AES Clean Energy,NY,Solar,100.0,2029,No
+Roscommon Solar Park,"Greenalia Solar Power Roscommon, LLC",TX,Solar,82.8,2029,No
+Erin,Erin Solar LLC,TX,Solar,202.0,2029,No
+Grand Valley Solar Generation and BESS,"GRVA bn, LLC",CO,Solar,100.0,2029,No
+Grand Valley Solar Generation and BESS,"GRVA bn, LLC",CO,Battery,100.0,2029,No
+Lower Snake Solar Generation BESS,"LOSN, LLC",WA,Solar,300.0,2029,No
+Lower Snake Solar Generation BESS,"LOSN, LLC",WA,Battery,300.0,2029,No
+Mayfield Solar and Storage,BrightNight Power,KY,Solar,200.0,2029,No
+Old Town Wind,Old Town Wind LLC,IL,Wind,178.0,2029,No
+Crooked Trail Solar,"VCP Realty, LLC",ME,Solar,68.0,2029,No
+Lowman Energy Center,PowerSouth Energy Cooperative,AL,Natural gas,438.0,2029,No
+Homer City Generating Station,"Homer City Generation, L.P.",PA,Natural gas,268.0,2029,No
+Homer City Generating Station,"Homer City Generation, L.P.",PA,Natural gas,360.0,2029,No
+Two Oaks Solar and Storage LLC,Two Oaks Solar and Storage,VA,Solar,118.0,2029,No
+Deschutes Solar and BESS,"DECH bn, LLC",OR,Solar,1000.0,2029,No
+Deschutes Solar and BESS,"DECH bn, LLC",OR,Battery,1000.0,2029,No
+Jefferson Power Station,Entergy Arkansas LLC,AR,Natural gas,342.0,2029,No
+Jefferson Power Station,Entergy Arkansas LLC,AR,Natural gas,478.0,2029,No
+Hauser,NorthWestern Energy (MT Hydro),MT,Hydro,3.5,2029,No
+Jawbone Wind Project,Triple Oak Power LLC,MT,Wind,80.0,2029,Yes
+Rolling Upland Wind Farm LLC,Rolling Upland Wind Farm LLC,NY,Wind,71.4,2029,No
+Evelyn Hydroelectric Project,Lock 13 Hydro Partners,KY,Hydro,0.6,2029,No
+Evelyn Hydroelectric Project,Lock 13 Hydro Partners,KY,Hydro,0.6,2029,No
+Evelyn Hydroelectric Project,Lock 13 Hydro Partners,KY,Hydro,0.2,2029,No
+Evelyn Hydroelectric Project,Lock 13 Hydro Partners,KY,Hydro,0.2,2029,No
+Evelyn Hydroelectric Project,Lock 13 Hydro Partners,KY,Hydro,0.6,2029,No
+Evelyn Hydroelectric Project,Lock 13 Hydro Partners,KY,Hydro,0.6,2029,No
+Elliot Solar LLC,Elliot Solar LLC,IN,Solar,200.0,2029,Yes
+Steward Creek Solar Phase 1,"TerraForm Power Operating, LLC",IL,Solar,1200.0,2029,No
+Shenvalee Solar,Antares Group Inc,VA,Solar,3.0,2029,No
+Ridgely Energy Farm,"Leeward Asset Management, LLC",TN,Battery,50.0,2029,No
+"Sacramento Valley Energy Center, LLC","Sacramento Valley Energy Center, LLC",CA,Battery,100.0,2029,Yes
+"Sacramento Valley Energy Center, LLC","Sacramento Valley Energy Center, LLC",CA,Solar,200.0,2029,Yes
+"Panther Branch Solar, LLC",Cypress Creek Renewables,NC,Battery,32.0,2029,No
+"Alfred Oaks Solar, LLC","Alfred Oaks Solar, LLC",NY,Solar,115.2,2029,No
+Buffalo Branch Wind and Solar LLC,Buffalo Branch Wind and Solar LLC,MO,Wind,247.0,2029,No
+Elevate Pier S,"Lighthouse Pier S, LLC",CA,Battery,70.0,2029,No
+Blue Hills Wind Project,"Greenalia Wind Power Blue Hills, LLC",TX,Wind,276.0,2029,No
+Wittig Solar Park,"Greenalia Solar Power Wittig, LLC",TX,Solar,96.0,2029,No
+Robinson Solar,Repsol Renewables NA,NV,Battery,300.0,2029,No
+Robinson Solar,Repsol Renewables NA,NV,Solar,300.0,2029,No
+Kingstree East 230 Solar Project,Kingstree East 230 LLC,SC,Solar,249.0,2029,No
+Leuven Solar LLC,Belgian Renewable Energy Group (BREG),TX,Solar,217.0,2029,No
+Stagecoach LRE,"Leeward Asset Management, LLC",CO,Solar,230.0,2029,No
+Morrow Lake BESS,"Leeward Asset Management, LLC",TX,Battery,200.0,2029,No
+SR Jasper,"SR Jasper, LLC",MS,Solar,150.0,2029,No
+Flag Run Solar,"MAHI bn, LLC",IN,Solar,200.0,2029,No
+Dyers Spring Solar,"DYSP, LLC",KY,Solar,200.0,2029,No
+Caverns Solar,"CVSO, LLC",FL,Solar,75.0,2029,No
+Dega Solar and Storage,"DEGA bn, LLC",AL,Solar,200.0,2029,No
+Dega Solar and Storage,"DEGA bn, LLC",AL,Battery,200.0,2029,No
+Stonewall BESS,"RIC Development, LLC",TX,Battery,135.0,2029,No
+Tupper Lake Wind,Tupper Lake,MI,Wind,200.0,2029,No
+Toronto Power Plant,Western Minnesota Mun Pwr Agny,SD,Natural gas,36.3,2029,No
+Toronto Power Plant,Western Minnesota Mun Pwr Agny,SD,Natural gas,36.3,2029,No
+Toronto Power Plant,Western Minnesota Mun Pwr Agny,SD,Natural gas,36.3,2029,No
+Toronto Power Plant,Western Minnesota Mun Pwr Agny,SD,Natural gas,36.3,2029,No
+Lion Solar,Lion Solar LLC,AR,Solar,200.0,2029,No
+Main Horn Solar,Main Horn Solar LLC,TX,Solar,100.0,2029,No
+Cazadores Solar,Cazadores Solar LLC,TX,Solar,300.0,2029,No
+Arkana Solar,Arkana Solar LLC,AR,Solar,100.0,2029,No
+Princeton Road Station,Nebraska Public Power District,NE,Natural gas,265.4,2029,No
+Princeton Road Station,Nebraska Public Power District,NE,Natural gas,265.4,2029,No
+Solstice Solar LLC,Clenera DevCo LLC,OK,Battery,200.0,2029,No
+Solstice Solar LLC,Clenera DevCo LLC,OK,Solar,200.0,2029,No
+Red Oak Ridge Energy Center LLC,Invenergy Services LLC,WI,Natural gas,242.0,2029,No
+Red Oak Ridge Energy Center LLC,Invenergy Services LLC,WI,Natural gas,242.0,2029,No
+Red Oak Ridge Energy Center LLC,Invenergy Services LLC,WI,Natural gas,242.0,2029,No
+Red Oak Ridge Energy Center LLC,Invenergy Services LLC,WI,Natural gas,242.0,2029,No
+Red Oak Ridge Energy Center LLC,Invenergy Services LLC,WI,Natural gas,242.0,2029,No
+Alira,Luminant Generation Company LLC,TX,Solar,222.8,2030,No
+Bellflower Solar (VA),Dominion Renewable Energy,VA,Solar,600.0,2030,No
+Pineside Solar,Dominion Renewable Energy,VA,Solar,74.9,2030,No
+McNew Generating Station,"Evergy Kansas Central, Inc",KS,Natural gas,765.0,2030,No
+Mullin Creek #1 Generating Station,Evergy Missouri West,MO,Natural gas,489.7,2030,No
+Hutcherson Solar,"Greenalia Solar Power Hutcherson, LLC",TX,Solar,123.3,2030,No
+Bristow Energy Center,"Associated Electric Coop, Inc",OK,Natural gas,419.0,2030,No
+"KCE NY 29, LLC",Key Capture Energy,NY,Battery,79.0,2030,No
+Bison Generation Station,Basin Electric Power Coop,ND,Natural gas,263.0,2030,No
+Bison Generation Station,Basin Electric Power Coop,ND,Natural gas,496.0,2030,No
+Richland Parish Power Station 1&2,Entergy Louisiana LLC,LA,Natural gas,469.3,2030,No
+Richland Parish Power Station 1&2,Entergy Louisiana LLC,LA,Natural gas,311.0,2030,No
+Richland Parish Power Station 1&2,Entergy Louisiana LLC,LA,Natural gas,469.3,2030,No
+Richland Parish Power Station 1&2,Entergy Louisiana LLC,LA,Natural gas,311.0,2030,No
+Lycan Solar Project,"EDF Renewables Development, Inc.",CA,Battery,400.0,2030,No
+Dunlay Solar,"RIC Development, LLC",TX,Solar,180.4,2030,No
+Bellefield 3 Solar and Battery Storage,"51LV 8me, LLC",CA,Solar,150.0,2030,No
+Bellefield 3 Solar and Battery Storage,"51LV 8me, LLC",CA,Battery,150.0,2030,No
+Keamuku,AES Clean Energy,HI,Battery,86.0,2030,No
+Keamuku,AES Clean Energy,HI,Solar,86.0,2030,No
+La Paz Solar Tower,"Enviromission, Inc",AZ,Solar,200.0,2030,No
+Lincoln Land Energy Center,Lincoln Land Energy Center LLC,IL,Natural gas,638.4,2030,No
+Lincoln Land Energy Center,Lincoln Land Energy Center LLC,IL,Natural gas,638.4,2030,No
+Cedar Hill ESS,"Cedar Hill ESS Assets, LLC",TX,Battery,10.0,2030,No
+Greenalia Solar Power Blackwelder Ranch,"Greenalia Solar Power Blackwelder Ranch, LLC",TX,Solar,199.7,2030,No
+Blackwelder Ranch Wind,"Greenalia Wind Power Blackwelder Ranch, LLC",TX,Wind,110.4,2030,No
+Stevens Mill Solar,Cypress Creek Renewables,NC,Solar,80.0,2030,No
+Waterford 6,Entergy Louisiana LLC,LA,Natural gas,478.0,2030,No
+Waterford 6,Entergy Louisiana LLC,LA,Natural gas,342.0,2030,No
+Lock Energy Center,Lock Energy Center LLC,CA,Battery,216.0,2030,No
+Lock Energy Center,Lock Energy Center LLC,CA,Solar,216.0,2030,No
+Zenith Solar,"Zenith Solar, LLC",VA,Solar,60.0,2030,No
+Lazy U ESS 1,Lazy U ESS 1 LLC,TX,Battery,250.0,2030,No
+Steel River Solar Phase 3,Cypress Creek Renewables,AR,Battery,250.0,2030,Yes
+Steel River Solar Phase 3,Cypress Creek Renewables,AR,Solar,500.0,2030,Yes
+Willow Rock Energy Storage Center,GEM A-CAES LLC,CA,Other,125.0,2030,No
+Willow Rock Energy Storage Center,GEM A-CAES LLC,CA,Other,125.0,2030,No
+Willow Rock Energy Storage Center,GEM A-CAES LLC,CA,Other,125.0,2030,No
+Willow Rock Energy Storage Center,GEM A-CAES LLC,CA,Other,125.0,2030,No
+Gale 1 Solar,33UI 8me LLC,UT,Solar,300.0,2030,No
+Gale 1 Solar,33UI 8me LLC,UT,Battery,150.0,2030,No
+Dashields Hydroelectric Project,Dashields Hydropower Corporations,PA,Hydro,1.1,2030,No
+Dashields Hydroelectric Project,Dashields Hydropower Corporations,PA,Hydro,1.1,2030,No
+Dashields Hydroelectric Project,Dashields Hydropower Corporations,PA,Hydro,1.1,2030,No
+Dashields Hydroelectric Project,Dashields Hydropower Corporations,PA,Hydro,1.1,2030,No
+Dashields Hydroelectric Project,Dashields Hydropower Corporations,PA,Hydro,1.1,2030,No
+Dashields Hydroelectric Project,Dashields Hydropower Corporations,PA,Hydro,1.1,2030,No
+Dashields Hydroelectric Project,Dashields Hydropower Corporations,PA,Hydro,1.1,2030,No
+Dashields Hydroelectric Project,Dashields Hydropower Corporations,PA,Hydro,1.1,2030,No
+Cumbia Energy Center,Mission Clean Energy Devco LLC,TX,Battery,200.0,2030,No
+Emsworth L&D Hydroelectric Project,Rye Development,PA,Hydro,6.8,2030,No
+Courthouse Solar,Dominion Energy Inc.,VA,Solar,167.0,2030,Yes
+Leitrim Solar Park,"Greenalia Solar Power Leitrim, LLC",TX,Solar,91.2,2030,No
+Westlake Power Station,Entergy Louisiana LLC,LA,Natural gas,341.7,2030,No
+Westlake Power Station,Entergy Louisiana LLC,LA,Natural gas,477.7,2030,No
+Richland Parish Power Station 3,Entergy Louisiana LLC,LA,Natural gas,469.3,2030,No
+Richland Parish Power Station 3,Entergy Louisiana LLC,LA,Natural gas,311.0,2030,No
+Richland Parish Power Station 4,Entergy Louisiana LLC,LA,Natural gas,469.3,2030,No
+Richland Parish Power Station 4,Entergy Louisiana LLC,LA,Natural gas,311.0,2030,No
+Hamakua Energy Plant,Hamakua Energy LP,HI,Battery,7.5,2030,No
+Allegheny L&D2 Hydroelectric Project,Rye Development,PA,Hydro,4.5,2030,No
+Emsworth L&D Hydroelectric Project,Rye Development,PA,Hydro,6.8,2030,No
+Emsworth BC Hydroelectric Project,Rye Development,PA,Hydro,6.0,2030,No
+Pioneer Field Wind Power,"Greenalia Wind Power Pioneer Field, LLC",TX,Wind,136.2,2030,No
+Energy Center,University of Redlands,CA,Natural gas,0.3,2030,No
+Energy Center,University of Redlands,CA,Natural gas,0.3,2030,No
+Energy Center,University of Redlands,CA,Natural gas,0.3,2030,No
+Allegheny L&D2 Hydroelectric Project,Rye Development,PA,Hydro,4.5,2030,No
+Emsworth L&D Hydroelectric Project,Rye Development,PA,Hydro,6.8,2030,No
+Emsworth BC Hydroelectric Project,Rye Development,PA,Hydro,6.0,2030,No
+Emsworth BC Hydroelectric Project,Rye Development,PA,Hydro,6.8,2030,No
+Foothills Solar (NY),Boralex US Operations LLC,NY,Solar,40.0,2030,No
+"CPV County Line Solar, LLC","CPV County Line Solar, LLC",VA,Solar,150.0,2030,No
+"KCE NY 30, LLC",Key Capture Energy,NY,Battery,50.0,2030,No
+Goshen Solar,"Goshen Solar, LLC",WY,Solar,163.0,2030,No
+Moonlight Flats Solar Power 1,"Moonlight Flats Solar Power, LLC",PA,Solar,250.0,2030,No
+Kemmerer Unit 1,US SFR Owner LLC,WY,Nuclear,500.0,2030,No
+Bridgewater 2,"Bridgewater Solar 2, LLC",NY,Solar,5.0,2030,No
+Bridgewater 1,"Bridgewater Solar, LLC",NY,Solar,5.0,2030,No
+Saddleback Generation Station,Copia Power,AZ,Natural gas,375.0,2030,No
+Saddleback Generation Station,Copia Power,AZ,Natural gas,375.0,2030,No
+Saddleback Generation Station,Copia Power,AZ,Natural gas,250.0,2030,No
+Saddleback Generation Station,Copia Power,AZ,Natural gas,250.0,2030,No
+Peach Wood Solar,Peach WoodSolar LLC,GA,Solar,261.0,2030,No
+Oakley BESS,Oakley BESS LLC,TX,Battery,200.0,2030,No
+Landshark Energy Generation Facility,Landshark Energy Generation Facility LLC,MS,Solar,160.0,2030,No
+Triune Solar,Triune Solar LLC,TX,Solar,100.0,2030,No
+Metro BESS,Metro BESS LLC,TX,Battery,200.0,2030,No
+Deep Space Solar,Deep Space Solar LLC,CO,Solar,300.0,2030,No
+Pease River Solar,Pease River Solar LLC,TX,Solar,300.0,2030,No
+Dresden Island Hydroelectric Project,"Northern Illinois Hydropower, LLC",IL,Hydro,1.0,2030,No
+Dresden Island Hydroelectric Project,"Northern Illinois Hydropower, LLC",IL,Hydro,1.0,2030,No
+Dresden Island Hydroelectric Project,"Northern Illinois Hydropower, LLC",IL,Hydro,1.0,2030,No
+Dresden Island Hydroelectric Project,"Northern Illinois Hydropower, LLC",IL,Hydro,1.0,2030,No
+Dresden Island Hydroelectric Project,"Northern Illinois Hydropower, LLC",IL,Hydro,1.0,2030,No
+Dresden Island Hydroelectric Project,"Northern Illinois Hydropower, LLC",IL,Hydro,1.0,2030,No
+Dresden Island Hydroelectric Project,"Northern Illinois Hydropower, LLC",IL,Hydro,1.0,2030,No
+Dresden Island Hydroelectric Project,"Northern Illinois Hydropower, LLC",IL,Hydro,1.0,2030,No
+Dresden Island Hydroelectric Project,"Northern Illinois Hydropower, LLC",IL,Hydro,1.0,2030,No
+Dresden Island Hydroelectric Project,"Northern Illinois Hydropower, LLC",IL,Hydro,1.0,2030,No
+Project Matador Gas Plant (PMG),Fermi America,TX,Natural gas,57.0,2030,No
+Project Matador Gas Plant (PMG),Fermi America,TX,Natural gas,57.0,2030,No
+Project Matador Gas Plant (PMG),Fermi America,TX,Natural gas,57.0,2030,No
+Project Matador Gas Plant (PMG),Fermi America,TX,Natural gas,57.0,2030,No
+Project Matador Gas Plant (PMG),Fermi America,TX,Natural gas,57.0,2030,No
+Project Matador Gas Plant (PMG),Fermi America,TX,Natural gas,57.0,2030,No
+Project Matador Gas Plant (PMG),Fermi America,TX,Natural gas,57.0,2030,No
+Project Matador Gas Plant (PMG),Fermi America,TX,Natural gas,57.0,2030,No
+Project Matador Gas Plant (PMG),Fermi America,TX,Natural gas,57.0,2030,No
+Project Matador Gas Plant (PMG),Fermi America,TX,Natural gas,57.0,2030,No
+Project Matador Gas Plant (PMG),Fermi America,TX,Natural gas,57.0,2030,No
+Project Matador Gas Plant (PMG),Fermi America,TX,Natural gas,57.0,2030,No
+Project Matador Gas Plant (PMG),Fermi America,TX,Natural gas,57.0,2030,No
+Project Matador Gas Plant (PMG),Fermi America,TX,Natural gas,57.0,2030,No
+Project Matador Gas Plant (PMG),Fermi America,TX,Natural gas,57.0,2030,No
+Project Matador Gas Plant (PMG),Fermi America,TX,Natural gas,57.0,2030,No
+Project Matador Gas Plant (PMG),Fermi America,TX,Natural gas,57.0,2030,No
+Project Matador Gas Plant (PMG),Fermi America,TX,Natural gas,57.0,2030,No
+Project Matador Gas Plant (PMG),Fermi America,TX,Natural gas,57.0,2030,No
+Project Matador Gas Plant (PMG),Fermi America,TX,Natural gas,57.0,2030,No
+Project Matador Gas Plant (PMG),Fermi America,TX,Natural gas,57.0,2030,No
+Project Matador Gas Plant (PMG),Fermi America,TX,Natural gas,57.0,2030,No
+Project Matador Gas Plant (PMG),Fermi America,TX,Natural gas,57.0,2030,No
+Project Matador Gas Plant (PMG),Fermi America,TX,Natural gas,57.0,2030,No
+Project Matador Gas Plant (PMG),Fermi America,TX,Natural gas,57.0,2030,No
+Project Matador Gas Plant (PMG),Fermi America,TX,Natural gas,57.0,2030,No
+Project Matador Gas Plant (PMG),Fermi America,TX,Natural gas,57.0,2030,No
+Project Matador Gas Plant (PMG),Fermi America,TX,Natural gas,57.0,2030,No
+Project Matador Gas Plant (PMG),Fermi America,TX,Natural gas,57.0,2030,No
+Project Matador Gas Plant (PMG),Fermi America,TX,Natural gas,57.0,2030,No
+Project Matador Gas Plant (PMG),Fermi America,TX,Natural gas,57.0,2030,No
+Project Matador Gas Plant (PMG),Fermi America,TX,Natural gas,57.0,2030,No
+Project Matador Gas Plant (PMG),Fermi America,TX,Natural gas,57.0,2030,No
+Project Matador Gas Plant (PMG),Fermi America,TX,Natural gas,57.0,2030,No
+Project Matador Gas Plant (PMG),Fermi America,TX,Natural gas,57.0,2030,No
+Project Matador Gas Plant (PMG),Fermi America,TX,Natural gas,57.0,2030,No
+Project Matador Gas Plant (PMG),Fermi America,TX,Natural gas,57.0,2030,No
+Project Matador Gas Plant (PMG),Fermi America,TX,Natural gas,57.0,2030,No
+Project Matador Gas Plant (PMG),Fermi America,TX,Natural gas,57.0,2030,No
+Project Matador Gas Plant (PMG),Fermi America,TX,Natural gas,57.0,2030,No
+Project Matador Gas Plant (PMG),Fermi America,TX,Natural gas,57.0,2030,No
+Project Matador Gas Plant (PMG),Fermi America,TX,Natural gas,57.0,2030,No
+Project Matador Gas Plant (PMG),Fermi America,TX,Natural gas,57.0,2030,No
+Project Matador Gas Plant (PMG),Fermi America,TX,Natural gas,57.0,2030,No
+Project Matador Gas Plant (PMG),Fermi America,TX,Natural gas,57.0,2030,No
+Project Matador Gas Plant (PMG),Fermi America,TX,Natural gas,57.0,2030,No
+Project Matador Gas Plant (PMG),Fermi America,TX,Natural gas,57.0,2030,No
+Project Matador Gas Plant (PMG),Fermi America,TX,Natural gas,57.0,2030,No
+Project Matador Gas Plant (PMG),Fermi America,TX,Natural gas,105.0,2030,No
+Project Matador Gas Plant (PMG),Fermi America,TX,Natural gas,105.0,2030,No
+Project Matador Gas Plant (PMG),Fermi America,TX,Natural gas,105.0,2030,No
+Project Matador Gas Plant (PMG),Fermi America,TX,Natural gas,105.0,2030,No
+Project Matador Gas Plant (PMG),Fermi America,TX,Natural gas,105.0,2030,No
+Project Matador Gas Plant (PMG),Fermi America,TX,Natural gas,105.0,2030,No
+Project Matador Gas Plant (PMG),Fermi America,TX,Natural gas,105.0,2030,No
+Project Matador Gas Plant (PMG),Fermi America,TX,Natural gas,105.0,2030,No
+Project Matador Gas Plant (PMG),Fermi America,TX,Natural gas,105.0,2030,No
+Project Matador Gas Plant (PMG),Fermi America,TX,Natural gas,105.0,2030,No
+Project Matador Gas Plant (PMG),Fermi America,TX,Natural gas,105.0,2030,No
+Project Matador Gas Plant (PMG),Fermi America,TX,Natural gas,105.0,2030,No
+Project Matador Gas Plant (PMG),Fermi America,TX,Natural gas,105.0,2030,No
+Project Matador Gas Plant (PMG),Fermi America,TX,Natural gas,105.0,2030,No
+Project Matador Gas Plant (PMG),Fermi America,TX,Natural gas,105.0,2030,No
+Project Matador Gas Plant (PMG),Fermi America,TX,Natural gas,105.0,2030,No
+Project Matador Gas Plant (PMG),Fermi America,TX,Natural gas,57.0,2030,No
+Project Matador Gas Plant (PMG),Fermi America,TX,Natural gas,57.0,2030,No
+Project Matador Gas Plant (PMG),Fermi America,TX,Natural gas,57.0,2030,No
+Project Matador Gas Plant (PMG),Fermi America,TX,Natural gas,57.0,2030,No
+Project Matador Gas Plant (PMG),Fermi America,TX,Natural gas,57.0,2030,No
+Project Matador Gas Plant (PMG),Fermi America,TX,Natural gas,57.0,2030,No
+Project Matador Gas Plant (PMG),Fermi America,TX,Natural gas,57.0,2030,No
+Project Matador Gas Plant (PMG),Fermi America,TX,Natural gas,57.0,2030,No
+Project Matador Gas Plant (PMG),Fermi America,TX,Natural gas,57.0,2030,No
+Project Matador Gas Plant (PMG),Fermi America,TX,Natural gas,57.0,2030,No
+Project Matador Gas Plant (PMG),Fermi America,TX,Natural gas,57.0,2030,No
+Project Matador Gas Plant (PMG),Fermi America,TX,Natural gas,57.0,2030,No
+Project Matador Gas Plant (PMG),Fermi America,TX,Natural gas,57.0,2030,No
+Project Matador Gas Plant (PMG),Fermi America,TX,Natural gas,57.0,2030,No
+Project Matador Gas Plant (PMG),Fermi America,TX,Natural gas,57.0,2030,No
+Project Matador Gas Plant (PMG),Fermi America,TX,Natural gas,57.0,2030,No
+Project Matador Gas Plant (PMG),Fermi America,TX,Natural gas,57.0,2030,No
+Project Matador Gas Plant (PMG),Fermi America,TX,Natural gas,57.0,2030,No
+Project Matador Gas Plant (PMG),Fermi America,TX,Natural gas,57.0,2030,No
+Project Matador Gas Plant (PMG),Fermi America,TX,Natural gas,57.0,2030,No
+Project Matador Gas Plant (PMG),Fermi America,TX,Natural gas,57.0,2030,No
+Project Matador Gas Plant (PMG),Fermi America,TX,Natural gas,57.0,2030,No
+Project Matador Gas Plant (PMG),Fermi America,TX,Natural gas,57.0,2030,No
+Project Matador Gas Plant (PMG),Fermi America,TX,Natural gas,57.0,2030,No
+Project Matador Gas Plant (PMG),Fermi America,TX,Natural gas,57.0,2030,No
+Project Matador Gas Plant (PMG),Fermi America,TX,Natural gas,57.0,2030,No
+Project Matador Gas Plant (PMG),Fermi America,TX,Natural gas,57.0,2030,No
+Project Matador Gas Plant (PMG),Fermi America,TX,Natural gas,57.0,2030,No
+Project Matador Gas Plant (PMG),Fermi America,TX,Natural gas,57.0,2030,No
+Project Matador Gas Plant (PMG),Fermi America,TX,Natural gas,57.0,2030,No
+Project Matador Gas Plant (PMG),Fermi America,TX,Natural gas,57.0,2030,No
+Project Matador Gas Plant (PMG),Fermi America,TX,Natural gas,57.0,2030,No
+Project Matador Gas Plant (PMG),Fermi America,TX,Natural gas,57.0,2030,No
+Project Matador Gas Plant (PMG),Fermi America,TX,Natural gas,57.0,2030,No
+Project Matador Gas Plant (PMG),Fermi America,TX,Natural gas,57.0,2030,No
+Project Matador Gas Plant (PMG),Fermi America,TX,Natural gas,57.0,2030,No
+Project Matador Gas Plant (PMG),Fermi America,TX,Natural gas,57.0,2030,No
+Project Matador Gas Plant (PMG),Fermi America,TX,Natural gas,57.0,2030,No
+Project Matador Gas Plant (PMG),Fermi America,TX,Natural gas,57.0,2030,No
+Project Matador Gas Plant (PMG),Fermi America,TX,Natural gas,57.0,2030,No
+Project Matador Gas Plant (PMG),Fermi America,TX,Natural gas,57.0,2030,No
+Project Matador Gas Plant (PMG),Fermi America,TX,Natural gas,57.0,2030,No
+Project Matador Gas Plant (PMG),Fermi America,TX,Natural gas,57.0,2030,No
+Project Matador Gas Plant (PMG),Fermi America,TX,Natural gas,57.0,2030,No
+Project Matador Gas Plant (PMG),Fermi America,TX,Natural gas,57.0,2030,No
+Project Matador Gas Plant (PMG),Fermi America,TX,Natural gas,57.0,2030,No
+Project Matador Gas Plant (PMG),Fermi America,TX,Natural gas,57.0,2030,No
+Project Matador Gas Plant (PMG),Fermi America,TX,Natural gas,57.0,2030,No
+Project Matador Gas Plant (PMG),Fermi America,TX,Natural gas,105.0,2030,No
+Project Matador Gas Plant (PMG),Fermi America,TX,Natural gas,105.0,2030,No
+Project Matador Gas Plant (PMG),Fermi America,TX,Natural gas,105.0,2030,No
+Project Matador Gas Plant (PMG),Fermi America,TX,Natural gas,105.0,2030,No
+Project Matador Gas Plant (PMG),Fermi America,TX,Natural gas,105.0,2030,No
+Project Matador Gas Plant (PMG),Fermi America,TX,Natural gas,105.0,2030,No
+Project Matador Gas Plant (PMG),Fermi America,TX,Natural gas,105.0,2030,No
+Project Matador Gas Plant (PMG),Fermi America,TX,Natural gas,105.0,2030,No
+Project Matador Gas Plant (PMG),Fermi America,TX,Natural gas,105.0,2030,No
+Project Matador Gas Plant (PMG),Fermi America,TX,Natural gas,105.0,2030,No
+Project Matador Gas Plant (PMG),Fermi America,TX,Natural gas,105.0,2030,No
+Project Matador Gas Plant (PMG),Fermi America,TX,Natural gas,105.0,2030,No
+Project Matador Gas Plant (PMG),Fermi America,TX,Natural gas,105.0,2030,No
+Project Matador Gas Plant (PMG),Fermi America,TX,Natural gas,105.0,2030,No
+Project Matador Gas Plant (PMG),Fermi America,TX,Natural gas,105.0,2030,No
+Project Matador Gas Plant (PMG),Fermi America,TX,Natural gas,105.0,2030,No
+Morel Energy Storage,Morel Energy Storage LLC,CO,Battery,200.0,2030,No
+Sierra Luna Energy Storage,Sierra Luna Energy Storage LLC,AZ,Battery,150.0,2030,No
+Allegheny Lock and Dam 4,"Allegheny Hydro Group Lock and Dam 4, Inc",PA,Hydro,0.8,2031,No
+Allegheny Lock and Dam 4,"Allegheny Hydro Group Lock and Dam 4, Inc",PA,Hydro,0.8,2031,No
+Allegheny Lock and Dam 4,"Allegheny Hydro Group Lock and Dam 4, Inc",PA,Hydro,0.8,2031,No
+Allegheny Lock and Dam 4,"Allegheny Hydro Group Lock and Dam 4, Inc",PA,Hydro,0.8,2031,No
+Allegheny Lock and Dam 4,"Allegheny Hydro Group Lock and Dam 4, Inc",PA,Hydro,0.8,2031,No
+Allegheny Lock and Dam 4,"Allegheny Hydro Group Lock and Dam 4, Inc",PA,Hydro,0.8,2031,No
+Allegheny Lock and Dam 4,"Allegheny Hydro Group Lock and Dam 4, Inc",PA,Hydro,0.8,2031,No
+Allegheny Lock and Dam 4,"Allegheny Hydro Group Lock and Dam 4, Inc",PA,Hydro,0.8,2031,No
+Big Sandy,Kentucky Power Co,KY,Natural gas,239.0,2031,No
+Big Sandy,Kentucky Power Co,KY,Natural gas,239.0,2031,No
+Big Sandy,Kentucky Power Co,KY,Natural gas,314.0,2031,No
+Gladys Solar LLC,Gladys Solar LLC,VA,Solar,60.4,2031,No
+"KCE CT 1, LLC",Key Capture Energy,CT,Battery,45.0,2031,No
+"KCE NY 31, LLC",Key Capture Energy,NY,Battery,50.0,2031,No
+Hop Hill Solar Generation and BESS,"HOHI bn, LLC",WA,Wind,200.0,2031,No
+Hop Hill Solar Generation and BESS,"HOHI bn, LLC",WA,Solar,500.0,2031,No
+Hop Hill Solar Generation and BESS,"HOHI bn, LLC",WA,Battery,500.0,2031,No
+Zeus BESS,Zeus BESS LLC,CA,Battery,213.6,2031,No
+Haymaker Hybrid,Haymaker Energy Project LLC,MT,Wind,630.0,2031,No
+CW Bill Young Hydropower Project,"C.W. Bill Young Hydropower Group, Inc",PA,Hydro,1.2,2031,No
+CW Bill Young Hydropower Project,"C.W. Bill Young Hydropower Group, Inc",PA,Hydro,1.2,2031,No
+CW Bill Young Hydropower Project,"C.W. Bill Young Hydropower Group, Inc",PA,Hydro,1.2,2031,No
+CW Bill Young Hydropower Project,"C.W. Bill Young Hydropower Group, Inc",PA,Hydro,1.2,2031,No
+CW Bill Young Hydropower Project,"C.W. Bill Young Hydropower Group, Inc",PA,Hydro,1.2,2031,No
+CW Bill Young Hydropower Project,"C.W. Bill Young Hydropower Group, Inc",PA,Hydro,1.2,2031,No
+CW Bill Young Hydropower Project,"C.W. Bill Young Hydropower Group, Inc",PA,Hydro,1.2,2031,No
+Pointe Coupee Power Station,Entergy Louisiana LLC,LA,Natural gas,469.3,2031,No
+Pointe Coupee Power Station,Entergy Louisiana LLC,LA,Natural gas,311.0,2031,No
+Colonel Charles D. Maynard Project,Maynard Hydroelectric LLC,AR,Hydro,8.6,2031,No
+Colonel Charles D. Maynard Project,Maynard Hydroelectric LLC,AR,Hydro,8.6,2031,No
+Colonel Charles D. Maynard Project,Maynard Hydroelectric LLC,AR,Hydro,8.6,2031,No
+Pointe Coupee Power Station,Entergy Louisiana LLC,LA,Natural gas,469.3,2031,No
+Pointe Coupee Power Station,Entergy Louisiana LLC,LA,Natural gas,311.0,2031,No
+Chokecherry and Sierra Madre Wind,Power Company of Wyoming LLC,WY,Wind,844.2,2031,Yes
+Chokecherry and Sierra Madre Wind,Power Company of Wyoming LLC,WY,Wind,849.6,2031,Yes
+Starr Solar Ranch,"Lightsource Renewable Energy Asset Management, LLC",TX,Battery,180.0,2031,No
+Second Division Solar,"Lightsource Renewable Energy Asset Management, LLC",TX,Battery,30.0,2031,No
+Cedar Island Solar LLC,Cedar Island Solar LLC,OR,Solar,800.0,2031,No
+Rush ESS,Rush ESS LLC,TX,Battery,200.0,2031,No
+Project Matador Nuclear,Fermi Nuclear,TX,Nuclear,1117.0,2031,No
+Project Matador Nuclear,Fermi Nuclear,TX,Nuclear,1117.0,2031,No
+Pointe Coupee Power Station,Entergy Louisiana LLC,LA,Natural gas,469.3,2031,No
+Pointe Coupee Power Station,Entergy Louisiana LLC,LA,Natural gas,311.0,2031,No
+Chokecherry and Sierra Madre Wind,Power Company of Wyoming LLC,WY,Wind,1303.2,2032,Yes
+Project Matador Nuclear,Fermi Nuclear,TX,Nuclear,1117.0,2032,No
+Project Matador Nuclear,Fermi Nuclear,TX,Nuclear,1117.0,2032,No
+Chokecherry and Sierra Madre Wind,Power Company of Wyoming LLC,WY,Wind,553.5,2033,Yes
+MEC North,MEC North,MI,Natural gas,500.0,2034,No
+MEC South,MEC South,MI,Natural gas,500.0,2034,No
+Cumberland (TN),Tennessee Valley Authority,TN,Natural gas,454.8,2034,Yes
+Cumberland (TN),Tennessee Valley Authority,TN,Natural gas,323.0,2034,Yes
+TBE-Montgomery LLC,TBE Montgomery LLC,NY,Other,12.0,2039,Yes
+TBE-Montgomery LLC,TBE Montgomery LLC,NY,Other,9.0,2039,Yes

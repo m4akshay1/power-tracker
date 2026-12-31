@@ -1,0 +1,509 @@
+plant,owner,state,fuel,mw,year
+Copper,El Paso Electric Co,TX,Natural gas,86.9,2030
+Lake Catherine,Entergy Arkansas LLC,AR,Natural gas,552.5,2027
+AES Alamitos LLC,AES Alamitos LLC,CA,Natural gas,310.0,2026
+AES Alamitos LLC,AES Alamitos LLC,CA,Natural gas,310.0,2026
+AES Alamitos LLC,AES Alamitos LLC,CA,Natural gas,495.0,2026
+AES Huntington Beach LLC,AES Huntington Beach LLC,CA,Natural gas,218.0,2026
+Ormond Beach,"Ormond Beach Power, LLC",CA,Natural gas,806.0,2027
+Ormond Beach,"Ormond Beach Power, LLC",CA,Natural gas,806.0,2027
+El Centro Hybrid,Imperial Irrigation District,CA,Natural gas,81.6,2029
+Scattergood,Los Angeles Department of Water & Power,CA,Natural gas,163.2,2029
+Scattergood,Los Angeles Department of Water & Power,CA,Natural gas,163.2,2029
+Alamosa,Public Service Co of Colorado,CO,Natural gas,26.6,2030
+Alamosa,Public Service Co of Colorado,CO,Natural gas,26.6,2030
+Cherokee,Public Service Co of Colorado,CO,Natural gas,380.8,2028
+Comanche (CO),Public Service Co of Colorado,CO,Coal,396.0,2027
+Comanche (CO),Public Service Co of Colorado,CO,Coal,856.8,2030
+Fruita,Public Service Co of Colorado,CO,Natural gas,26.6,2028
+Salida,Public Service Co of Colorado,CO,Hydro,0.6,2027
+Valmont,Public Service Co of Colorado,CO,Natural gas,59.3,2028
+Hayden,Public Service Co of Colorado,CO,Coal,190.0,2028
+Hayden,Public Service Co of Colorado,CO,Coal,275.4,2027
+Brandon Shores,Brandon Shores LLC,MD,Coal,685.1,2029
+Brandon Shores,Brandon Shores LLC,MD,Coal,685.1,2029
+Crystal River,"Duke Energy Florida, LLC",FL,Coal,739.2,2034
+Crystal River,"Duke Energy Florida, LLC",FL,Coal,739.2,2034
+P L Bartow,"Duke Energy Florida, LLC",FL,Other,55.4,2034
+P L Bartow,"Duke Energy Florida, LLC",FL,Natural gas,55.4,2034
+P L Bartow,"Duke Energy Florida, LLC",FL,Other,55.4,2034
+P L Bartow,"Duke Energy Florida, LLC",FL,Natural gas,55.4,2034
+Big Bend,Tampa Electric Co,FL,Natural gas,486.0,2040
+Deerhaven Generating Station,Gainesville Regional Utilities,FL,Natural gas,75.0,2032
+Deerhaven Generating Station,Gainesville Regional Utilities,FL,Natural gas,250.7,2036
+Deerhaven Generating Station,Gainesville Regional Utilities,FL,Natural gas,24.6,2031
+Deerhaven Generating Station,Gainesville Regional Utilities,FL,Natural gas,24.6,2031
+Kincaid Generation LLC,Dynegy Kincaid Generation,IL,Coal,659.5,2027
+Kincaid Generation LLC,Dynegy Kincaid Generation,IL,Coal,659.5,2027
+Baldwin Energy Complex,Dynegy Midwest Generation Inc,IL,Coal,625.1,2027
+Baldwin Energy Complex,Dynegy Midwest Generation Inc,IL,Coal,634.5,2027
+Elkhart,Indiana Michigan Power Co,IN,Hydro,1.4,2031
+Elkhart,Indiana Michigan Power Co,IN,Hydro,1.0,2031
+Elkhart,Indiana Michigan Power Co,IN,Hydro,1.0,2031
+Michigan City,Northern Indiana Pub Serv Co,IN,Coal,540.0,2028
+F B Culley,Southern Indiana Gas & Elec Co,IN,Coal,103.7,2026
+Burlington (IA),Interstate Power and Light Co,IA,Natural gas,19.7,2030
+Burlington (IA),Interstate Power and Light Co,IA,Natural gas,19.7,2030
+Burlington (IA),Interstate Power and Light Co,IA,Natural gas,19.7,2030
+Burlington (IA),Interstate Power and Light Co,IA,Natural gas,19.7,2030
+La Cygne,Evergy Metro,KS,Coal,873.0,2032
+La Cygne,Evergy Metro,KS,Coal,725.9,2039
+Lawrence Energy Center,"Evergy Kansas Central, Inc",KS,Coal,114.0,2032
+Lawrence Energy Center,"Evergy Kansas Central, Inc",KS,Coal,403.0,2032
+Shawnee,Tennessee Valley Authority,KY,Coal,175.0,2033
+Shawnee,Tennessee Valley Authority,KY,Coal,175.0,2033
+Shawnee,Tennessee Valley Authority,KY,Coal,175.0,2033
+Shawnee,Tennessee Valley Authority,KY,Coal,175.0,2033
+Shawnee,Tennessee Valley Authority,KY,Coal,175.0,2033
+Shawnee,Tennessee Valley Authority,KY,Coal,175.0,2033
+Shawnee,Tennessee Valley Authority,KY,Coal,175.0,2033
+Shawnee,Tennessee Valley Authority,KY,Coal,175.0,2033
+Little Gypsy,Entergy Louisiana LLC,LA,Natural gas,420.7,2029
+Little Gypsy,Entergy Louisiana LLC,LA,Natural gas,582.2,2029
+Nine Mile Point,Entergy Louisiana LLC,LA,Natural gas,895.1,2033
+Nine Mile Point,Entergy Louisiana LLC,LA,Natural gas,895.1,2031
+Arsenal Hill,Southwestern Electric Power Co,LA,Natural gas,125.0,2029
+Herbert A Wagner,H.A. Wagner LLC,MD,Other,359.0,2029
+Herbert A Wagner,H.A. Wagner LLC,MD,Other,414.7,2029
+J H Campbell,Consumers Energy Co - (MI),MI,Coal,265.2,2027
+J H Campbell,Consumers Energy Co - (MI),MI,Coal,378.8,2027
+J H Campbell,Consumers Energy Co - (MI),MI,Coal,916.8,2027
+Monroe (MI),DTE Electric Company,MI,Coal,817.2,2032
+Monroe (MI),DTE Electric Company,MI,Coal,822.6,2032
+Monroe (MI),DTE Electric Company,MI,Coal,822.6,2028
+Monroe (MI),DTE Electric Company,MI,Coal,817.2,2028
+Saxon Falls,Northern States Power Co - Minnesota,WI,Hydro,0.8,2064
+Saxon Falls,Northern States Power Co - Minnesota,WI,Hydro,0.8,2064
+Superior Falls,Northern States Power Co - Minnesota,MI,Hydro,0.7,2064
+Superior Falls,Northern States Power Co - Minnesota,MI,Hydro,0.7,2064
+Mottville,Indiana Michigan Power Co,MI,Hydro,0.4,2033
+Mottville,Indiana Michigan Power Co,MI,Hydro,0.4,2033
+Mottville,Indiana Michigan Power Co,MI,Hydro,0.4,2033
+Mottville,Indiana Michigan Power Co,MI,Hydro,0.4,2033
+Zeeland,City of Zeeland - (MI),MI,Natural gas,1.4,2040
+Zeeland,City of Zeeland - (MI),MI,Natural gas,5.6,2045
+Zeeland,City of Zeeland - (MI),MI,Natural gas,6.0,2045
+Zeeland,City of Zeeland - (MI),MI,Natural gas,1.1,2040
+Zeeland,City of Zeeland - (MI),MI,Natural gas,2.0,2032
+Zeeland,City of Zeeland - (MI),MI,Natural gas,1.7,2032
+Zeeland,City of Zeeland - (MI),MI,Natural gas,4.5,2045
+Black Dog,Northern States Power Co - Minnesota,MN,Natural gas,136.9,2031
+Black Dog,Northern States Power Co - Minnesota,MN,Natural gas,187.9,2031
+Black Dog,Northern States Power Co - Minnesota,MN,Natural gas,238.0,2058
+Hennepin Island,Northern States Power Co - Minnesota,MN,Hydro,2.8,2034
+Hennepin Island,Northern States Power Co - Minnesota,MN,Hydro,2.8,2034
+Hennepin Island,Northern States Power Co - Minnesota,MN,Hydro,2.8,2034
+Hennepin Island,Northern States Power Co - Minnesota,MN,Hydro,2.8,2034
+Hennepin Island,Northern States Power Co - Minnesota,MN,Hydro,2.5,2034
+Inver Hills,Northern States Power Co - Minnesota,MN,Natural gas,46.8,2030
+Inver Hills,Northern States Power Co - Minnesota,MN,Natural gas,46.8,2030
+Inver Hills,Northern States Power Co - Minnesota,MN,Natural gas,46.8,2030
+Inver Hills,Northern States Power Co - Minnesota,MN,Natural gas,46.8,2030
+Inver Hills,Northern States Power Co - Minnesota,MN,Natural gas,46.8,2030
+Inver Hills,Northern States Power Co - Minnesota,MN,Natural gas,46.8,2030
+Inver Hills,Northern States Power Co - Minnesota,MN,Other,1.8,2029
+Inver Hills,Northern States Power Co - Minnesota,MN,Other,1.8,2029
+Allen S King,Northern States Power Co - Minnesota,MN,Coal,598.4,2028
+Monticello Nuclear Facility,Northern States Power Co - Minnesota,MN,Nuclear,685.0,2050
+Prairie Island,Northern States Power Co - Minnesota,MN,Nuclear,593.1,2050
+Prairie Island,Northern States Power Co - Minnesota,MN,Nuclear,593.1,2050
+Red Wing,Northern States Power Co - Minnesota,MN,Other,11.5,2037
+Red Wing,Northern States Power Co - Minnesota,MN,Other,11.5,2037
+Wilmarth,Northern States Power Co - Minnesota,MN,Other,12.5,2037
+Wilmarth,Northern States Power Co - Minnesota,MN,Other,12.5,2037
+Lake Road (MO),Evergy Missouri West,MO,Natural gas,90.0,2030
+Sioux,Union Electric Co - (MO),MO,Coal,549.7,2028
+Sioux,Union Electric Co - (MO),MO,Coal,549.7,2028
+Macon,City of Macon - (MO),MO,Other,1.0,2026
+Hauser,NorthWestern Energy (MT Hydro),MT,Hydro,2.8,2028
+North Omaha,Omaha Public Power District,NE,Natural gas,73.5,2028
+North Omaha,Omaha Public Power District,NE,Natural gas,108.8,2028
+North Omaha,Omaha Public Power District,NE,Natural gas,108.8,2028
+Fort Churchill,Sierra Pacific Power Co,NV,Natural gas,115.0,2028
+Fort Churchill,Sierra Pacific Power Co,NV,Natural gas,115.0,2028
+Merrimack,Granite Shore Power,NH,Coal,113.6,2027
+Four Corners,Arizona Public Service Co,NM,Coal,818.1,2031
+Four Corners,Arizona Public Service Co,NM,Coal,818.1,2031
+Rio Grande,El Paso Electric Co,NM,Natural gas,50.0,2027
+Rio Grande,El Paso Electric Co,NM,Natural gas,166.5,2033
+Maddox,Southwestern Public Service Co,NM,Natural gas,113.6,2028
+Maddox,Southwestern Public Service Co,NM,Natural gas,86.9,2034
+Maddox,Southwestern Public Service Co,NM,Natural gas,11.5,2034
+Cunningham,Southwestern Public Service Co,NM,Natural gas,190.4,2027
+Cunningham,Southwestern Public Service Co,NM,Natural gas,126.9,2040
+Cunningham,Southwestern Public Service Co,NM,Natural gas,126.9,2040
+Coxsackie,Central Hudson Gas & Elec Corp,NY,Natural gas,21.3,2027
+Marshall (NC),"Duke Energy Carolinas, LLC",NC,Natural gas,348.5,2028
+Marshall (NC),"Duke Energy Carolinas, LLC",NC,Coal,348.5,2028
+Marshall (NC),"Duke Energy Carolinas, LLC",NC,Natural gas,711.0,2033
+Marshall (NC),"Duke Energy Carolinas, LLC",NC,Coal,711.0,2033
+Cardinal,Cardinal Operating Company,OH,Coal,650.0,2028
+Painesville,City of Painesville - (OH),OH,Coal,7.5,2026
+Weleetka,Public Service Co of Oklahoma,OK,Natural gas,53.0,2030
+Weleetka,Public Service Co of Oklahoma,OK,Natural gas,53.0,2030
+Carmen Smith,Eugene Water & Electric Board,OR,Hydro,9.9,2030
+Brunner Island,Brunner Island LLC,PA,Natural gas,363.3,2035
+Brunner Island,Brunner Island LLC,PA,Natural gas,405.0,2035
+Brunner Island,Brunner Island LLC,PA,Natural gas,847.8,2035
+TalenEnergy Martins Creek,TalenEnergy Martins Creek LLC,PA,Natural gas,850.5,2035
+TalenEnergy Martins Creek,TalenEnergy Martins Creek LLC,PA,Natural gas,850.5,2035
+Eddystone Generating Station,"Constellation Power, Inc",PA,Natural gas,391.0,2027
+Eddystone Generating Station,"Constellation Power, Inc",PA,Natural gas,391.0,2027
+Hilton Head,South Carolina Public Service Authority,SC,Other,26.6,2033
+Hilton Head,South Carolina Public Service Authority,SC,Other,26.6,2033
+Hilton Head,South Carolina Public Service Authority,SC,Other,64.7,2033
+Myrtle Beach,South Carolina Public Service Authority,SC,Other,11.5,2033
+Myrtle Beach,South Carolina Public Service Authority,SC,Other,11.5,2033
+Myrtle Beach,South Carolina Public Service Authority,SC,Other,26.6,2033
+Myrtle Beach,South Carolina Public Service Authority,SC,Other,26.6,2033
+Myrtle Beach,South Carolina Public Service Authority,SC,Other,35.3,2033
+Ben French,"Black Hills Power, Inc.",SD,Other,2.0,2027
+Ben French,"Black Hills Power, Inc.",SD,Other,2.0,2027
+Ben French,"Black Hills Power, Inc.",SD,Other,2.0,2027
+Ben French,"Black Hills Power, Inc.",SD,Other,2.0,2027
+Ben French,"Black Hills Power, Inc.",SD,Natural gas,25.0,2027
+Ben French,"Black Hills Power, Inc.",SD,Natural gas,25.0,2027
+Ben French,"Black Hills Power, Inc.",SD,Natural gas,25.0,2027
+Ben French,"Black Hills Power, Inc.",SD,Natural gas,25.0,2027
+Cumberland (TN),Tennessee Valley Authority,TN,Coal,1300.0,2028
+Cumberland (TN),Tennessee Valley Authority,TN,Coal,1300.0,2034
+Gallatin (TN),Tennessee Valley Authority,TN,Coal,300.0,2031
+Gallatin (TN),Tennessee Valley Authority,TN,Coal,300.0,2031
+Gallatin (TN),Tennessee Valley Authority,TN,Coal,327.6,2031
+Gallatin (TN),Tennessee Valley Authority,TN,Coal,327.6,2031
+Gallatin (TN),Tennessee Valley Authority,TN,Natural gas,81.3,2031
+Gallatin (TN),Tennessee Valley Authority,TN,Natural gas,81.3,2031
+Gallatin (TN),Tennessee Valley Authority,TN,Natural gas,81.3,2031
+Gallatin (TN),Tennessee Valley Authority,TN,Natural gas,81.3,2031
+Gallatin (TN),Tennessee Valley Authority,TN,Natural gas,84.5,2031
+Gallatin (TN),Tennessee Valley Authority,TN,Natural gas,84.5,2031
+Gallatin (TN),Tennessee Valley Authority,TN,Natural gas,84.5,2031
+Gallatin (TN),Tennessee Valley Authority,TN,Natural gas,84.5,2031
+Johnsonville,Tennessee Valley Authority,TN,Natural gas,68.0,2028
+Johnsonville,Tennessee Valley Authority,TN,Natural gas,68.0,2028
+Johnsonville,Tennessee Valley Authority,TN,Natural gas,68.0,2028
+Johnsonville,Tennessee Valley Authority,TN,Natural gas,68.0,2028
+Johnsonville,Tennessee Valley Authority,TN,Natural gas,68.0,2028
+Johnsonville,Tennessee Valley Authority,TN,Natural gas,68.0,2028
+Johnsonville,Tennessee Valley Authority,TN,Natural gas,68.0,2028
+Johnsonville,Tennessee Valley Authority,TN,Natural gas,68.0,2028
+Johnsonville,Tennessee Valley Authority,TN,Natural gas,68.0,2028
+Johnsonville,Tennessee Valley Authority,TN,Natural gas,68.0,2028
+Kingston,Tennessee Valley Authority,TN,Coal,175.0,2027
+Kingston,Tennessee Valley Authority,TN,Coal,175.0,2027
+Kingston,Tennessee Valley Authority,TN,Coal,175.0,2027
+Kingston,Tennessee Valley Authority,TN,Coal,175.0,2027
+Kingston,Tennessee Valley Authority,TN,Coal,200.0,2027
+Kingston,Tennessee Valley Authority,TN,Coal,200.0,2027
+Kingston,Tennessee Valley Authority,TN,Coal,200.0,2034
+Kingston,Tennessee Valley Authority,TN,Coal,200.0,2034
+Kingston,Tennessee Valley Authority,TN,Coal,200.0,2034
+Newman,El Paso Electric Co,TX,Natural gas,81.6,2027
+Newman,El Paso Electric Co,TX,Natural gas,81.6,2028
+Newman,El Paso Electric Co,TX,Natural gas,121.8,2031
+Newman,El Paso Electric Co,TX,Natural gas,120.0,2031
+Newman,El Paso Electric Co,TX,Natural gas,85.0,2031
+Newman,El Paso Electric Co,TX,Natural gas,85.0,2031
+Lewis Creek,Entergy Texas Inc.,TX,Natural gas,271.4,2034
+Lewis Creek,Entergy Texas Inc.,TX,Natural gas,271.4,2034
+Jones,Southwestern Public Service Co,TX,Natural gas,247.5,2031
+Jones,Southwestern Public Service Co,TX,Natural gas,247.5,2034
+Jones,Southwestern Public Service Co,TX,Natural gas,182.7,2056
+Jones,Southwestern Public Service Co,TX,Natural gas,182.7,2058
+Nichols,Southwestern Public Service Co,TX,Natural gas,113.6,2028
+Nichols,Southwestern Public Service Co,TX,Natural gas,113.6,2027
+Nichols,Southwestern Public Service Co,TX,Natural gas,247.5,2030
+Plant X,Southwestern Public Service Co,TX,Natural gas,190.4,2027
+O W Sommers,City of San Antonio - (TX),TX,Natural gas,446.0,2027
+O W Sommers,City of San Antonio - (TX),TX,Natural gas,446.0,2029
+Clinch River,Appalachian Power Co,VA,Natural gas,237.5,2030
+Clinch River,Appalachian Power Co,VA,Natural gas,237.5,2030
+Bay Front,Northern States Power Co - Minnesota,WI,Other,20.0,2034
+Bay Front,Northern States Power Co - Minnesota,WI,Other,27.2,2034
+Ladysmith Dam,Northern States Power Co - Minnesota,WI,Hydro,0.9,2035
+Ladysmith Dam,Northern States Power Co - Minnesota,WI,Hydro,0.9,2035
+Ladysmith Dam,Northern States Power Co - Minnesota,WI,Hydro,1.6,2035
+Chippewa Falls,Northern States Power Co - Minnesota,WI,Hydro,3.6,2033
+Chippewa Falls,Northern States Power Co - Minnesota,WI,Hydro,3.6,2033
+Chippewa Falls,Northern States Power Co - Minnesota,WI,Hydro,3.6,2033
+Chippewa Falls,Northern States Power Co - Minnesota,WI,Hydro,3.6,2033
+Chippewa Falls,Northern States Power Co - Minnesota,WI,Hydro,3.6,2033
+Chippewa Falls,Northern States Power Co - Minnesota,WI,Hydro,3.6,2033
+Dells,Northern States Power Co - Minnesota,WI,Hydro,2.9,2033
+Dells,Northern States Power Co - Minnesota,WI,Hydro,2.6,2033
+Dells,Northern States Power Co - Minnesota,WI,Hydro,2.6,2033
+Dells,Northern States Power Co - Minnesota,WI,Hydro,2.6,2033
+Dells,Northern States Power Co - Minnesota,WI,Hydro,1.6,2033
+French Island,Northern States Power Co - Minnesota,WI,Other,15.2,2030
+French Island,Northern States Power Co - Minnesota,WI,Other,15.2,2030
+French Island,Northern States Power Co - Minnesota,WI,Other,78.8,2030
+French Island,Northern States Power Co - Minnesota,WI,Other,78.8,2030
+Holcombe,Northern States Power Co - Minnesota,WI,Hydro,11.3,2033
+Holcombe,Northern States Power Co - Minnesota,WI,Hydro,11.3,2033
+Holcombe,Northern States Power Co - Minnesota,WI,Hydro,11.3,2033
+Jim Falls,Northern States Power Co - Minnesota,WI,Hydro,29.6,2033
+Jim Falls,Northern States Power Co - Minnesota,WI,Hydro,29.6,2033
+Jim Falls,Northern States Power Co - Minnesota,WI,Hydro,0.6,2033
+Menomonie,Northern States Power Co - Minnesota,WI,Hydro,2.7,2035
+Menomonie,Northern States Power Co - Minnesota,WI,Hydro,2.7,2035
+St Croix Falls,Northern States Power Co - Minnesota,WI,Hydro,2.5,2047
+St Croix Falls,Northern States Power Co - Minnesota,WI,Hydro,2.5,2047
+St Croix Falls,Northern States Power Co - Minnesota,WI,Hydro,2.5,2047
+St Croix Falls,Northern States Power Co - Minnesota,WI,Hydro,2.5,2047
+St Croix Falls,Northern States Power Co - Minnesota,WI,Hydro,3.4,2047
+St Croix Falls,Northern States Power Co - Minnesota,WI,Hydro,3.4,2047
+St Croix Falls,Northern States Power Co - Minnesota,WI,Hydro,3.2,2047
+St Croix Falls,Northern States Power Co - Minnesota,WI,Hydro,3.2,2047
+Trego,Northern States Power Co - Minnesota,WI,Hydro,0.7,2065
+Trego,Northern States Power Co - Minnesota,WI,Hydro,0.5,2065
+South Oak Creek,Wisconsin Electric Power Co,WI,Coal,317.6,2027
+South Oak Creek,Wisconsin Electric Power Co,WI,Coal,324.0,2027
+Dave Johnston,PacifiCorp,WY,Coal,229.5,2027
+Cumberland (NJ),Calpine New Jersey Generation LLC,NJ,Natural gas,99.4,2027
+Newton,Illinois Power Generating Co,IL,Coal,617.4,2027
+Craig (CO),"Tri-State G & T Assn, Inc",CO,Coal,446.4,2026
+Craig (CO),"Tri-State G & T Assn, Inc",CO,Coal,446.4,2028
+Craig (CO),"Tri-State G & T Assn, Inc",CO,Coal,534.8,2029
+Belle River,DTE Electric Company,MI,Coal,697.5,2028
+Belle River,DTE Electric Company,MI,Coal,697.5,2028
+DeBary,"Duke Energy Florida, LLC",FL,Other,66.8,2034
+DeBary,"Duke Energy Florida, LLC",FL,Other,66.8,2034
+DeBary,"Duke Energy Florida, LLC",FL,Other,66.8,2034
+DeBary,"Duke Energy Florida, LLC",FL,Other,66.8,2034
+DeBary,"Duke Energy Florida, LLC",FL,Other,66.8,2034
+Kahului,Maui Electric Co Ltd,HI,Other,5.0,2028
+Kahului,Maui Electric Co Ltd,HI,Other,5.0,2028
+Kahului,Maui Electric Co Ltd,HI,Other,11.5,2028
+Kahului,Maui Electric Co Ltd,HI,Other,12.5,2028
+Iatan,Evergy Metro,MO,Coal,754.9,2039
+Jeffrey Energy Center,"Evergy Kansas Central, Inc",KS,Coal,720.0,2039
+Jeffrey Energy Center,"Evergy Kansas Central, Inc",KS,Coal,720.0,2030
+Victor J Daniel Jr,Mississippi Power Co,MS,Coal,548.3,2027
+Victor J Daniel Jr,Mississippi Power Co,MS,Coal,548.3,2027
+R M Schahfer,Northern Indiana Pub Serv Co,IN,Coal,423.5,2027
+R M Schahfer,Northern Indiana Pub Serv Co,IN,Coal,423.5,2027
+Sherburne County,Northern States Power Co - Minnesota,MN,Coal,765.3,2026
+Sherburne County,Northern States Power Co - Minnesota,MN,Coal,938.7,2030
+Rockport,Indiana Michigan Power Co,IN,Coal,1300.0,2028
+Rockport,Indiana Michigan Power Co,IN,Coal,1300.0,2028
+Coronado,Salt River Project,AZ,Coal,410.9,2032
+Coronado,Salt River Project,AZ,Coal,410.9,2032
+Harrington,Southwestern Public Service Co,TX,Natural gas,360.0,2036
+Harrington,Southwestern Public Service Co,TX,Natural gas,360.0,2038
+Harrington,Southwestern Public Service Co,TX,Natural gas,360.0,2040
+Tolk,Southwestern Public Service Co,TX,Coal,567.9,2028
+Tolk,Southwestern Public Service Co,TX,Coal,567.9,2028
+Northeast (WA),Avista Corp,WA,Natural gas,61.8,2035
+Empire Energy Center,Empire District Electric Co,MO,Natural gas,129.0,2035
+Empire Energy Center,Empire District Electric Co,MO,Natural gas,129.0,2035
+Apple River,Northern States Power Co - Minnesota,WI,Hydro,0.8,2044
+Apple River,Northern States Power Co - Minnesota,WI,Hydro,0.8,2044
+Apple River,Northern States Power Co - Minnesota,WI,Hydro,0.8,2044
+Winyah,South Carolina Public Service Authority,SC,Coal,330.8,2030
+Winyah,South Carolina Public Service Authority,SC,Coal,315.0,2030
+Winyah,South Carolina Public Service Authority,SC,Coal,315.0,2030
+Winyah,South Carolina Public Service Authority,SC,Coal,315.0,2030
+Mayo,Duke Energy Progress - (NC),NC,Coal,763.2,2031
+Kotzebue Hybrid,Kotzebue Electric Assn Inc,AK,Solar,0.1,2040
+Kotzebue Hybrid,Kotzebue Electric Assn Inc,AK,Solar,0.1,2040
+Kotzebue Hybrid,Kotzebue Electric Assn Inc,AK,Solar,0.1,2040
+Kotzebue Hybrid,Kotzebue Electric Assn Inc,AK,Solar,0.1,2040
+Kotzebue Hybrid,Kotzebue Electric Assn Inc,AK,Solar,0.1,2040
+Kotzebue Hybrid,Kotzebue Electric Assn Inc,AK,Solar,0.1,2040
+Kotzebue Hybrid,Kotzebue Electric Assn Inc,AK,Solar,0.1,2040
+Kotzebue Hybrid,Kotzebue Electric Assn Inc,AK,Solar,0.1,2040
+Rocky Ford,"Black Hills Colorado Electric, LLC",CO,Other,2.0,2029
+Rocky Ford,"Black Hills Colorado Electric, LLC",CO,Other,2.0,2029
+Rocky Ford,"Black Hills Colorado Electric, LLC",CO,Other,2.0,2029
+Rocky Ford,"Black Hills Colorado Electric, LLC",CO,Other,2.0,2029
+Rocky Ford,"Black Hills Colorado Electric, LLC",CO,Other,2.0,2029
+Rawhide,Platte River Power Authority,CO,Coal,293.6,2029
+J K Spruce,City of San Antonio - (TX),TX,Coal,566.0,2028
+Angus Anson,Northern States Power Co - Minnesota,SD,Natural gas,119.7,2040
+Angus Anson,Northern States Power Co - Minnesota,SD,Natural gas,119.7,2040
+Angus Anson,Northern States Power Co - Minnesota,SD,Natural gas,166.3,2029
+Sherman Avenue,Calpine New Jersey Generation LLC,NJ,Natural gas,112.8,2027
+Short Mountain,Emerald People's Utility Dist,OR,Other,0.8,2027
+Short Mountain,Emerald People's Utility Dist,OR,Other,0.8,2027
+Short Mountain,Emerald People's Utility Dist,OR,Other,0.8,2027
+Short Mountain,Emerald People's Utility Dist,OR,Other,0.8,2027
+Marceline,City of Marceline - (MO),MO,Other,1.0,2027
+Marceline,City of Marceline - (MO),MO,Other,3.0,2027
+Solano Wind,Sacramento Municipal Util Dist,CA,Wind,24.0,2031
+Solano Wind,Sacramento Municipal Util Dist,CA,Wind,63.0,2031
+Airport Industrial,"Black Hills Colorado Electric, LLC",CO,Other,2.5,2033
+Airport Industrial,"Black Hills Colorado Electric, LLC",CO,Other,2.5,2033
+Airport Industrial,"Black Hills Colorado Electric, LLC",CO,Other,2.5,2033
+Airport Industrial,"Black Hills Colorado Electric, LLC",CO,Other,2.5,2033
+Columbia (WI),Wisconsin Power & Light Co,WI,Coal,556.0,2029
+Columbia (WI),Wisconsin Power & Light Co,WI,Coal,556.0,2029
+Blue Lake,Northern States Power Co - Minnesota,MN,Natural gas,166.3,2029
+Blue Lake,Northern States Power Co - Minnesota,MN,Natural gas,166.3,2029
+Clifton,Sunflower Electric Power Corp,KS,Natural gas,85.0,2028
+Clifton,Sunflower Electric Power Corp,KS,Other,2.5,2028
+Intercession City,"Duke Energy Florida, LLC",FL,Other,56.7,2034
+Intercession City,"Duke Energy Florida, LLC",FL,Other,56.7,2034
+Intercession City,"Duke Energy Florida, LLC",FL,Other,56.7,2034
+Gerald Andrus,Entergy Mississippi LLC,MS,Natural gas,781.4,2035
+Waterford 1 & 2,Entergy Louisiana LLC,LA,Natural gas,445.5,2028
+Fort Lupton,Public Service Co of Colorado,CO,Natural gas,50.4,2028
+Fort Lupton,Public Service Co of Colorado,CO,Natural gas,50.4,2028
+Ray D Nixon,City of Colorado Springs - (CO),CO,Coal,207.0,2029
+Springerville,Tucson Electric Power Co,AZ,Coal,424.8,2027
+Springerville,Tucson Electric Power Co,AZ,Coal,424.8,2032
+Childrens Hospital,DTE San Diego COGEN Inc.,CA,Other,2.0,2028
+San Jose Cogeneration,San Jose State University Fclts Dev &Ops,CA,Natural gas,6.0,2030
+Hal C Weaver Power Plant,University of Texas at Austin,TX,Natural gas,6.0,2028
+Lee County Solid Waste Energy,Lee County Board-Commissioners,FL,Other,39.0,2029
+Lee County Solid Waste Energy,Lee County Board-Commissioners,FL,Other,20.0,2072
+Hartford Hospital Cogeneration,"Cartier Energy, LLC",CT,Natural gas,6.2,2027
+Hartford Hospital Cogeneration,"Cartier Energy, LLC",CT,Natural gas,1.4,2029
+Saguaro Power,Saguaro Power Co,NV,Natural gas,45.1,2032
+Saguaro Power,Saguaro Power Co,NV,Natural gas,45.1,2032
+Saguaro Power,Saguaro Power Co,NV,Natural gas,37.0,2032
+Nevada Cogen Associates 2 Black Mountain,Nevada Cogeneration Assoc # 2,NV,Natural gas,22.2,2030
+Nevada Cogen Associates 2 Black Mountain,Nevada Cogeneration Assoc # 2,NV,Natural gas,22.2,2030
+Nevada Cogen Associates 2 Black Mountain,Nevada Cogeneration Assoc # 2,NV,Natural gas,22.2,2030
+Nevada Cogen Associates 2 Black Mountain,Nevada Cogeneration Assoc # 2,NV,Natural gas,29.7,2030
+Nevada Cogen Assoc#1 GarnetVly,Nevada Cogeneration Assoc # 1,NV,Natural gas,21.7,2032
+Nevada Cogen Assoc#1 GarnetVly,Nevada Cogeneration Assoc # 1,NV,Natural gas,21.7,2032
+Nevada Cogen Assoc#1 GarnetVly,Nevada Cogeneration Assoc # 1,NV,Natural gas,21.7,2032
+Nevada Cogen Assoc#1 GarnetVly,Nevada Cogeneration Assoc # 1,NV,Natural gas,29.7,2032
+Works 4,Vitro Architectural Glass,TX,Other,2.0,2029
+Seneca Energy,Seneca Energy II,NY,Other,0.8,2027
+Seneca Energy,Seneca Energy II,NY,Other,0.8,2027
+Seneca Energy,Seneca Energy II,NY,Other,0.8,2027
+Seneca Energy,Seneca Energy II,NY,Other,0.8,2027
+Seneca Energy,Seneca Energy II,NY,Other,0.8,2027
+Seneca Energy,Seneca Energy II,NY,Other,1.6,2027
+Seneca Energy,Seneca Energy II,NY,Other,1.6,2027
+Seneca Energy,Seneca Energy II,NY,Other,1.6,2027
+Seneca Energy,Seneca Energy II,NY,Other,1.6,2027
+Seneca Energy,Seneca Energy II,NY,Other,0.8,2027
+Seneca Energy,Seneca Energy II,NY,Other,0.8,2027
+Seneca Energy,Seneca Energy II,NY,Other,0.8,2027
+Seneca Energy,Seneca Energy II,NY,Other,0.8,2027
+Seneca Energy,Seneca Energy II,NY,Other,0.8,2027
+Ergon Refining Vicksburg,Ergon Refining Inc,MS,Natural gas,4.8,2027
+Chehalis Generating Facility,PacifiCorp,WA,Natural gas,195.5,2043
+Chehalis Generating Facility,PacifiCorp,WA,Natural gas,198.9,2043
+Chehalis Generating Facility,PacifiCorp,WA,Natural gas,198.9,2043
+"Old Gold Energy Center, LLC","Old Gold Energy Center, LLC",IA,Wind,80.0,2027
+Ameresco Santa Cruz Energy,AMERESCO Santa Cruz Energy LLC,CA,Other,1.0,2027
+Ameresco Santa Cruz Energy,AMERESCO Santa Cruz Energy LLC,CA,Other,1.0,2027
+Ameresco Santa Cruz Energy,AMERESCO Santa Cruz Energy LLC,CA,Other,1.0,2027
+Riley Generating Station,City of Zeeland - (MI),MI,Natural gas,2.0,2050
+Riley Generating Station,City of Zeeland - (MI),MI,Natural gas,2.0,2050
+Riley Generating Station,City of Zeeland - (MI),MI,Natural gas,2.0,2050
+Riley Generating Station,City of Zeeland - (MI),MI,Natural gas,2.0,2050
+Riley Generating Station,City of Zeeland - (MI),MI,Natural gas,2.0,2050
+Municipal Power Plant,City of Zeeland - (MI),MI,Natural gas,1.0,2047
+Municipal Power Plant,City of Zeeland - (MI),MI,Natural gas,1.0,2047
+Geismar Cogen,Air Liquide Large Industries U S LP,LA,Natural gas,83.9,2030
+SAS Solar Farm,SAS Institute Inc,NC,Solar,0.5,2030
+SAS Solar Farm,SAS Institute Inc,NC,Solar,0.5,2030
+HSCo CHP,"Cartier Energy, LLC",CT,Natural gas,4.0,2039
+Silver Lake Solar Farm,Public Service Elec & Gas Co,NJ,Solar,1.7,2030
+Trenton Solar Farm,Public Service Elec & Gas Co,NJ,Solar,1.0,2030
+Linden Solar Farm,Public Service Elec & Gas Co,NJ,Solar,2.7,2030
+Yardville Solar Farm,Public Service Elec & Gas Co,NJ,Solar,3.6,2030
+WEA Texas Bayonne,Public Service Elec & Gas Co,NJ,Solar,1.5,2030
+Matrix Buildings A&B (Perth Amboy) Solar,Public Service Elec & Gas Co,NJ,Solar,2.5,2031
+Notus Wind 1,Notus Clean Energy LLC,MA,Wind,1.7,2035
+Caltech Central,Bloom Energy 2009 PPA,CA,Natural gas,0.1,2031
+Caltech Central,Bloom Energy 2009 PPA,CA,Natural gas,0.1,2031
+Caltech Central,Bloom Energy 2009 PPA,CA,Natural gas,0.1,2031
+Caltech Central,Bloom Energy 2009 PPA,CA,Natural gas,0.1,2031
+Caltech Central,Bloom Energy 2009 PPA,CA,Natural gas,0.1,2031
+Caltech Central,Bloom Energy 2009 PPA,CA,Natural gas,0.1,2031
+Caltech Central,Bloom Energy 2009 PPA,CA,Natural gas,0.1,2031
+Caltech Central,Bloom Energy 2009 PPA,CA,Natural gas,0.1,2031
+Caltech Central,Bloom Energy 2009 PPA,CA,Natural gas,0.1,2031
+Caltech Central,Bloom Energy 2009 PPA,CA,Natural gas,0.1,2031
+Caltech Central,Bloom Energy 2009 PPA,CA,Natural gas,0.1,2031
+Sunnyvale City of WPCP,City of Sunnyvale WPCP - (CA),CA,Other,0.8,2028
+Matrix Stults Road Solar Facility,Public Service Elec & Gas Co,NJ,Solar,2.6,2031
+Macys Goodyear,"Macys Corporate Services, Inc",AZ,Solar,3.1,2035
+NJMC Landfill,Public Service Elec & Gas Co,NJ,Solar,2.5,2031
+Summit Associates,Public Service Elec & Gas Co,NJ,Solar,1.9,2031
+BlackRock-Matrix,Public Service Elec & Gas Co,NJ,Solar,2.5,2032
+Mill Creek Solar,Public Service Elec & Gas Co,NJ,Solar,3.5,2031
+L'Oreal Piscataway,MN8 Energy LLC,NJ,Solar,0.5,2026
+L'Oreal Piscataway,MN8 Energy LLC,NJ,Solar,0.3,2026
+L'Oreal Piscataway,MN8 Energy LLC,NJ,Solar,0.3,2026
+L'Oreal Piscataway,MN8 Energy LLC,NJ,Solar,0.7,2031
+Heller Industrial Parks,Marina Energy LLC,NJ,Solar,0.5,2027
+Heller Industrial Parks,Marina Energy LLC,NJ,Solar,0.4,2027
+Heller Industrial Parks,Marina Energy LLC,NJ,Solar,0.2,2027
+Heller Industrial Parks,Marina Energy LLC,NJ,Solar,0.8,2028
+Heller Industrial Parks,Marina Energy LLC,NJ,Solar,2.7,2027
+SF Southeast Cogen Plant,City & County of San Francisco - (CA),CA,Other,2.1,2028
+Quay County,Southwestern Public Service Co,NM,Other,27.0,2034
+Amherst College Co Gen,Amherst College,MA,Natural gas,1.2,2029
+Kinsley Landfill Solar,Public Service Elec & Gas Co,NJ,Solar,8.6,2035
+Copenhagen Wind Farm,"EDF Renewable Asset Holdings, Inc.",NY,Wind,79.9,2043
+Parkland Landfill Solar,Public Service Elec & Gas Co,NJ,Solar,7.8,2035
+Hale Community Wind Farm,Southwestern Public Service Co,TX,Wind,478.0,2044
+L&D Landfill Solar,Public Service Elec & Gas Co,NJ,Solar,10.0,2035
+Croda Atlas Point CHP,Croda Inc.,DE,Other,1.1,2033
+Croda Atlas Point CHP,Croda Inc.,DE,Other,1.1,2033
+Croda Atlas Point CHP,Croda Inc.,DE,Other,2.0,2033
+Bakersfield 111,Bakersfield 111 LLC,CA,Solar,1.4,2035
+UI RCP New Haven Fuel Cell,United Illuminating Co,CT,Natural gas,2.8,2035
+UI RCP Bridgeport Seaside,United Illuminating Co,CT,Natural gas,2.8,2035
+UI RCP Bridgeport Seaside,United Illuminating Co,CT,Solar,2.2,2036
+UDR Glastonbury Fuel Cell,"UIL Distributed Resources, LLC",CT,Natural gas,3.4,2036
+ILR Landfill,ILR Landfill,NJ,Solar,6.6,2036
+UI RCP Woodbridge FC,United Illuminating Co,CT,Natural gas,2.8,2036
+IFF Hazlet,MN8 Energy LLC,NJ,Solar,3.0,2028
+Freeze Solar,Marina Energy LLC,NJ,Solar,1.5,2028
+Community Foodbank of NJ,Community Foodbank of NJ,NJ,Solar,1.0,2032
+"PVN Milliken, LLC","PVN Milliken, LLC",CA,Solar,3.0,2047
+ACCC Mays Landing,MN8 Energy LLC,NJ,Solar,1.4,2028
+Hopewell Valley High School Hybrid,Hopewell Valley High School,NJ,Battery,1.0,2035
+Hopewell Valley High School Hybrid,Hopewell Valley High School,NJ,Solar,0.9,2035
+Caldwell Wastewater Treatment Plant Hybr,Caldwell Wastewater Treatment Plant,NJ,Battery,1.0,2036
+Caldwell Wastewater Treatment Plant Hybr,Caldwell Wastewater Treatment Plant,NJ,Solar,0.7,2036
+"Panda Solar NC 1, LLC","Panda Solar NC 1, LLC",NC,Solar,1.0,2049
+"Panda Solar NC 2, LLC","Panda Solar NC 2, LLC",NC,Solar,2.0,2049
+"Panda Solar NC 3, LLC","Panda Solar NC 3, LLC",NC,Solar,2.0,2049
+"Panda Solar NC 5, LLC","Panda Solar NC 5, LLC",NC,Solar,1.0,2049
+"Panda Solar NC 6, LLC","Panda Solar NC 6, LLC",NC,Solar,1.0,2049
+"Panda Solar NC 8, LLC","Panda Solar NC 8, LLC",NC,Solar,2.0,2049
+"Panda Solar NC 9, LLC","Panda Solar NC 9, LLC",NC,Solar,2.0,2049
+"Panda Solar NC 10, LLC","Panda Solar NC 10, LLC",NC,Solar,2.0,2049
+"Panda Solar NC 11, LLC","Panda Solar NC 11, LLC",NC,Solar,2.0,2049
+Spanish Peaks Solar,Spanish Peaks Solar LLC,CO,Solar,140.0,2058
+Heller 400M,Marina Energy LLC,NJ,Solar,0.8,2028
+Heller 400M,Marina Energy LLC,NJ,Solar,0.2,2028
+Heller 400M,Marina Energy LLC,NJ,Solar,0.2,2028
+West Valley West,BQ Energy LLC,NY,Solar,5.0,2057
+West Valley East,BQ Energy LLC,NY,Solar,5.0,2057
+"Hertford Solar Power, LLC",Capital V LLC,NC,Solar,10.0,2061
+"Bergenmand Solar Partners, LLC Mahwah","Vanguard Energy Partners, LLC",NJ,Solar,0.5,2028
+"Bergenmand Solar Partners, LLC Mahwah","Vanguard Energy Partners, LLC",NJ,Solar,0.5,2028
+Knaggs Brothers Farm,Dynamic Energy Holdings LLC,NY,Solar,4.5,2048
+Hobart & William Smith College Gates Rd.,Dynamic Energy Holdings LLC,NY,Solar,2.4,2047
+"Barrette Outdoor Living, Inc.",Dynamic Energy Holdings LLC,NJ,Solar,1.9,2049
+Sagamore Wind,Southwestern Public Service Co,NM,Wind,522.0,2050
+Madero Grid,"Madero Grid, LLC",TX,Battery,100.0,2042
+Mount Kisco Landfill Solar & Storage CSG,BQ Energy LLC,NY,Battery,0.7,2035
+Ignacio Grid Energy Storage System,"Ignacio Grid, LLC",TX,Battery,100.0,2042
+"ESCA-LL-COLTON, LLC",Madison Energy Holdings LLC,CA,Solar,2.6,2045
+Camden Solar LLC,Camden Solar LLC,NC,Solar,20.0,2056
+Acushnet MA 1,Navisun LLC,MA,Solar,1.0,2063
+Luciana,"Tulare Solar Center, LLC",CA,Solar,55.8,2057
+Brighter Future Solar,Brighter Future Solar LLC,NC,Solar,11.0,2052
+Flower Valley I,Flower Valley,TX,Battery,9.9,2032
+Cinnaminson Landfill Solar,Public Service Elec & Gas Co,NJ,Solar,10.0,2039
+Kinsley II Landfill Solar System,Public Service Elec & Gas Co,NJ,Solar,3.8,2040
+Pennsauken Brownfield Solar,Public Service Elec & Gas Co,NJ,Solar,12.0,2039
+Highland Park Borough Solar,Public Service Elec & Gas Co,NJ,Solar,0.5,2039
+Highland Park Borough Solar,Public Service Elec & Gas Co,NJ,Battery,0.6,2039
+Day Hollow Road Community Solar,Bullrock-NxtGenREA,NY,Solar,5.0,2054
+Greene Community Solar,Greene Community Solar LLC,NY,Solar,5.0,2059
+BWC Jimmie Pond,Navisun LLC,ME,Solar,5.0,2045
+Dominguez Energy Storage,"Dominguez Grid, LLC",UT,Battery,200.0,2055
+Warroad Factory,Marvin,MN,Other,0.5,2030
+Warroad Factory,Marvin,MN,Other,0.5,2030
+Warroad Factory,Marvin,MN,Other,0.5,2030

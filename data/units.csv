@@ -1,0 +1,198 @@
+project,state,type,mw,promised,months_late,status
+Bakeoven Solar,OR,Solar,60.0,2025-03-01,-16,Opened
+Black Mesa BESS,ID,Battery,40.0,2025-03-01,-6,Opened
+Menifee Power Bank,CA,Battery,60.0,2025-10-01,-3,Opened
+Pluto Energy Storage,AZ,Battery,75.0,2025-10-01,-3,Opened
+Roadrunner Reserve Phase 1,AZ,Battery,200.0,2025-10-01,-3,Opened
+Serrano,AZ,Solar,170.0,2025-06-01,-2,Opened
+Serrano,AZ,Battery,213.8,2025-06-01,-2,Opened
+Bishop Ranch - BR 15-DD,CA,Solar,0.2,2025-04-01,-1,Opened
+Bishop Ranch - BR 15-DD,CA,Solar,0.4,2025-04-01,-1,Opened
+Bishop Ranch - BR 15-DD,CA,Battery,0.5,2025-04-01,-1,Opened
+Franklin Battery Storage,ID,Battery,60.0,2025-03-01,-1,Opened
+Milagro Solar I,NM,Battery,75.0,2025-10-01,-1,Opened
+Scatter Wash 2,AZ,Battery,85.0,2025-05-01,-1,Opened
+Harquahala 2,AZ,Battery,150.0,2025-05-01,-1,Opened
+Harquahala 2,AZ,Solar,150.0,2025-05-01,-1,Opened
+Milagro Solar I,NM,Solar,150.0,2025-10-01,-1,Opened
+Luna Valley,CA,Solar,200.0,2025-09-01,-1,Opened
+Bishop Ranch - BR 15-CC,CA,Solar,0.2,2025-03-01,0,Opened
+Bishop Ranch - BR 15-AA,CA,Solar,0.2,2025-04-01,0,Opened
+Bishop Ranch - BR 8-O,CA,Battery,0.5,2025-03-01,0,Opened
+Bishop Ranch - BR 15-CC,CA,Battery,0.5,2025-03-01,0,Opened
+Bishop Ranch - BR 15-CC,CA,Solar,0.5,2025-03-01,0,Opened
+Bishop Ranch - BR 15-AA,CA,Battery,0.5,2025-04-01,0,Opened
+Bishop Ranch - BR 15-AA,CA,Solar,0.5,2025-04-01,0,Opened
+Bishop Ranch - BR 8-O,CA,Solar,1.0,2025-03-01,0,Opened
+Filer BESS,ID,Battery,2.0,2025-03-01,0,Opened
+Melba BESS,ID,Battery,2.0,2025-03-01,0,Opened
+Mompano,OR,Solar,2.0,2025-03-01,0,Opened
+East Cleveland Road Solar,CA,Solar,3.0,2025-02-01,0,Opened
+Weiser BESS,ID,Battery,3.0,2025-03-01,0,Opened
+Elmore BESS,ID,Battery,4.0,2025-03-01,0,Opened
+Dove Solar CSG,CO,Solar,5.0,2025-02-01,0,Opened
+Lark Bunting Solar CSG,CO,Solar,5.0,2025-02-01,0,Opened
+BecLee Solar CSG,CO,Solar,5.0,2025-02-01,0,Opened
+Bear Creek Solar (CA),CA,Solar,5.0,2025-04-01,0,Opened
+Hemmingway BESS,ID,Battery,36.0,2025-03-01,0,Opened
+Escape Solar Plant,NV,Solar,70.0,2025-06-01,0,Opened
+Hemmingway BESS,ID,Battery,80.0,2025-03-01,0,Opened
+"Hornshadow Solar, LLC",UT,Solar,100.0,2025-06-01,0,Opened
+Daybreak Solar,OR,Solar,140.0,2025-03-01,0,Opened
+Kuna BESS,ID,Battery,150.0,2025-06-01,0,Opened
+Scatter Wash 1,AZ,Battery,170.0,2025-04-01,0,Opened
+McFarland C,AZ,Battery,185.0,2025-05-01,0,Opened
+Matrix Pleasant Valley,ID,Solar,200.0,2025-03-01,0,Opened
+Silver State South Storage,NV,Battery,200.0,2025-04-01,0,Opened
+Big Rock Solar Farm,CA,Battery,200.0,2025-05-01,0,Opened
+Rexford Solar Farm,CA,Battery,240.0,2025-02-01,0,Opened
+Rexford Solar Farm,CA,Solar,300.0,2025-02-01,0,Opened
+Sun Streams 4,AZ,Solar,300.0,2025-03-01,0,Opened
+Sun Streams 4,AZ,Battery,300.0,2025-03-01,0,Opened
+Papago Energy Storage,AZ,Battery,300.0,2025-05-01,0,Opened
+Bishop Ranch - BR 8-Q,CA,Battery,0.5,2025-03-01,1,Opened
+Bishop Ranch - BR 8-Q,CA,Solar,0.7,2025-03-01,1,Opened
+CSU Northridge Plant,CA,Solar,0.8,2025-06-01,1,Opened
+Allied Potato,CA,Solar,1.2,2025-04-01,1,Opened
+GCC Trident Solar Project,MT,Solar,2.0,2025-02-01,1,Opened
+Rio Vista Solar,CA,Solar,2.7,2025-03-01,1,Opened
+Dos Palos Clean Power,CA,Solar,3.0,2025-02-01,1,Opened
+Ellis Creek Solar,CA,Solar,4.0,2025-09-01,1,Opened
+High Mesa CO,CO,Battery,11.2,2025-02-01,1,Opened
+High Mesa CO,CO,Solar,11.2,2025-02-01,1,Opened
+Mordor ES2,CA,Battery,20.0,2025-04-01,1,Opened
+"Ortega Grid, LLC",CA,Battery,20.0,2025-05-01,1,Opened
+Mordor ES1,CA,Battery,25.0,2025-04-01,1,Opened
+Camino Solar Hybrid,CA,Solar,44.0,2025-03-01,1,Opened
+TAG,NM,Battery,50.0,2025-07-01,1,Opened
+Lockhart Solar PV II,CA,Battery,59.7,2025-10-01,1,Opened
+Yuma Solar + Storage,AZ,Battery,67.0,2025-02-01,1,Opened
+"Lockhart Solar PV, LLC",CA,Battery,69.0,2025-10-01,1,Opened
+Yuma Solar + Storage,AZ,Solar,70.0,2025-02-01,1,Opened
+Happy Valley Battery Storage,ID,Battery,82.0,2025-06-01,1,Opened
+Acid BESS,CA,Battery,97.0,2025-02-01,1,Opened
+Quail Ranch Solar and BESS,NM,Solar,100.0,2025-11-01,1,Opened
+Daggett 1,CA,Battery,113.5,2025-08-01,1,Opened
+Rosamond South 1,CA,Battery,117.0,2025-07-01,1,Opened
+TAG,NM,Solar,140.0,2025-07-01,1,Opened
+Rosamond South 1,CA,Solar,140.0,2025-07-01,1,Opened
+Harquahala Sun Solar Project,AZ,Solar,150.0,2025-03-01,1,Opened
+"Hornshadow Solar II, LLC",UT,Solar,200.0,2025-06-01,1,Opened
+Seaside BESS,OR,Battery,200.0,2025-06-01,1,Opened
+Blackwell?s Corner Storage Facility,CA,Battery,2.0,2025-04-01,2,Opened
+Verizon Comms Garage Top Solar Project,CA,Solar,2.3,2025-07-01,2,Opened
+NV - Nokomis - CHI,NV,Solar,3.0,2025-04-01,2,Opened
+Hecate Energy Desert Storage 1 LLC,CA,Battery,10.0,2025-03-01,2,Opened
+Carris Storage I,CA,Battery,10.0,2025-03-01,2,Opened
+Copperton Solar Plant No. 1,UT,Solar,25.0,2025-10-01,2,Opened
+Chaparral Springs,CA,Battery,36.0,2025-02-01,2,Opened
+Chaparral Springs,CA,Battery,52.0,2025-02-01,2,Opened
+Silver Peak,NV,Battery,60.0,2025-04-01,2,Opened
+Chaparral Springs,CA,Solar,72.0,2025-02-01,2,Opened
+Garnet Mesa Solar,CO,Solar,80.0,2025-06-01,2,Opened
+Caballero,CA,Battery,99.7,2025-02-01,2,Opened
+Quail Ranch Solar and BESS,NM,Battery,100.0,2025-11-01,2,Opened
+Chaparral Springs,CA,Solar,102.0,2025-02-01,2,Opened
+Silver Peak,NV,Battery,109.0,2025-04-01,2,Opened
+Silver Peak,NV,Battery,110.0,2025-04-01,2,Opened
+Westwing,AZ,Battery,118.0,2025-03-01,2,Opened
+Kola Energy Center,CA,Battery,125.0,2025-06-01,2,Opened
+AVEP BESS,CA,Battery,126.0,2025-02-01,2,Opened
+Peregrine Energy Storage LLC,CA,Battery,200.0,2025-04-01,2,Opened
+Kola Energy Center,CA,Battery,275.0,2025-06-01,2,Opened
+Foster Clean Power B,CA,Battery,1.2,2025-06-01,3,Opened
+Corcoran Irrigation District Floating So,CA,Solar,3.1,2025-02-01,3,Opened
+Foster Clean Power B,CA,Solar,4.0,2025-06-01,3,Opened
+"SloughHouse Solar, LLC",CA,Solar,50.0,2025-04-01,3,Opened
+Electrolyte BESS,CA,Battery,99.4,2025-02-01,3,Opened
+Flatland Storage,AZ,Battery,200.0,2025-09-01,3,Opened
+Bellefield Solar and Energy Storage Farm,CA,Solar,500.0,2025-09-01,3,Opened
+Bishop Ranch - BR 2600,CA,Solar,0.5,2025-03-01,4,Opened
+Bishop Ranch - BR 2600,CA,Battery,1.1,2025-03-01,4,Opened
+Bishop Ranch - BR 2600,CA,Solar,1.2,2025-03-01,4,Opened
+Foster Clean Power A,CA,Battery,1.3,2025-06-01,4,Opened
+CA OXNARD 2600 Sakioka Dr,CA,Solar,1.6,2025-03-01,4,Opened
+CA OXNARD 2600 Sakioka Dr,CA,Solar,1.6,2025-03-01,4,Opened
+CA-Ventura County CCD-Ventura College,CA,Solar,2.5,2025-08-01,4,Opened
+CA - Amazon - SMF6,CA,Solar,2.6,2025-06-01,4,Opened
+WPR RE Holdings,CA,Solar,2.9,2025-09-01,4,Opened
+Foster Clean Power A,CA,Solar,3.0,2025-06-01,4,Opened
+Dark Sky Energy Center,CA,Battery,7.3,2025-03-01,4,Opened
+"Sierra Energy Storage, LLC",CA,Battery,10.0,2025-05-01,4,Opened
+Mamm Creek,CO,Battery,11.2,2025-08-01,4,Opened
+Mamm Creek,CO,Solar,11.2,2025-08-01,4,Opened
+Black Walnut Energy Storage LLC,CA,Battery,15.0,2025-06-01,4,Opened
+Lead BESS 2,CA,Battery,32.0,2025-04-01,4,Opened
+"Northern Orchard Solar PV, LLC",CA,Battery,92.0,2025-03-01,4,Opened
+Lead BESS 1,CA,Battery,99.4,2025-04-01,4,Opened
+Sierra Pinta BESS,AZ,Battery,113.0,2025-06-01,4,Opened
+Atlas VII,AZ,Battery,120.0,2025-06-01,4,Opened
+Axial Basin Solar,CO,Solar,145.0,2025-06-01,4,Opened
+"Eland Solar & Storage Center, Phase 2 Hy",CA,Battery,150.0,2025-03-01,4,Opened
+"Northern Orchard Solar PV, LLC",CA,Solar,150.0,2025-03-01,4,Opened
+Atlas IX,AZ,Battery,150.0,2025-06-01,4,Opened
+Atlas VII,AZ,Battery,180.0,2025-06-01,4,Opened
+"Eland Solar & Storage Center, Phase 2 Hy",CA,Solar,200.0,2025-03-01,4,Opened
+CPA 2132 E Dominguez,CA,Solar,1.0,2025-03-01,5,Opened
+CPA Wilmington 1,CA,Solar,1.8,2025-03-01,5,Opened
+Black Hollow Sun,CO,Solar,150.0,2025-05-01,5,Opened
+Kelly Creek Solar,OR,Solar,2.3,2025-06-01,6,Opened
+"Ventasso Energy Storage, LLC",CA,Battery,50.0,2025-09-01,6,Opened
+BCE Seal Beach,CA,Solar,12.0,2025-04-01,7,Opened
+BCE Seal Beach,CA,Battery,16.7,2025-04-01,7,Opened
+Pome BESS,CA,Battery,100.0,2025-03-01,7,Opened
+Beehive Energy Storage,AZ,Battery,250.0,2025-09-01,7,Opened
+Bayer Oxnard - Meter# 4719,CA,Solar,1.3,2025-07-01,8,Opened
+Arrowleaf Solar and Storage,CA,Battery,35.0,2025-04-01,8,Opened
+Arrowleaf Solar and Storage,CA,Solar,42.0,2025-04-01,8,Opened
+"San Jacinto Grid, LLC",CA,Battery,65.0,2025-02-01,8,Opened
+Aratina Solar Center 1 Hybrid,CA,Battery,125.0,2025-11-01,8,Opened
+Aratina Solar Center 1 Hybrid,CA,Solar,200.0,2025-11-01,8,Opened
+"Nighthawk Energy Storage, LLC",CA,Battery,300.0,2025-10-01,8,Opened
+Shasta College PH2 Solar Project,CA,Battery,0.5,2025-04-01,9,Opened
+Shasta College PH2 Solar Project,CA,Solar,1.5,2025-04-01,9,Opened
+Santee BESS,CA,Battery,10.0,2025-04-01,9,Opened
+Shirk Energy Storage,CA,Battery,80.0,2025-06-01,9,Opened
+Pastoria Solar,CA,Solar,105.2,2025-10-01,9,Opened
+Conflitti Solar,CA,Solar,4.4,2025-03-01,10,Opened
+Hummingbird Energy Storage LLC,CA,Battery,75.0,2025-05-01,10,Opened
+South Bay Dis Ctr 20-SLLAX512,CA,Solar,1.3,2025-09-01,11,Opened
+Ardagh Solar,CA,Solar,12.9,2025-03-01,11,Opened
+Lara 2 Hybrid,CA,Solar,0.7,2025-03-01,12,Opened
+Lara 2 Hybrid,CA,Battery,0.9,2025-03-01,12,Opened
+Commerce Distribution Center 4-SLLAX113,CA,Solar,1.2,2025-08-01,12,Opened
+Painter Energy Storage,CA,Battery,10.0,2025-06-01,13,Opened
+Solar Star 3,CA,Solar,24.0,2025-08-01,14,Opened
+Solar Star 4,CA,Solar,24.0,2025-08-01,14,Opened
+Six Flags Magic Mountain,CA,Battery,2.0,2025-04-01,18,Opened
+Six Flags Magic Mountain,CA,Solar,10.0,2025-04-01,18,Opened
+Merced BESS,CA,Battery,3.0,2025-03-01,20,Opened
+Palmdale Water District 6MG Tank,CA,Battery,0.3,2025-05-01,,Still planned
+Fremont CA AutoFactory,CA,Solar,0.4,2025-02-01,,Still planned
+Fremont CA AutoFactory,CA,Solar,0.5,2025-03-01,,Still planned
+Tesla Reno GigaFactory,NV,Solar,1.0,2025-02-01,,Still planned
+Palmdale Water District 6MG Tank,CA,Solar,1.0,2025-05-01,,Still planned
+Fremont CA AutoFactory,CA,Solar,1.4,2025-03-01,,Still planned
+Fremont CA AutoFactory,CA,Solar,1.5,2025-05-01,,Still planned
+CA Bloomington 2551 S Lilac Avenue Micro,CA,Solar,1.5,2025-06-01,,Still planned
+CA Bloomington 2551 S Lilac Avenue Micro,CA,Battery,1.5,2025-06-01,,Canceled or postponed
+Palmdale Water District HQ,CA,Solar,1.7,2025-05-01,,Still planned
+CA Riverside 2356 Fleetwood Dr.,CA,Solar,2.0,2025-04-01,,Still planned
+CA Riverside 2356 Fleetwood Dr.,CA,Battery,2.0,2025-04-01,,Canceled or postponed
+OIT BESS,OR,Battery,2.0,2025-06-01,,Still planned
+Pittsburg RV Solar,CA,Solar,2.8,2025-03-01,,Still planned
+EnerSmart Mesa Heights Sub Station,CA,Battery,3.0,2025-11-01,,Still planned
+"Solar Powered AG, LLC",CA,Solar,3.1,2025-02-01,,No longer listed
+Pistachio Road 1726-WD,CA,Solar,4.8,2025-05-01,,Still planned
+Industrial Parkway Storage,CA,Battery,9.8,2025-10-01,,Still planned
+McGinness Hills 3,NV,Solar,14.0,2025-10-01,,Still planned
+"Windhub Solar B, LLC",CA,Solar,20.0,2025-11-01,,Still planned
+Solar Star 3,CA,Battery,23.0,2025-08-01,,Still planned
+Solar Star 4,CA,Battery,23.0,2025-08-01,,Still planned
+"Hornshadow Solar, LLC",UT,Battery,25.0,2025-06-01,,Canceled or postponed
+"Chiquito Grid, LLC",CA,Battery,80.0,2025-05-01,,Canceled or postponed
+Anode (Springville) BESS,CA,Battery,112.5,2025-04-01,,Still planned
+Anode (Springville) BESS,CA,Battery,112.5,2025-04-01,,Still planned
+Atlas BESS IV LLC,AZ,Battery,150.0,2025-06-01,,Still planned
+Aratina Solar Center 2,CA,Solar,200.0,2025-10-01,,Still planned
+Aratina Solar Center 2,CA,Battery,200.0,2025-10-01,,Still planned
